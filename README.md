@@ -54,7 +54,7 @@ mật khẩu thì quản trị viên cấp mật khẩu tạm trong mục Ngư�
 python scripts/tao_quan_tri.py <ten_dang_nhap>
 ```
 
-Kiểm thử (145 ca):
+Kiểm thử (147 ca):
 
 ```bash
 python -m unittest discover -s tests

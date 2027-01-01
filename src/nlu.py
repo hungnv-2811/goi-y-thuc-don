@@ -430,12 +430,21 @@ def to_request(text, intent, ents, matcher=None):
         items[-1]["unit"] = pending.get("unit") or items[-1]["unit"]
     for it in items:
         it["meal"] = it["meal"] or meal_now
+    kcal = _KCAL.search(text)
+    if kcal and intent != "GHI_NHAT_KY":                     # mô hình gắn nhãn sai hoặc bỏ sót: số kèm "kcal" vẫn là mục tiêu
+        prof.setdefault("target_kcal", float(_ungroup(kcal.group(1))))
     out["profile"] = {k: v for k, v in prof.items() if v is not None}
     out["exclude"] = [x for x in excl if x]
     out["items"] = items
     if n_meals:
         out["meals_per_day"] = n_meals
     return out
+
+
+def chosen_params():
+    """c1, c2 đã chọn khi đánh giá M1, để mô hình tự huấn luyện trên máy mới giống bản đã báo cáo."""
+    path = ROOT / "results" / "m1_nlu.json"
+    return json.loads(path.read_text(encoding="utf-8"))["crf_chosen"] if path.exists() else {}
 
 
 class NLU:
@@ -446,7 +455,7 @@ class NLU:
             with open(model_path, "rb") as f:
                 self.model = pickle.load(f)
         else:
-            self.model = CrfNLU().fit(load_split("train") + load_split("val"))
+            self.model = CrfNLU(**chosen_params()).fit(load_split("train") + load_split("val"))
             self.model.save(model_path)
         self.matcher = DishMatcher(catalog) if catalog else None
 

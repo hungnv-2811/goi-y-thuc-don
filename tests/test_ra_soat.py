@@ -1,4 +1,5 @@
 """Các lỗi tìm được khi rà soát mã: mỗi ca là một tình huống đã làm hỏng ứng dụng trước khi sửa."""
+import json
 import sys
 import unittest
 from datetime import date, timedelta
@@ -9,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from admin import Admin  # noqa: E402
-from nlu import _activity, parse_budget  # noqa: E402
+from nlu import _activity, chosen_params, parse_budget, to_request  # noqa: E402
 from planner import NoPlan  # noqa: E402
 from service import Service  # noqa: E402
 
@@ -67,6 +68,16 @@ class TestSentences(Base):
             p = self.svc.parse(t)["profile"]
             self.assertEqual(p.get("target_kcal"), want, t)
             self.assertNotIn("activity", p, t)
+
+    def test_calories_survive_wrong_labels(self):
+        t = "thực đơn 1800 kcal cho mình"
+        for ents in ([], [("BUA", 9, 18)]):                  # mô hình bỏ sót hoặc gắn nhãn sai
+            self.assertEqual(to_request(t, "YEU_CAU_THUC_DON", ents)["profile"], {"target_kcal": 1800})
+        self.assertEqual(to_request("trưa ăn bánh mì 400 kcal", "GHI_NHAT_KY", [])["profile"], {})
+
+    def test_new_machine_trains_with_reported_params(self):
+        saved = json.loads((ROOT / "results" / "m1_nlu.json").read_text(encoding="utf-8"))
+        self.assertEqual(chosen_params(), saved["crf_chosen"])
 
     def test_daily_walk_is_light(self):
         for t, want in (("đi bộ mỗi ngày", "nhe"), ("đi bộ 30 phút hằng ngày", "nhe"), ("tập gym mỗi ngày", "nhieu"),
