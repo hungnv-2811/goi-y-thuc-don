@@ -64,7 +64,6 @@ Chưa khảo sát với người dùng thật. Chế độ keto chỉ đạt 25%
 | `data/` | Bảng thành phần thực phẩm Viện Dinh dưỡng (853 thực phẩm), bảng món ăn Viện Dinh dưỡng (1.024 món, theo suất), bổ sung USDA, danh mục 100 món kèm công thức nguyên liệu (`recipes.csv`), giá bán lẻ ước lượng của 113 nguyên liệu (`gia_nguyen_lieu.csv`), suất tham chiếu để đối chiếu calo (`dish_servings.csv`), 1.401 câu có nhãn (`nlp/`) |
 | `results/` | Kết quả thực nghiệm (JSON) |
 | `docs/` | Sơ đồ phân tích thiết kế, ảnh giao diện, hướng dẫn triển khai |
-| `tai-lieu/` | Đề cương, báo cáo tiến độ, sơ đồ phân tích thiết kế, phiếu theo dõi (Word) |
 
 ## Cài đặt và chạy
 
