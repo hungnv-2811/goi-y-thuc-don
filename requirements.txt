@@ -1,0 +1,14 @@
+# Lõi src/tdee.py, diets.py, shopping.py chỉ cần thư viện chuẩn.
+# Ứng dụng web + thực nghiệm M1–M4 (chạy được trên CPU):
+# Khóa đúng phiên bản đã chạy hết kiểm thử (Python 3.11).
+numpy==2.4.6
+scipy==1.17.1        # MILP: scipy.optimize.milp (HiGHS)
+scikit-learn==1.9.1
+sklearn-crfsuite==0.5.0
+python-crfsuite==0.9.12
+seqeval==1.2.2
+fastapi==0.165.0
+starlette==1.10.0
+pydantic==2.14.3
+uvicorn==0.54.0
+# PhoBERT (M1) huấn luyện trên Google Colab: xem notebooks/m1_phobert_colab.ipynb (tự cài torch, transformers)

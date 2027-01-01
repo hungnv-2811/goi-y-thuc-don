@@ -1,0 +1,10 @@
+.git
+.venv
+models
+data/*.db*
+.claude
+data/foodcom
+data/raw
+tai-lieu
+docs
+**/__pycache__

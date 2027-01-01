@@ -1,0 +1,42 @@
+﻿ma_mon,ten_mon,ma_vdd,gam_suat,gam_min,gam_max,kcal_suat,nguon,ghi_chu
+M001,Phở bò chín,15065,630,320,940,460,vdd_suat,trung vị 462 kcal/suất của 4 bản ghi: Phở bò chín
+M002,Phở bò tái,15066,640,320,960,429,vdd_suat,trung vị 432 kcal/suất của 3 bản ghi: Phở bò tái
+M003,Phở gà,15067,620,310,930,453,vdd_suat,trung vị 456 kcal/suất của 3 bản ghi: Phở gà
+M004,Bún bò Nam bộ,15033,550,280,820,446,vdd_suat,trung vị 443 kcal/suất của 2 bản ghi: Bún bò Nam bộ
+M005,Bún chả,15034,550,280,820,748,vdd_suat,trung vị 746 kcal/suất của 3 bản ghi: Bún chả
+M006,Bún cua,15035,600,300,900,318,uoc_luong,1 bát; bản ghi gần nhất là bún cua thập cẩm (595 kcal) nhiều topping hơn
+M007,Bún đậu,15036,600,300,900,906,vdd_suat_gan,trung vị 913 kcal/suất của 7 bản ghi: Bún đậu mắm tôm
+M008,Bún nem,15038,770,380,1160,924,vdd_suat,trung vị 920 kcal/suất của 1 bản ghi: Bún nem
+M009,Bún ốc,15039,850,420,1280,527,vdd_suat,trung vị 526 kcal/suất của 4 bản ghi: Bún ốc
+M010,Bánh cuốn,15009,390,200,580,503,vdd_suat,trung vị 509 kcal/suất của 2 bản ghi: Bánh cuốn
+M011,Bánh cuốn nóng nhân thịt,15010,470,240,700,479,vdd_suat_gan,trung vị 477 kcal/suất của 3 bản ghi: Bánh cuốn nhân thịt; Bánh cuốn thịt
+M012,Bánh mỳ patê,15024,130,60,200,346,uoc_luong,"1 ổ bánh mỳ khoảng 70 g kèm patê, dưa, rau"
+M013,Bánh mì xíu mại,15023,250,120,380,472,uoc_luong,1 ổ bánh mỳ kèm 3-4 viên xíu mại và nước sốt
+M014,Xôi xéo,15073,180,90,270,457,vdd_suat,trung vị 461 kcal/suất của 5 bản ghi: Xôi xéo
+M015,Xôi lạc,15071,250,120,380,615,vdd_suat,trung vị 612 kcal/suất của 2 bản ghi: Xôi lạc
+M016,Xôi gấc,15070,210,100,320,485,vdd_suat,trung vị 483 kcal/suất của 1 bản ghi: Xôi gấc
+M017,Xôi đỗ xanh,15069,260,130,390,598,vdd_suat,trung vị 603 kcal/suất của 3 bản ghi: Xôi đỗ xanh
+M018,Xôi ngô,15072,190,100,280,376,vdd_suat,trung vị 383 kcal/suất của 2 bản ghi: Xôi ngô
+M019,Xôi đỗ đen,15078,290,140,440,667,vdd_suat,trung vị 678 kcal/suất của 1 bản ghi: Xôi đỗ đen
+M020,Cháo sườn,15043,820,410,1230,328,vdd_suat,trung vị 326 kcal/suất của 6 bản ghi: Cháo sườn
+M021,Cháo lòng,15042,450,220,680,310,vdd_suat,trung vị 314 kcal/suất của 9 bản ghi: Cháo lòng
+M022,Miến ngan,15059,650,320,980,422,vdd_suat,trung vị 423 kcal/suất của 2 bản ghi: Miến ngan
+M023,Miến lươn,15058,460,230,690,336,vdd_suat_gan,trung vị 338 kcal/suất của 3 bản ghi: Miến lươn (nước); Miến lươn nước
+M024,Mỳ vằn thắn,15060,510,260,760,413,vdd_suat,trung vị 414 kcal/suất của 4 bản ghi: Mỳ vằn thắn
+M025,Mỳ xào,15061,240,120,360,334,vdd_suat_gan,trung vị 339 kcal/suất của 1 bản ghi: Mỳ xào thập cẩm
+M026,Cơm rang,15056,450,220,680,891,vdd_suat_gan,trung vị 883 kcal/suất của 6 bản ghi: Cơm rang thập cẩm
+M027,Nem rán,15063,230,120,340,334,vdd_suat,trung vị 337 kcal/suất của 1 bản ghi: Nem rán
+M028,Nem lụi,15062,300,150,450,549,vdd_suat,trung vị 544 kcal/suất của 2 bản ghi: Nem lụi
+M029,Gà tần,15057,240,120,360,314,vdd_suat,trung vị 318 kcal/suất của 4 bản ghi: Gà tần
+M030,Thịt xiên nướng,15068,70,40,100,225,vdd_suat,trung vị 227 kcal/suất của 1 bản ghi: Thịt xiên nướng
+M031,Nộm tai lợn,15064,200,100,300,238,uoc_luong,1 đĩa nhỏ; bản ghi nộm tai heo thập cẩm (505 kcal) là đĩa lớn nhiều thành phần
+M032,Bánh chưng,15006,110,60,160,199,vdd_suat_gan,trung vị 204 kcal/suất của 1 bản ghi: Bánh chưng cỡ vừa
+M033,Bánh khoái,15019,250,120,380,398,uoc_luong,1 chiếc bánh kèm rau sống và nước chấm
+M034,Bánh tôm,15031,270,140,400,551,vdd_suat,trung vị 556 kcal/suất của 2 bản ghi: Bánh tôm
+M035,Bánh bèo,15002,380,190,570,448,vdd_suat,trung vị 451 kcal/suất của 1 bản ghi: Bánh bèo
+M036,Bánh bột lọc,15003,300,150,450,411,vdd_suat,trung vị 408 kcal/suất của 4 bản ghi: Bánh bột lọc
+M037,Chè đỗ đen,15048,490,240,740,387,vdd_suat,trung vị 387 kcal/suất của 1 bản ghi: Chè đỗ đen
+M038,Chè đỗ xanh,15050,350,180,520,276,vdd_suat,trung vị 276 kcal/suất của 2 bản ghi: Chè đỗ xanh
+M039,Chè đỗ đỏ,15049,400,200,600,308,vdd_suat,trung vị 312 kcal/suất của 1 bản ghi: Chè đỗ đỏ
+M040,Chè hạt sen,15051,140,70,210,105,vdd_suat_gan,trung vị 107 kcal/suất của 1 bản ghi: Chè hạt sen long nhãn
+M041,Caramen,15040,70,40,100,76,vdd_suat,trung vị 77 kcal/suất của 3 bản ghi: Caramen

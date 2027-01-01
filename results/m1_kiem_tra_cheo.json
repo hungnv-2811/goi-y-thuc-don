@@ -1,0 +1,42 @@
+{
+ "Luật (từ điển + regex)": {
+  "test": {
+   "bo_cham_porsona": 0.7771,
+   "seqeval": 0.7771,
+   "trong_bao_cao": 0.7771,
+   "dung": 455,
+   "thua": 93,
+   "sot": 168,
+   "khop": true
+  },
+  "test_viet_tay": {
+   "bo_cham_porsona": 0.8182,
+   "seqeval": 0.8182,
+   "trong_bao_cao": 0.8182,
+   "dung": 252,
+   "thua": 45,
+   "sot": 67,
+   "khop": true
+  }
+ },
+ "CRF": {
+  "test": {
+   "bo_cham_porsona": 0.8848,
+   "seqeval": 0.8848,
+   "trong_bao_cao": 0.8848,
+   "dung": 549,
+   "thua": 69,
+   "sot": 74,
+   "khop": true
+  },
+  "test_viet_tay": {
+   "bo_cham_porsona": 0.8758,
+   "seqeval": 0.8758,
+   "trong_bao_cao": 0.8758,
+   "dung": 275,
+   "thua": 34,
+   "sot": 44,
+   "khop": true
+  }
+ }
+}

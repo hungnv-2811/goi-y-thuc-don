@@ -1,0 +1,74 @@
+{
+ "model": "vinai/phobert-base-v2",
+ "device": "CPU (11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, 4 luồng)",
+ "ner_epochs": 15,
+ "intent_epochs": 6,
+ "ner_train_seconds": 2117.2,
+ "intent_train_seconds": 775.9,
+ "ms_per_sentence": 19.03,
+ "results": {
+  "test": {
+   "n": 245,
+   "ner_f1_micro": 0.871,
+   "ner_f1_macro": 0.8783,
+   "per_label_f1": {
+    "BUA": 0.796,
+    "CAN_NANG": 0.941,
+    "CHE_DO_AN": 0.588,
+    "CHIEU_CAO": 1.0,
+    "DON_VI": 1.0,
+    "GIOI_TINH": 0.786,
+    "KIENG": 0.706,
+    "MON": 0.941,
+    "MUC_TIEU": 0.975,
+    "NGAN_SACH": 1.0,
+    "SO_LUONG": 1.0,
+    "TUOI": 1.0,
+    "VAN_DONG": 0.685
+   },
+   "intent_acc": 0.9959,
+   "intent_f1_macro": 0.9956
+  },
+  "test_viet_tay": {
+   "n": 101,
+   "ner_f1_micro": 0.8858,
+   "ner_f1_macro": 0.8815,
+   "per_label_f1": {
+    "BUA": 0.882,
+    "CAN_NANG": 0.941,
+    "CHE_DO_AN": 0.769,
+    "CHIEU_CAO": 1.0,
+    "DON_VI": 1.0,
+    "GIOI_TINH": 0.667,
+    "KIENG": 0.737,
+    "MON": 0.873,
+    "MUC_TIEU": 0.945,
+    "NGAN_SACH": 1.0,
+    "SO_LUONG": 1.0,
+    "TUOI": 1.0,
+    "VAN_DONG": 0.645
+   },
+   "intent_acc": 1.0,
+   "intent_f1_macro": 1.0
+  },
+  "test_sinh_mau": {
+   "n": 144,
+   "ner_f1_micro": 0.8563,
+   "ner_f1_macro": 0.7957,
+   "per_label_f1": {
+    "BUA": 0.734,
+    "CHE_DO_AN": 0.0,
+    "DON_VI": 1.0,
+    "GIOI_TINH": 0.842,
+    "KIENG": 0.681,
+    "MON": 1.0,
+    "MUC_TIEU": 1.0,
+    "SO_LUONG": 1.0,
+    "TUOI": 1.0,
+    "VAN_DONG": 0.7
+   },
+   "intent_acc": 0.9931,
+   "intent_f1_macro": 0.9931
+  }
+ }
+}

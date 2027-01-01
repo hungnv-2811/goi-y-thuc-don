@@ -1,0 +1,163 @@
+# Câu viết tay có gán nhãn (ngoài 40 câu trong scripts/build_nlp_samples.py). Mỗi dòng: Ý_ĐỊNH<TAB>câu đánh dấu [cụm](NHÃN)
+# Quy ước: CAN_NANG, CHIEU_CAO không gồm từ "nặng", "cao"; SO_LUONG chỉ là con số, DON_VI là đơn vị (kể cả gam).
+YEU_CAU_THUC_DON	Em là [sinh viên](VAN_DONG) [nữ](GIOI_TINH), [20 tuổi](TUOI), [52 cân](CAN_NANG), muốn [giảm 3 kg](MUC_TIEU) trước Tết
+YEU_CAU_THUC_DON	Anh [35 tuổi](TUOI), nặng [82kg](CAN_NANG), cao [1m72](CHIEU_CAO), [ngồi máy tính cả ngày](VAN_DONG), cần [giảm mỡ bụng](MUC_TIEU)
+YEU_CAU_THUC_DON	Lên giúp mình thực đơn [eat clean](CHE_DO_AN) cả tuần, mình đang [giảm cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Mình [ăn keto](CHE_DO_AN) được 2 tuần rồi, gợi ý thực đơn hôm nay đi
+YEU_CAU_THUC_DON	Cho tôi thực đơn [4 bữa](BUA) một ngày, tôi [nam](GIOI_TINH), [28 tuổi](TUOI), muốn [tăng cơ](MUC_TIEU)
+YEU_CAU_THUC_DON	Tôi [ăn chay trường](CHE_DO_AN), [không ăn trứng sữa](KIENG), lên thực đơn [giữ cân](MUC_TIEU)
+YEU_CAU_THUC_DON	mình [nữ](GIOI_TINH) [45kg](CAN_NANG) [1m55](CHIEU_CAO) gầy quá muốn [tăng cân](MUC_TIEU) ạ
+YEU_CAU_THUC_DON	Gợi ý thực đơn [Địa Trung Hải](CHE_DO_AN) cho người [ít vận động](VAN_DONG)
+YEU_CAU_THUC_DON	Em [bị dị ứng tôm cua](KIENG), muốn ăn [nhiều đạm](CHE_DO_AN) để [tăng cơ](MUC_TIEU)
+YEU_CAU_THUC_DON	Thực đơn cho [mẹ tôi](GIOI_TINH) [58 tuổi](TUOI), [ăn nhạt](CHE_DO_AN), [không ăn được đồ cay](KIENG)
+YEU_CAU_THUC_DON	Mình muốn [duy trì cân nặng](MUC_TIEU), [tập yoga 3 buổi mỗi tuần](VAN_DONG)
+YEU_CAU_THUC_DON	Lập thực đơn [low carb](CHE_DO_AN) giúp mình với, [nam](GIOI_TINH) [90 ký](CAN_NANG)
+YEU_CAU_THUC_DON	Tôi làm [thợ xây](VAN_DONG), [40 tuổi](TUOI), cần thực đơn đủ sức, [giữ cân](MUC_TIEU) thôi
+YEU_CAU_THUC_DON	Em muốn [siết cân](MUC_TIEU) nhưng [không ăn được cá](KIENG), em [nữ](GIOI_TINH) [26 tuổi](TUOI)
+YEU_CAU_THUC_DON	Mình [ăn chay có cá](CHE_DO_AN), lên thực đơn [3 bữa](BUA) nhé
+YEU_CAU_THUC_DON	Có thực đơn nào [ít tinh bột](CHE_DO_AN) mà vẫn ăn món Việt không, mình [giảm cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Tôi cao [170cm](CHIEU_CAO) nặng [75 kg](CAN_NANG), [chạy bộ 5km mỗi ngày](VAN_DONG), muốn [giảm mỡ](MUC_TIEU)
+YEU_CAU_THUC_DON	Ngân sách tầm [60 nghìn một ngày](NGAN_SACH), lên thực đơn [rẻ](CHE_DO_AN) giúp em
+YEU_CAU_THUC_DON	Mình [không ăn thịt đỏ](KIENG), chỉ ăn gà và cá, muốn [giữ dáng](MUC_TIEU)
+YEU_CAU_THUC_DON	Lên thực đơn [paleo](CHE_DO_AN) cả tuần giúp tôi
+YEU_CAU_THUC_DON	Tui [nam](GIOI_TINH) [19t](TUOI), [58kg](CAN_NANG), [1m78](CHIEU_CAO), [đá bóng 3 buổi một tuần](VAN_DONG), muốn [tăng cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Gợi ý thực đơn [ăn chay linh hoạt](CHE_DO_AN), thỉnh thoảng ăn thịt
+YEU_CAU_THUC_DON	Chồng em [dị ứng lạc](KIENG), lên thực đơn cho cả nhà [giữ cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Mình đang [cho con bú](VAN_DONG) nên cần ăn [nhiều rau](CHE_DO_AN), [không ăn được hành](KIENG)
+YEU_CAU_THUC_DON	Thực đơn [6 bữa nhỏ](BUA) một ngày để [tăng cơ](MUC_TIEU) nhé
+YEU_CAU_THUC_DON	Toi [nu](GIOI_TINH) [30 tuoi](TUOI) muon [giam can](MUC_TIEU), [an chay](CHE_DO_AN)
+YEU_CAU_THUC_DON	Lên menu tuần sau cho mình, [không ăn nội tạng](KIENG), [ít dầu mỡ](CHE_DO_AN)
+YEU_CAU_THUC_DON	Tôi [nam](GIOI_TINH), cao [1m65](CHIEU_CAO) hơi thấp, nặng [68kg](CAN_NANG), muốn [giảm 4 cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Em [17 tuổi](TUOI) [con gái](GIOI_TINH), muốn [giảm cân](MUC_TIEU) mà vẫn đủ chất
+YEU_CAU_THUC_DON	Tư vấn thực đơn [thuần chay](CHE_DO_AN), [tập gym 5 buổi](VAN_DONG), mục tiêu [tăng cơ](MUC_TIEU)
+YEU_CAU_THUC_DON	Ông nhà tôi [70 tuổi](TUOI), [ăn mềm](CHE_DO_AN), [kiêng đồ ngọt](KIENG)
+YEU_CAU_THUC_DON	Cho mình thực đơn [2 bữa](BUA) vì mình [nhịn ăn sáng](VAN_DONG), mục tiêu [giảm cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Mình có sẵn gạo, trứng, đậu phụ, lên thực đơn [rẻ](CHE_DO_AN) dùng mấy thứ đó nhé
+YEU_CAU_THUC_DON	Tôi [không uống sữa](KIENG), [không ăn hải sản](KIENG), muốn [giữ cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Thực đơn [giảm cân](MUC_TIEU) cho người [làm ca đêm](VAN_DONG)
+YEU_CAU_THUC_DON	Em [nữ](GIOI_TINH), cao [158](CHIEU_CAO), nặng [60](CAN_NANG), muốn xuống [55kg](MUC_TIEU)
+YEU_CAU_THUC_DON	Gợi ý cho mình thực đơn [ăn sạch](CHE_DO_AN) khoảng [100 nghìn mỗi ngày](NGAN_SACH)
+YEU_CAU_THUC_DON	Mình [ăn chay](CHE_DO_AN) ngày rằm, hôm nay lên thực đơn chay giúp nhé
+YEU_CAU_THUC_DON	Cần thực đơn [tăng cân](MUC_TIEU) cho [nam](GIOI_TINH) [23 tuổi](TUOI) [1m80](CHIEU_CAO) [62kg](CAN_NANG)
+YEU_CAU_THUC_DON	Mình [kiêng thịt lợn](KIENG), [ăn ít muối](CHE_DO_AN), lên thực đơn hôm nay
+YEU_CAU_THUC_DON	Làm ơn lên thực đơn [keto](CHE_DO_AN) [không có trứng](KIENG)
+YEU_CAU_THUC_DON	Tôi [đi bộ 1 tiếng mỗi tối](VAN_DONG), muốn [giữ cân](MUC_TIEU), [ăn nhẹ](CHE_DO_AN) buổi tối
+YEU_CAU_THUC_DON	Thực đơn [tăng cơ giảm mỡ](MUC_TIEU) cho người [tập tạ](VAN_DONG)
+YEU_CAU_THUC_DON	Em [đang ôn thi](VAN_DONG), muốn thực đơn [đủ chất](CHE_DO_AN) mà [không tăng cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Mình nặng [95kg](CAN_NANG) cần [giảm cân](MUC_TIEU) gấp, [ít vận động](VAN_DONG)
+YEU_CAU_THUC_DON	Gợi ý thực đơn [5 bữa](BUA) cho bà bầu... à không, cho mình [giữ cân](MUC_TIEU) thôi
+YEU_CAU_THUC_DON	Mình [không ăn được mì chính](KIENG), lên thực đơn hôm nay nhé
+YEU_CAU_THUC_DON	Cho tôi thực đơn khoảng [1500 calo](MUC_TIEU) một ngày
+YEU_CAU_THUC_DON	Muốn ăn khoảng [2000 kcal](MUC_TIEU) mỗi ngày, [ăn chay](CHE_DO_AN), lên giúp mình
+YEU_CAU_THUC_DON	Mình [nam](GIOI_TINH) [33 tuổi](TUOI), [lái xe cả ngày](VAN_DONG), muốn [bớt bụng](MUC_TIEU)
+YEU_CAU_THUC_DON	Lên thực đơn cả tuần [không lặp món](CHE_DO_AN) giúp mình
+YEU_CAU_THUC_DON	Em [bơi 3 buổi mỗi tuần](VAN_DONG), [nữ](GIOI_TINH) [50kg](CAN_NANG), muốn [săn chắc](MUC_TIEU)
+YEU_CAU_THUC_DON	Thực đơn cho người [kiêng gluten](KIENG) có được không
+YEU_CAU_THUC_DON	Mình [ăn kiêng ít đường](CHE_DO_AN) vì sợ béo, [giữ cân](MUC_TIEU) thôi
+YEU_CAU_THUC_DON	Lên thực đơn [ăn chay](CHE_DO_AN) cho [ông](GIOI_TINH) [65 tuổi](TUOI) [ít vận động](VAN_DONG)
+YEU_CAU_THUC_DON	Tôi [52kg](CAN_NANG), [1m62](CHIEU_CAO), muốn [tăng 3kg](MUC_TIEU) trong tháng này
+YEU_CAU_THUC_DON	Mình [dị ứng đậu nành](KIENG), không ăn đậu phụ được, lên thực đơn [giảm cân](MUC_TIEU)
+YEU_CAU_THUC_DON	Gợi ý thực đơn [ít calo](CHE_DO_AN) mà no lâu
+YEU_CAU_THUC_DON	Mình [tập crossfit hằng ngày](VAN_DONG), cần [nhiều tinh bột](CHE_DO_AN) để [giữ sức](MUC_TIEU)
+YEU_CAU_THUC_DON	Lên thực đơn [giảm cân](MUC_TIEU), ngân sách [dưới 80k/ngày](NGAN_SACH), [không ăn cá](KIENG)
+GHI_NHAT_KY	[Sáng](BUA) nay ăn [1](SO_LUONG) [bát](DON_VI) [bún riêu](MON) ở đầu ngõ
+GHI_NHAT_KY	[trưa](BUA) ăn [cơm văn phòng](MON) [1](SO_LUONG) [suất](DON_VI)
+GHI_NHAT_KY	Mình vừa ăn [2](SO_LUONG) [cái](DON_VI) [bánh bao](MON) xong
+GHI_NHAT_KY	[Tối](BUA) nay ăn [lẩu](MON) với bạn, chắc [2](SO_LUONG) [bát](DON_VI)
+GHI_NHAT_KY	[Bữa sáng](BUA): [1](SO_LUONG) [ly](DON_VI) [cà phê sữa](MON) và [1](SO_LUONG) [ổ](DON_VI) [bánh mì trứng](MON)
+GHI_NHAT_KY	ghi giúp mình [trưa](BUA) [1](SO_LUONG) [đĩa](DON_VI) [cơm rang dưa bò](MON)
+GHI_NHAT_KY	[Chiều](BUA) uống [1](SO_LUONG) [cốc](DON_VI) [trà sữa](MON) full topping
+GHI_NHAT_KY	[Tối qua](BUA) ăn [3](SO_LUONG) [bát](DON_VI) [cơm](MON), [đĩa](DON_VI) [thịt kho trứng](MON) với [canh rau ngót](MON)
+GHI_NHAT_KY	Em ăn [150](SO_LUONG) [g](DON_VI) [ức gà](MON) và [100](SO_LUONG) [g](DON_VI) [khoai lang](MON) [bữa trưa](BUA)
+GHI_NHAT_KY	[Sáng](BUA) mình ăn [xôi xéo](MON) [1](SO_LUONG) [gói](DON_VI) nhỏ
+GHI_NHAT_KY	Hôm nay [trưa](BUA) có [2](SO_LUONG) [miếng](DON_VI) [đậu phụ rán](MON) với [1](SO_LUONG) [bát](DON_VI) [cơm](MON)
+GHI_NHAT_KY	[Đêm qua](BUA) đói quá ăn [1](SO_LUONG) [gói](DON_VI) [mì tôm](MON)
+GHI_NHAT_KY	[Bữa phụ](BUA) ăn [1](SO_LUONG) [quả](DON_VI) [táo](MON)
+GHI_NHAT_KY	[sáng nay](BUA) mik ăn [bánh cuốn](MON) [1](SO_LUONG) [đĩa](DON_VI) nhé
+GHI_NHAT_KY	[Trưa](BUA) ăn [bún chả](MON) hết [1](SO_LUONG) [suất](DON_VI) to
+GHI_NHAT_KY	Vừa xong [bữa tối](BUA): [cá thu sốt cà chua](MON), [rau muống xào tỏi](MON), [2](SO_LUONG) [bát](DON_VI) [cơm](MON)
+GHI_NHAT_KY	[Chiều nay](BUA) ăn [nửa](SO_LUONG) [quả](DON_VI) [dứa](MON)
+GHI_NHAT_KY	[Sáng](BUA) uống [1](SO_LUONG) [hộp](DON_VI) [sữa tươi](MON) thôi
+GHI_NHAT_KY	Mình ăn [4](SO_LUONG) [xiên](DON_VI) [thịt nướng](MON) [tối qua](BUA)
+GHI_NHAT_KY	[Trưa](BUA) công ty có [gà luộc](MON), [canh bí](MON) và [cơm](MON), mình ăn [1](SO_LUONG) [bát](DON_VI) [rưỡi](SO_LUONG) cơm
+GHI_NHAT_KY	[Buổi sáng](BUA) ăn [1](SO_LUONG) [bát](DON_VI) [cháo sườn](MON) với [quẩy](MON)
+GHI_NHAT_KY	Ghi nhật ký: [tối](BUA) [1](SO_LUONG) [bát](DON_VI) [miến lươn](MON)
+GHI_NHAT_KY	[Trưa](BUA) nay ăn [hai](SO_LUONG) [cái](DON_VI) [bánh chưng](MON) rán
+GHI_NHAT_KY	Mới ăn [1](SO_LUONG) [cốc](DON_VI) [chè thập cẩm](MON) [chiều](BUA) nay
+GHI_NHAT_KY	[Sáng](BUA) ăn [phở gà](MON), [tô](DON_VI) lớn
+GHI_NHAT_KY	[Tối](BUA) ăn [200](SO_LUONG) [gram](DON_VI) [thịt bò luộc](MON) với [rau cải luộc](MON)
+GHI_NHAT_KY	Hôm nay [sáng](BUA) không ăn gì, [trưa](BUA) ăn [1](SO_LUONG) [suất](DON_VI) [cơm tấm](MON)
+GHI_NHAT_KY	[Bữa trưa](BUA) gồm [cơm](MON), [tôm rang](MON), [canh cua](MON)
+GHI_NHAT_KY	Ăn [3](SO_LUONG) [cuốn](DON_VI) [nem lụi](MON) [trưa](BUA) nay
+GHI_NHAT_KY	[sáng](BUA) an [1](SO_LUONG) [bat](DON_VI) [pho bo](MON)
+GHI_NHAT_KY	Tối nay đi nhậu, ăn [lạc luộc](MON) với [nem chua](MON) và uống [3](SO_LUONG) [lon](DON_VI) [bia](MON)
+GHI_NHAT_KY	[Trưa](BUA) mình ăn [salad ức gà](MON) [1](SO_LUONG) [hộp](DON_VI)
+GHI_NHAT_KY	Mình vừa uống [1](SO_LUONG) [ly](DON_VI) [sinh tố bơ](MON)
+GHI_NHAT_KY	[Bữa sáng](BUA) mình ăn [2](SO_LUONG) [lát](DON_VI) [bánh mì đen](MON) với [1](SO_LUONG) [quả](DON_VI) [trứng ốp](MON)
+GHI_NHAT_KY	[Tối](BUA) ăn [1](SO_LUONG) [đĩa](DON_VI) [mỳ xào bò](MON)
+GHI_NHAT_KY	[Trưa](BUA) ăn [bún ốc](MON), [1](SO_LUONG) [bát](DON_VI) đầy
+GHI_NHAT_KY	Ghi lại: [sáng](BUA) [1](SO_LUONG) [củ](DON_VI) [khoai lang luộc](MON), [1](SO_LUONG) [hộp](DON_VI) [sữa chua không đường](MON)
+GHI_NHAT_KY	[Chiều](BUA) ăn vặt [1](SO_LUONG) [đĩa](DON_VI) [bánh tôm](MON)
+GHI_NHAT_KY	[Tối](BUA) mình ăn [nửa](SO_LUONG) [bát](DON_VI) [cơm](MON) với [đậu phụ sốt cà chua](MON)
+GHI_NHAT_KY	[trưa](BUA) ăn [mì quảng](MON) [1](SO_LUONG) [tô](DON_VI)
+GHI_NHAT_KY	[Sáng](BUA) ăn [bánh bèo](MON) [1](SO_LUONG) [đĩa](DON_VI) [10](SO_LUONG) [chén](DON_VI)
+GHI_NHAT_KY	Vừa ăn [3](SO_LUONG) [quả](DON_VI) [trứng luộc](MON) sau khi tập
+GHI_NHAT_KY	[Bữa tối](BUA) hôm qua: [lẩu thái](MON), ăn khá nhiều
+GHI_NHAT_KY	Hôm nay [trưa](BUA) ăn [1](SO_LUONG) [suất](DON_VI) [bún đậu mắm tôm](MON) đầy đủ
+GHI_NHAT_KY	[sáng](BUA) uống [2](SO_LUONG) [cốc](DON_VI) [sữa đậu nành](MON)
+GHI_NHAT_KY	Ăn [1](SO_LUONG) [chiếc](DON_VI) [bánh khoái](MON) [trưa](BUA) nay
+GHI_NHAT_KY	[Tối](BUA) ăn [cơm](MON) nhà: [cá rô phi rán](MON), [canh chua](MON), [bắp cải luộc](MON)
+GHI_NHAT_KY	Chiều nay em ăn [2](SO_LUONG) [quả](DON_VI) [chuối](MON) với [1](SO_LUONG) [nắm](DON_VI) [lạc](MON)
+GHI_NHAT_KY	[Trưa](BUA) ăn [phở bò tái](MON) [1](SO_LUONG) [bát](DON_VI) đặc biệt
+GHI_NHAT_KY	Sáng sớm ăn [1](SO_LUONG) [bắp](DON_VI) [ngô luộc](MON)
+GHI_NHAT_KY	[Bữa trưa](BUA) [1](SO_LUONG) [hộp](DON_VI) [cơm gà](MON) mang từ nhà
+GHI_NHAT_KY	Mình ghi [tối](BUA) ăn [100](SO_LUONG) [gam](DON_VI) [cơm](MON), [150](SO_LUONG) [gam](DON_VI) [cá hồi](MON)
+GHI_NHAT_KY	[Trưa](BUA) đi ăn cỗ, ăn [nem rán](MON), [gà luộc](MON), [xôi gấc](MON)
+GHI_NHAT_KY	[Sáng](BUA) mình ăn [1](SO_LUONG) [bát](DON_VI) [mỳ vằn thắn](MON)
+GHI_NHAT_KY	Vừa uống [1](SO_LUONG) [cốc](DON_VI) [nước cam](MON) [bữa phụ](BUA)
+GHI_NHAT_KY	[Tối](BUA) ăn [gà kho gừng](MON) với [1](SO_LUONG) [bát](DON_VI) [cơm](MON)
+GHI_NHAT_KY	[sáng](BUA) ăn [bánh mỳ patê](MON) [nửa](SO_LUONG) [ổ](DON_VI)
+GHI_NHAT_KY	[Trưa](BUA) ăn [1](SO_LUONG) [đĩa](DON_VI) [cơm rang](MON) và [1](SO_LUONG) [bát](DON_VI) [canh cà chua trứng](MON)
+GHI_NHAT_KY	[Bữa phụ chiều](BUA) có [1](SO_LUONG) [cốc](DON_VI) [chè đỗ xanh](MON)
+GHI_NHAT_KY	Ăn [1](SO_LUONG) [suất](DON_VI) [bún bò nam bộ](MON) [trưa](BUA)
+GHI_NHAT_KY	[Tối qua](BUA) ăn [2](SO_LUONG) [cái](DON_VI) [bánh bột lọc](MON) với [1](SO_LUONG) [bát](DON_VI) [chè hạt sen](MON)
+DOI_MON	Mình không ăn được [mướp đắng](MON), đổi món khác nhé
+DOI_MON	Thay [thịt kho trứng](MON) bằng món nào [ít mỡ](CHE_DO_AN) hơn
+DOI_MON	[Bữa sáng](BUA) mai cho mình ăn [xôi](MON) thay vì [bánh mì](MON)
+DOI_MON	Đổi [canh chua cá](MON) thành [canh rau ngót](MON) giúp em
+DOI_MON	Món [cá thu](MON) tanh quá, đổi đi
+DOI_MON	Không thích [bò luộc](MON) đâu
+DOI_MON	Cho em đổi toàn bộ [bữa trưa](BUA) nhé
+DOI_MON	Bỏ [chè](MON) đi, [bữa phụ](BUA) ăn [hoa quả](MON) thôi
+DOI_MON	[Tôm hấp](MON) đắt quá, thay món rẻ hơn
+DOI_MON	Đổi [phở bò](MON) thành [phở gà](MON)
+DOI_MON	Mình chán [cơm](MON) rồi, [tối](BUA) nay ăn [bún](MON) được không
+DOI_MON	[Bữa tối](BUA) bỏ [nem rán](MON) vì [nhiều dầu](CHE_DO_AN)
+DOI_MON	Thay [sữa bò](MON) bằng [sữa chua](MON) nhé
+DOI_MON	doi [ga luoc](MON) sang [ga kho gung](MON)
+DOI_MON	Không muốn ăn [đậu phụ](MON) nữa, toàn đậu phụ
+DOI_MON	Đổi giúp mình [món mặn](MON) [bữa trưa](BUA)
+DOI_MON	Cho mình món khác thay [rau muống luộc](MON)
+DOI_MON	[Sáng](BUA) mai muốn ăn [bánh cuốn](MON), đổi lại giúp
+DOI_MON	[Cháo lòng](MON) mình không ăn được, [kiêng nội tạng](KIENG)
+DOI_MON	Đổi [mực xào](MON) vì mình [dị ứng mực](KIENG)
+DOI_MON	Đổi hết món [có thịt bò](KIENG) giúp mình
+DOI_MON	Món [canh khoai tây](MON) này nấu lâu quá, đổi món nhanh hơn
+DOI_MON	Thay [khoai tây luộc](MON) bằng [ngô luộc](MON)
+DOI_MON	Mình không thích ăn [nộm](MON), đổi sang [rau luộc](MON)
+DOI_MON	[Bữa phụ](BUA) đổi [caramen](MON) thành [chuối](MON)
+DOI_MON	Ko thích [bún ốc](MON), đổi cái khác đi
+DOI_MON	Thay [cơm trắng](MON) bằng [gạo lứt](MON) được không
+DOI_MON	[Tối](BUA) mai đổi sang món [chay](CHE_DO_AN) nhé
+DOI_MON	Món [sườn xào chua ngọt](MON) [ngọt quá](CHE_DO_AN), đổi giúp
+DOI_MON	Đổi [xôi xéo](MON) vì [nhiều tinh bột](CHE_DO_AN) quá
+DOI_MON	Đừng cho mình ăn [trứng hấp](MON) nữa
+DOI_MON	Đổi [bữa sáng](BUA) sang [phở](MON) đi
+DOI_MON	Thay [canh cải](MON) bằng [canh bí đỏ](MON)
+DOI_MON	Cho món khác thay [bánh mì xíu mại](MON) vào [sáng](BUA) thứ ba
+DOI_MON	Mình không ăn [tôm rang thịt](MON) được vì [dị ứng tôm](KIENG)
+DOI_MON	[Đậu phụ nhồi thịt](MON) làm mất công quá, đổi món đơn giản hơn
+DOI_MON	[Bữa trưa](BUA) thứ năm đổi [bún chả](MON) thành [cơm](MON)
+DOI_MON	Đổi [cam](MON) sang [táo](MON) giúp mình
+DOI_MON	Bỏ hết [đồ chiên rán](KIENG) ra khỏi thực đơn
+DOI_MON	Món [gà tần](MON) thay bằng [gà luộc](MON)

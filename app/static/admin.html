@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Quản trị – Bữa Nhà</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+<style>
+#login { width: min(400px, calc(100vw - 32px)); margin: 12vh auto 0; padding: 26px; } #out2 { display: none; } @media (max-width: 860px) { #out2 { display: block; } }
+.adm td, .adm th { padding: 10px 10px 10px 0; text-align: left; border-top: 1px solid var(--line); font-size: 15px; } .adm th { border: 0; color: var(--soft); font-weight: 500; font-size: 13.5px; white-space: nowrap; } .adm td:last-child { text-align: right; } .adm .r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; } .adm tr.off { opacity: .55; } .scroll { overflow-x: auto; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; } .kv { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.find { flex: 1 1 220px; max-width: 360px; } .ln { display: grid; grid-template-columns: minmax(0, 1fr) 72px 72px 72px 40px; gap: 6px; } .ln input { padding: 8px; } .chk { display: flex; flex-wrap: wrap; gap: 6px 16px; } .chk label { display: inline-flex; gap: 7px; align-items: center; font-size: 15px; } .chk input { width: 18px; min-height: 18px; accent-color: var(--leaf); } dialog.wide { width: min(720px, calc(100vw - 32px)); }
+@media (max-width: 560px) { .ln { grid-template-columns: 1fr 1fr 1fr 40px; } .ln input:first-child { grid-column: 1 / -1; } }
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<form id="login" class="panel stack" hidden><div><h1>Quản trị</h1><p class="soft">Dành cho người quản lý danh mục món ăn.</p></div>
+  <label class="f">Tên đăng nhập<input name="username" autocomplete="username" autocapitalize="none" required></label>
+  <label class="f">Mật khẩu<input name="password" type="password" autocomplete="current-password" required></label>
+  <div id="lerr"></div><button class="btn main">Đăng nhập</button><a href="/" class="sm">Về trang thực đơn</a></form>
+<div class="shell" id="shell" hidden>
+  <nav class="rail" aria-label="Quản trị"><a class="brand" href="#tong-quan">Quản trị</a>
+    <a class="nav" href="#tong-quan" data-nav="tong-quan"><svg viewBox="0 0 24 24"><path d="M4 12l8-8 8 8M6 10v10h12V10"/></svg><span>Tổng quan</span></a>
+    <a class="nav" href="#mon" data-nav="mon"><svg viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0zM9 7c0-2 1.5-2 1.5-4M14 7c0-2 1.5-2 1.5-4"/></svg><span>Món ăn</span></a>
+    <a class="nav" href="#nguyen-lieu" data-nav="nguyen-lieu"><svg viewBox="0 0 24 24"><path d="M4 9h16l-1.6 11H5.6zM8 9l4-6 4 6"/></svg><span>Nguyên liệu</span></a>
+    <a class="nav" href="#che-do" data-nav="che-do"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><span>Chế độ ăn</span></a>
+    <a class="nav" href="#nguoi-dung" data-nav="nguoi-dung"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span>Người dùng</span></a>
+    <div class="rail-foot"><span id="who"></span><button class="link" id="out" style="text-align:left">Đăng xuất</button><button class="link" id="pw" style="text-align:left">Đổi mật khẩu</button><a href="/" id="toApp" hidden>Về trang thực đơn</a></div></nav>
+  <main id="main"></main>
+</div>
+<dialog id="sheet" class="wide"><div id="sheetBody"></div></dialog><div id="toast" role="status" aria-live="polite"></div><datalist id="allIng"></datalist><datalist id="cats"></datalist>
+<script src="/static/common.js"></script>
+<script src="/static/admin.js"></script>
+</body>
+</html>

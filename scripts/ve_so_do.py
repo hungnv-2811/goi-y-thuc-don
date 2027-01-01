@@ -177,14 +177,13 @@ def bfd():
     groups = [
         ("Quản lý hồ sơ người dùng", ["Đăng ký, đăng nhập", "Nhập hồ sơ cá nhân", "Chọn chế độ ăn (10 kiểu), món kiêng, ngân sách",
                                       "Chọn số bữa mỗi ngày (2–6)", "Tính BMR, TDEE và macro"]),
-        ("Lập thực đơn", ["Phân tích yêu cầu tiếng Việt (M1)", "Chấm điểm món phù hợp (M2)", "Tối ưu chọn món và định lượng gam (M3)",
+        ("Lập thực đơn", ["Phân tích yêu cầu tiếng Việt", "Chấm điểm món phù hợp", "Tối ưu chọn món và định lượng gam",
                           "Lập thực đơn theo ngày", "Lập thực đơn theo tuần"]),
         ("Đồ có sẵn và đi chợ", ["Khai báo thực phẩm có sẵn", "Ưu tiên dùng thực phẩm có sẵn", "Lập danh sách đi chợ theo ngày, tuần"]),
         ("Nhật ký ăn uống", ["Ghi nhật ký bằng câu tiếng Việt", "Quy đổi khẩu phần ra gam", "Tính lại các bữa còn lại", "Xem lịch sử, tổng kết ngày"]),
-        ("Phản hồi và cá nhân hóa", ["Giữ, đổi, bỏ món", "Gợi ý món thay thế tương đương", "Cập nhật sở thích (M4)"]),
-        ("Quản lý dữ liệu", ["Quản lý nguyên liệu và dinh dưỡng", "Quản lý món và công thức", "Quản lý chế độ ăn và quy tắc",
-                             "Quản lý bảng quy đổi khẩu phần", "Kiểm tra chất lượng dữ liệu"]),
-        ("Huấn luyện và đánh giá mô hình", ["Huấn luyện M1, M2", "Đánh giá, so sánh với baseline", "Triển khai, cập nhật mô hình"]),
+        ("Phản hồi và cá nhân hóa", ["Giữ, đổi, bỏ món", "Gợi ý món thay thế tương đương", "Cập nhật sở thích"]),
+        ("Quản trị", ["Xem tình hình sử dụng, tải dữ liệu", "Quản lý món và công thức", "Quản lý nguyên liệu và giá",
+                      "Quản lý chế độ ăn", "Kiểm tra danh mục", "Phân quyền người dùng"]),
     ]
     CW, GAP, M = 200, 16, 24
     W = M * 2 + len(groups) * CW + (len(groups) - 1) * GAP
@@ -224,61 +223,61 @@ def bfd():
 # 2. Sơ đồ use case
 # =====================================================================
 def usecase():
-    W, H = 1240, 1290
+    """Hai tác nhân của sản phẩm: người dùng và quản trị viên (chăm danh mục, phải xác thực)."""
+    W, H = 1240, 1230
     c = Canvas(W, H)
-    bx, by, bw, bh = 250, 30, 960, 1240
-    c.rect(bx, by, bw, bh, fill="#FAFBFD", stroke=GRAY, sw=1.4, rx=10)
-    c.text(bx + bw / 2, by + 30, "Hệ thống gợi ý thực đơn cá nhân hóa", 17, bold=True, fill=MUTED)
-    RX, RY = 128, 30
-    col1, col2 = 480, 950
+    RX, RY, col1, col2 = 138, 30, 500, 980
+
+    def boundary(y, h, title):
+        c.rect(250, y, 960, h, fill="#FAFBFD", stroke=GRAY, sw=1.4, rx=10)
+        c.text(730, y + 30, title, 17, bold=True, fill=MUTED)
+
+    boundary(30, 1170, "Hệ thống gợi ý thực đơn cá nhân hóa")
 
     def uc(cx, cy, name, fill="#FFFFFF"):
         c.ellipse(cx, cy, RX, RY, fill=fill, stroke=BLUE, sw=1.5)
         c.block(cx, cy, wrap(name, 14.5, RX * 1.6), 14.5)
         return ellipse_shape(cx, cy, RX, RY)
 
-    login = uc(col1, 120, "Đăng nhập")
-    U = [uc(col1, y, n) for y, n in zip([200, 280, 360, 440, 520, 600, 680, 760], [
-        "Cập nhật hồ sơ", "Chọn chế độ ăn, số bữa", "Xem nhu cầu năng lượng", "Lập thực đơn ngày hoặc tuần",
-        "Khai báo thực phẩm có sẵn", "Ghi nhật ký ăn uống", "Đổi, bỏ món", "Xem lịch sử ăn uống"])]
-    A = [uc(col1, y, n) for y, n in zip([880, 960, 1040, 1120, 1200], [
-        "Quản lý nguyên liệu", "Quản lý món và công thức", "Quản lý chế độ ăn",
-        "Huấn luyện, cập nhật mô hình", "Xem báo cáo đánh giá mô hình"])]
+    U = {k: uc(col1, 110 + 80 * i, n) for i, (k, n) in enumerate([
+        ("login", "Đăng ký, đăng nhập"), ("profile", "Cập nhật hồ sơ, món kiêng"), ("plan", "Lập thực đơn ngày hoặc 7 ngày"),
+        ("swap", "Giữ, đổi, bỏ món"), ("eat", "Ghi món đã ăn"), ("shop", "Xem danh sách đi chợ"),
+        ("pantry", "Quản lý đồ có sẵn"), ("diary", "Xem nhật ký ăn uống")])}
+    A = {k: uc(col1, 800 + 80 * i, n) for i, (k, n) in enumerate([
+        ("home", "Xem tình hình sử dụng, tải dữ liệu"), ("dish", "Quản lý món và công thức"), ("ing", "Quản lý nguyên liệu và giá"),
+        ("diet", "Quản lý chế độ ăn"), ("role", "Phân quyền người dùng")])}
     I = {k: uc(col2, y, n, BLUE_FILL) for k, y, n in [
-        ("energy", 250, "Tính nhu cầu năng lượng"), ("shop", 390, "Xem danh sách đi chợ"), ("nlp", 520, "Phân tích câu tiếng Việt"),
-        ("replan", 640, "Tính lại các bữa còn lại"), ("pref", 740, "Cập nhật sở thích")]}
+        ("energy", 150, "Tính nhu cầu năng lượng"), ("allergy", 250, "Lọc món kiêng, dị ứng"), ("say", 350, "Nói bằng câu tiếng Việt"),
+        ("pref", 450, "Cập nhật sở thích"), ("replan", 550, "Tính lại các bữa còn lại"), ("auth", 960, "Xác thực quản trị viên")]}
 
-    def stick(x, y, name):
+    def actor(x, y, name, targets):
+        for t in targets:
+            c.line([(x + 26, y - 14), (t["cx"] - RX, t["cy"])], INK, 1.3)
         c.circle(x, y - 46, 14, fill="#FFFFFF", stroke=INK, sw=1.6)
         c.line([(x, y - 32), (x, y + 4)], INK, 1.6)
         c.line([(x - 22, y - 20), (x + 22, y - 20)], INK, 1.6)
         c.line([(x - 18, y + 34), (x, y + 4), (x + 18, y + 34)], INK, 1.6)
-        c.text(x, y + 56, name, 16, bold=True)
+        c.text(x, y + 58, name, 16, bold=True)
 
-    ux, uy, ax, ay = 110, 440, 110, 1040
-    stick(ux, uy, "Người dùng")
-    stick(ax, ay, "Quản trị viên")
-    for t in [login] + U:
-        c.line([(ux + 26, uy - 14), (t["cx"] - RX, t["cy"])], INK, 1.3)
-    for t in A:
-        c.line([(ax + 26, ay - 14), (t["cx"] - RX, t["cy"])], INK, 1.3)
-    c.line([(ax, ay - 62), (ax, uy + 78)], INK, 1.4)
-    c.polygon([(ax, uy + 64), (ax - 9, uy + 80), (ax + 9, uy + 80)], fill="#FFFFFF", stroke=INK, sw=1.4)
+    actor(110, 404, "Người dùng", U.values())
+    actor(110, 974, "Quản trị viên", A.values())
 
-    def rel(a, b, kind):
+    def rel(a, b, kind, at=0.5):
         p, q = clip(a, b)
         c.arrow([p, q], MUTED, 1.3, dash="7 5", open_=True)
-        c.label((p[0] + q[0]) / 2, (p[1] + q[1]) / 2 + 4, f"«{kind}»", 12.5, italic=True)
+        c.label(p[0] + (q[0] - p[0]) * at, p[1] + (q[1] - p[1]) * at + 4, f"«{kind}»", 12.5, italic=True)
 
-    rel(U[0], I["energy"], "include")
-    rel(U[1], I["energy"], "include")
-    rel(U[2], I["energy"], "include")
-    rel(U[3], I["energy"], "include")
-    rel(I["shop"], U[3], "extend")
-    rel(U[3], I["nlp"], "include")
-    rel(U[5], I["nlp"], "include")
-    rel(U[5], I["replan"], "include")
-    rel(U[6], I["pref"], "include")
+    rel(U["profile"], I["energy"], "include")
+    rel(U["plan"], I["energy"], "include", 0.62)
+    rel(U["plan"], I["allergy"], "include", 0.66)
+    rel(I["say"], U["profile"], "extend", 0.3)
+    rel(I["say"], U["swap"], "extend", 0.4)
+    rel(I["say"], U["eat"], "extend", 0.3)
+    rel(U["swap"], I["pref"], "include", 0.68)
+    rel(U["eat"], I["pref"], "include", 0.5)
+    rel(I["replan"], U["eat"], "extend", 0.45)       # chỉ khi ăn khác thực đơn
+    for a in A.values():
+        rel(a, I["auth"], "include", 0.42)
     c.save("2-use-case")
 
 
@@ -322,8 +321,8 @@ def dfd_context():
 
     flow(user, P, "Hồ sơ, yêu cầu, nhật ký ăn uống, phản hồi về món", -18, -1)
     flow(P, user, "Nhu cầu năng lượng, thực đơn, định lượng gam, danh sách đi chợ", -18, -1)
-    flow(admin, P, "Dữ liệu món, công thức, lệnh huấn luyện", 18, 1)
-    flow(P, admin, "Báo cáo dữ liệu, kết quả đánh giá mô hình", 18, 1)
+    flow(admin, P, "Món, công thức, giá, chế độ ăn", 18, 1)
+    flow(P, admin, "Tình hình sử dụng, lỗi danh mục", 18, 1)
     flow(vdd, P, "Bảng thành phần 853 thực phẩm", 0, 1, 200)
     flow(usda, P, "Thực phẩm bổ sung (ức gà, cơm chín)", 0, -1, 200)
     flow(fc, P, "Tương tác người dùng – công thức", 0, -1, 200)

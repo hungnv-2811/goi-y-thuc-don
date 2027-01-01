@@ -1,0 +1,220 @@
+{
+ "profiles": 200,
+ "so_sanh_phuong_phap": {
+  "MILP (HiGHS)": {
+   "n": 200,
+   "dat_ca_kcal_va_macro_%": 90.0,
+   "kcal_trong_5%_%": 97.0,
+   "bua_trong_10%_%": 73.0,
+   "lech_tb_kcal_%": 0.59,
+   "lech_tb_protein_%": 5.57,
+   "lech_tb_fat_%": 1.68,
+   "lech_tb_carb_%": 0.6,
+   "thoi_gian_tb_s": 0.57,
+   "thoi_gian_p95_s": 2.014,
+   "thoi_gian_max_s": 2.024
+  },
+  "GA": {
+   "n": 200,
+   "dat_ca_kcal_va_macro_%": 56.0,
+   "kcal_trong_5%_%": 94.0,
+   "bua_trong_10%_%": 92.8,
+   "lech_tb_kcal_%": 0.94,
+   "lech_tb_protein_%": 13.63,
+   "lech_tb_fat_%": 7.47,
+   "lech_tb_carb_%": 5.1,
+   "thoi_gian_tb_s": 0.74,
+   "thoi_gian_p95_s": 1.051,
+   "thoi_gian_max_s": 1.161
+  },
+  "Ngẫu nhiên + co giãn": {
+   "n": 200,
+   "dat_ca_kcal_va_macro_%": 1.0,
+   "kcal_trong_5%_%": 24.0,
+   "bua_trong_10%_%": 54.8,
+   "lech_tb_kcal_%": 15.82,
+   "lech_tb_protein_%": 26.45,
+   "lech_tb_fat_%": 30.48,
+   "lech_tb_carb_%": 31.9,
+   "thoi_gian_tb_s": 0.0,
+   "thoi_gian_p95_s": 0.001,
+   "thoi_gian_max_s": 0.001
+  }
+ },
+ "milp_theo_che_do_an": {
+  "Cân bằng": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 100,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 76.6,
+   "lech_tb_kcal_%": 0.23,
+   "lech_tb_protein_%": 0.19,
+   "lech_tb_fat_%": 0.44,
+   "lech_tb_carb_%": 0.27,
+   "thoi_gian_tb_s": 0.88,
+   "thoi_gian_p95_s": 1.951,
+   "thoi_gian_max_s": 2.016
+  },
+  "Ăn chay": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 100,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 75.0,
+   "lech_tb_kcal_%": 0.31,
+   "lech_tb_protein_%": 0.24,
+   "lech_tb_fat_%": 0.7,
+   "lech_tb_carb_%": 0.52,
+   "thoi_gian_tb_s": 0.313,
+   "thoi_gian_p95_s": 1.079,
+   "thoi_gian_max_s": 1.891
+  },
+  "Thuần chay": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 95.0,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 81.5,
+   "lech_tb_kcal_%": 0.38,
+   "lech_tb_protein_%": 1.74,
+   "lech_tb_fat_%": 1.01,
+   "lech_tb_carb_%": 0.56,
+   "thoi_gian_tb_s": 0.236,
+   "thoi_gian_p95_s": 0.691,
+   "thoi_gian_max_s": 1.778
+  },
+  "Chay có cá": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 90.0,
+   "kcal_trong_5%_%": 95.0,
+   "bua_trong_10%_%": 70.9,
+   "lech_tb_kcal_%": 0.68,
+   "lech_tb_protein_%": 1.19,
+   "lech_tb_fat_%": 0.54,
+   "lech_tb_carb_%": 1.31,
+   "thoi_gian_tb_s": 0.253,
+   "thoi_gian_p95_s": 0.922,
+   "thoi_gian_max_s": 1.565
+  },
+  "Linh hoạt": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 100,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 71.1,
+   "lech_tb_kcal_%": 0.29,
+   "lech_tb_protein_%": 0.24,
+   "lech_tb_fat_%": 0.52,
+   "lech_tb_carb_%": 0.26,
+   "thoi_gian_tb_s": 0.993,
+   "thoi_gian_p95_s": 2.015,
+   "thoi_gian_max_s": 2.015
+  },
+  "Ít tinh bột": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 95.0,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 73.0,
+   "lech_tb_kcal_%": 0.26,
+   "lech_tb_protein_%": 1.09,
+   "lech_tb_fat_%": 0.55,
+   "lech_tb_carb_%": 0.25,
+   "thoi_gian_tb_s": 0.901,
+   "thoi_gian_p95_s": 2.022,
+   "thoi_gian_max_s": 2.024
+  },
+  "Keto": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 25.0,
+   "kcal_trong_5%_%": 80.0,
+   "bua_trong_10%_%": 72.7,
+   "lech_tb_kcal_%": 2.46,
+   "lech_tb_protein_%": 48.72,
+   "lech_tb_fat_%": 11.74,
+   "lech_tb_carb_%": 0.29,
+   "thoi_gian_tb_s": 0.346,
+   "thoi_gian_p95_s": 1.425,
+   "thoi_gian_max_s": 2.013
+  },
+  "Địa Trung Hải": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 100,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 67.4,
+   "lech_tb_kcal_%": 0.3,
+   "lech_tb_protein_%": 0.22,
+   "lech_tb_fat_%": 0.61,
+   "lech_tb_carb_%": 0.31,
+   "thoi_gian_tb_s": 0.896,
+   "thoi_gian_p95_s": 2.017,
+   "thoi_gian_max_s": 2.017
+  },
+  "Paleo": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 95.0,
+   "kcal_trong_5%_%": 95.0,
+   "bua_trong_10%_%": 67.4,
+   "lech_tb_kcal_%": 0.79,
+   "lech_tb_protein_%": 1.96,
+   "lech_tb_fat_%": 0.33,
+   "lech_tb_carb_%": 1.92,
+   "thoi_gian_tb_s": 0.398,
+   "thoi_gian_p95_s": 1.266,
+   "thoi_gian_max_s": 1.29
+  },
+  "Thực phẩm nguyên chất": {
+   "n": 20,
+   "dat_ca_kcal_va_macro_%": 100,
+   "kcal_trong_5%_%": 100,
+   "bua_trong_10%_%": 76.1,
+   "lech_tb_kcal_%": 0.24,
+   "lech_tb_protein_%": 0.15,
+   "lech_tb_fat_%": 0.31,
+   "lech_tb_carb_%": 0.29,
+   "thoi_gian_tb_s": 0.485,
+   "thoi_gian_p95_s": 1.404,
+   "thoi_gian_max_s": 2.017
+  }
+ },
+ "milp_so_lan_noi_rang_buoc": 0,
+ "ablation_do_co_san": [
+  {
+   "thuong_do_co_san": true,
+   "ti_le_khoi_luong_lay_tu_do_co_san_%": 49.4,
+   "dat_%": 89.0
+  },
+  {
+   "thuong_do_co_san": false,
+   "ti_le_khoi_luong_lay_tu_do_co_san_%": 17.6,
+   "dat_%": 89.0
+  }
+ ],
+ "ablation_so_thich": [
+  {
+   "trong_so_so_thich": 0.0,
+   "diem_so_thich_tb_mon_duoc_chon": 0.505,
+   "dat_%": 89.0
+  },
+  {
+   "trong_so_so_thich": 0.03,
+   "diem_so_thich_tb_mon_duoc_chon": 0.762,
+   "dat_%": 89.0
+  },
+  {
+   "trong_so_so_thich": 0.1,
+   "diem_so_thich_tb_mon_duoc_chon": 0.772,
+   "dat_%": 89.0
+  },
+  {
+   "trong_so_so_thich": 0.3,
+   "diem_so_thich_tb_mon_duoc_chon": 0.789,
+   "dat_%": 85.0
+  }
+ ],
+ "thuc_don_tuan": {
+  "so_ho_so": 30,
+  "so_mon_khac_nhau_tb": 30.2,
+  "lap_toi_da_2_lan_%": 73.3,
+  "dung_gioi_han_nhom_%": 100,
+  "ngay_dat_%": 81.9,
+  "ngay_phai_noi_rang_buoc": 35,
+  "thoi_gian_tb_moi_tuan_s": 4.97
+ }
+}

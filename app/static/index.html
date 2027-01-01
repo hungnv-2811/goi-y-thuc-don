@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bữa Nhà – thực đơn món Việt</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d5b43'/%3E%3Cpath d='M6 15h20a10 10 0 0 1-20 0z' fill='%23fff'/%3E%3Cpath d='M12 11c0-3 2-3 2-6M18 11c0-3 2-3 2-6' stroke='%23f2b84b' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<div class="shell" id="shell" hidden>
+  <nav class="rail" aria-label="Chính">
+    <a class="brand" href="#/thuc-don">Bữa Nhà</a>
+    <a class="nav" href="#/thuc-don" data-nav="thuc-don"><svg viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0zM9 7c0-2 1.5-2 1.5-4M14 7c0-2 1.5-2 1.5-4"/></svg><span>Thực đơn</span></a>
+    <a class="nav" href="#/di-cho" data-nav="di-cho"><svg viewBox="0 0 24 24"><path d="M4 9h16l-1.6 11H5.6zM8 9l4-6 4 6"/></svg><span>Đi chợ</span></a>
+    <a class="nav" href="#/nhat-ky" data-nav="nhat-ky"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Nhật ký</span></a>
+    <a class="nav" href="#/ho-so" data-nav="ho-so"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span>Hồ sơ</span></a>
+    <div class="rail-foot" id="account"></div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="welcome" hidden></div>
+<dialog id="sheet"><div id="sheetBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<datalist id="ingList"></datalist>
+<script src="/static/common.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

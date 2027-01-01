@@ -1,45 +1,45 @@
 ma_mon,ten_mon,nhom,bua,chay,thuy_san,ma_vdd,nguon_dinh_duong
-M001,Phở bò chín,mon_nuoc,sang;trua,0,0,15065,vdd_mon_an
-M002,Phở bò tái,mon_nuoc,sang;trua,0,0,15066,vdd_mon_an
-M003,Phở gà,mon_nuoc,sang;trua,0,0,15067,vdd_mon_an
-M004,Bún bò Nam bộ,mon_nuoc,sang;trua,0,0,15033,vdd_mon_an
-M005,Bún chả,mon_nuoc,trua,0,0,15034,vdd_mon_an
-M006,Bún cua,mon_nuoc,sang;trua,0,1,15035,vdd_mon_an
-M007,Bún đậu,mon_nuoc,trua,0,1,15036,vdd_mon_an
-M008,Bún nem,mon_nuoc,trua,0,0,15038,vdd_mon_an
-M009,Bún ốc,mon_nuoc,sang;trua,0,1,15039,vdd_mon_an
-M010,Bánh cuốn,mon_sang,sang,0,0,15009,vdd_mon_an
-M011,Bánh cuốn nóng nhân thịt,mon_sang,sang,0,0,15010,vdd_mon_an
-M012,Bánh mỳ patê,mon_sang,sang,0,0,15024,vdd_mon_an
-M013,Bánh mì xíu mại,mon_sang,sang,0,0,15023,vdd_mon_an
-M014,Xôi xéo,mon_sang,sang,1,0,15073,vdd_mon_an
-M015,Xôi lạc,mon_sang,sang,1,0,15071,vdd_mon_an
-M016,Xôi gấc,mon_sang,sang,1,0,15070,vdd_mon_an
-M017,Xôi đỗ xanh,mon_sang,sang,1,0,15069,vdd_mon_an
-M018,Xôi ngô,mon_sang,sang,1,0,15072,vdd_mon_an
-M019,Xôi đỗ đen,mon_sang,sang,1,0,15078,vdd_mon_an
-M020,Cháo sườn,mon_sang,sang;toi,0,0,15043,vdd_mon_an
-M021,Cháo lòng,mon_sang,sang,0,0,15042,vdd_mon_an
-M022,Miến ngan,mon_nuoc,sang;trua,0,0,15059,vdd_mon_an
-M023,Miến lươn,mon_nuoc,sang;trua,0,1,15058,vdd_mon_an
-M024,Mỳ vằn thắn,mon_nuoc,sang;toi,0,0,15060,vdd_mon_an
-M025,Mỳ xào,mon_chinh,trua;toi,0,0,15061,vdd_mon_an
-M026,Cơm rang,mon_chinh,trua;toi,0,0,15056,vdd_mon_an
-M027,Nem rán,mon_man,trua;toi,0,0,15063,vdd_mon_an
-M028,Nem lụi,mon_man,trua;toi,0,0,15062,vdd_mon_an
-M029,Gà tần,mon_man,trua;toi,0,0,15057,vdd_mon_an
-M030,Thịt xiên nướng,mon_man,trua;toi,0,0,15068,vdd_mon_an
-M031,Nộm tai lợn,mon_rau,trua;toi,0,0,15064,vdd_mon_an
-M032,Bánh chưng,mon_sang,sang;trua,0,0,15006,vdd_mon_an
-M033,Bánh khoái,mon_sang,sang;trua,0,1,15019,vdd_mon_an
-M034,Bánh tôm,mon_phu,phu,0,1,15031,vdd_mon_an
-M035,Bánh bèo,mon_sang,sang,0,1,15002,vdd_mon_an
-M036,Bánh bột lọc,mon_sang,sang;phu,0,1,15003,vdd_mon_an
-M037,Chè đỗ đen,trang_mieng,phu,1,0,15048,vdd_mon_an
-M038,Chè đỗ xanh,trang_mieng,phu,1,0,15050,vdd_mon_an
-M039,Chè đỗ đỏ,trang_mieng,phu,1,0,15049,vdd_mon_an
-M040,Chè hạt sen,trang_mieng,phu,1,0,15051,vdd_mon_an
-M041,Caramen,trang_mieng,phu,0,0,15040,vdd_mon_an
+M001,Phở bò chín,mon_nuoc,sang;trua,0,0,15065,cong_thuc
+M002,Phở bò tái,mon_nuoc,sang;trua,0,0,15066,cong_thuc
+M003,Phở gà,mon_nuoc,sang;trua,0,0,15067,cong_thuc
+M004,Bún bò Nam bộ,mon_nuoc,sang;trua,0,0,15033,cong_thuc
+M005,Bún chả,mon_nuoc,trua,0,0,15034,cong_thuc
+M006,Bún cua,mon_nuoc,sang;trua,0,1,15035,cong_thuc
+M007,Bún đậu,mon_nuoc,trua,0,1,15036,cong_thuc
+M008,Bún nem,mon_nuoc,trua,0,0,15038,cong_thuc
+M009,Bún ốc,mon_nuoc,sang;trua,0,1,15039,cong_thuc
+M010,Bánh cuốn,mon_sang,sang,0,0,15009,cong_thuc
+M011,Bánh cuốn nóng nhân thịt,mon_sang,sang,0,0,15010,cong_thuc
+M012,Bánh mỳ patê,mon_sang,sang,0,0,15024,cong_thuc
+M013,Bánh mì xíu mại,mon_sang,sang,0,0,15023,cong_thuc
+M014,Xôi xéo,mon_sang,sang,1,0,15073,cong_thuc
+M015,Xôi lạc,mon_sang,sang,1,0,15071,cong_thuc
+M016,Xôi gấc,mon_sang,sang,1,0,15070,cong_thuc
+M017,Xôi đỗ xanh,mon_sang,sang,1,0,15069,cong_thuc
+M018,Xôi ngô,mon_sang,sang,1,0,15072,cong_thuc
+M019,Xôi đỗ đen,mon_sang,sang,1,0,15078,cong_thuc
+M020,Cháo sườn,mon_sang,sang;toi,0,0,15043,cong_thuc
+M021,Cháo lòng,mon_sang,sang,0,0,15042,cong_thuc
+M022,Miến ngan,mon_nuoc,sang;trua,0,0,15059,cong_thuc
+M023,Miến lươn,mon_nuoc,sang;trua,0,1,15058,cong_thuc
+M024,Mỳ vằn thắn,mon_nuoc,sang;toi,0,0,15060,cong_thuc
+M025,Mỳ xào,mon_chinh,trua;toi,0,0,15061,cong_thuc
+M026,Cơm rang,mon_chinh,trua;toi,0,0,15056,cong_thuc
+M027,Nem rán,mon_man,trua;toi,0,0,15063,cong_thuc
+M028,Nem lụi,mon_man,trua;toi,0,0,15062,cong_thuc
+M029,Gà tần,mon_man,trua;toi,0,0,15057,cong_thuc
+M030,Thịt xiên nướng,mon_man,trua;toi,0,0,15068,cong_thuc
+M031,Nộm tai lợn,mon_rau,trua;toi,0,0,15064,cong_thuc
+M032,Bánh chưng,mon_sang,sang;trua,0,0,15006,cong_thuc
+M033,Bánh khoái,mon_sang,sang;trua,0,1,15019,cong_thuc
+M034,Bánh tôm,mon_phu,phu,0,1,15031,cong_thuc
+M035,Bánh bèo,mon_sang,sang,0,1,15002,cong_thuc
+M036,Bánh bột lọc,mon_sang,sang;phu,0,1,15003,cong_thuc
+M037,Chè đỗ đen,trang_mieng,phu,1,0,15048,cong_thuc
+M038,Chè đỗ xanh,trang_mieng,phu,1,0,15050,cong_thuc
+M039,Chè đỗ đỏ,trang_mieng,phu,1,0,15049,cong_thuc
+M040,Chè hạt sen,trang_mieng,phu,1,0,15051,cong_thuc
+M041,Caramen,trang_mieng,phu,0,0,15040,cong_thuc
 M042,Cơm trắng,tinh_bot,trua;toi,1,0,,cong_thuc
 M043,Ức gà áp chảo,mon_man,trua;toi,0,0,,cong_thuc
 M044,Rau muống luộc,mon_rau,trua;toi,1,0,,cong_thuc

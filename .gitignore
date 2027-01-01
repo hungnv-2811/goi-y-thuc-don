@@ -7,3 +7,9 @@ data/foodcom/processed/
 
 # file khóa tạm của Word
 ~$*.docx
+
+# môi trường ảo và mô hình đã huấn luyện (tạo lại bằng script)
+.venv/
+models/
+data/*.db
+.claude/

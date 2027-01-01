@@ -25,7 +25,7 @@ def load_ingredients(paths=(ROOT / "data" / "ingredients_vdd.csv", ROOT / "data"
     return table
 
 
-def load_recipes(path=ROOT / "data" / "recipes_sample.csv"):
+def load_recipes(path=ROOT / "data" / "recipes.csv"):
     recipes = defaultdict(list)
     with open(path, encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):

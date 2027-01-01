@@ -1,0 +1,115 @@
+{
+ "cua-minh (2 s)": {
+  "co_thuc_don_%": 100.0,
+  "dat_ca_kcal_va_macro_%": 90.0,
+  "dat_va_duoi_2s_%": 90.0,
+  "kcal_trong_5%_%": 97.0,
+  "bua_trong_10%_%": 73.0,
+  "bua_trua_toi_dung_kieu_viet_%": 99.8,
+  "dung_che_do_an_%": 100.0,
+  "thoi_gian_tb_s": 0.72,
+  "thoi_gian_p95_s": 2.02,
+  "dat_theo_che_do_an": {
+   "Cân bằng": 20,
+   "Ăn chay": 20,
+   "Thuần chay": 19,
+   "Chay có cá": 18,
+   "Linh hoạt": 20,
+   "Ít tinh bột": 19,
+   "Keto": 5,
+   "Địa Trung Hải": 20,
+   "Paleo": 19,
+   "Thực phẩm nguyên chất": 20
+  },
+  "khong_co_thuc_don_theo_che_do_an": {}
+ },
+ "porsona (2 s)": {
+  "co_thuc_don_%": 65.0,
+  "dat_ca_kcal_va_macro_%": 58.0,
+  "dat_va_duoi_2s_%": 58.0,
+  "kcal_trong_5%_%": 65.0,
+  "bua_trong_10%_%": 100.0,
+  "bua_trua_toi_dung_kieu_viet_%": 53.5,
+  "dung_che_do_an_%": 100.0,
+  "thoi_gian_tb_s": 0.59,
+  "thoi_gian_p95_s": 2.02,
+  "dat_theo_che_do_an": {
+   "Cân bằng": 20,
+   "Ăn chay": 0,
+   "Thuần chay": 0,
+   "Chay có cá": 19,
+   "Linh hoạt": 18,
+   "Ít tinh bột": 3,
+   "Keto": 0,
+   "Địa Trung Hải": 19,
+   "Paleo": 19,
+   "Thực phẩm nguyên chất": 18
+  },
+  "khong_co_thuc_don_theo_che_do_an": {
+   "Ăn chay": 20,
+   "Thuần chay": 20,
+   "Ít tinh bột": 7,
+   "Keto": 20,
+   "Địa Trung Hải": 1,
+   "Paleo": 1,
+   "Thực phẩm nguyên chất": 1
+  }
+ },
+ "porsona-noi-chay (10 s)": {
+  "co_thuc_don_%": 86.0,
+  "dat_ca_kcal_va_macro_%": 80.5,
+  "dat_va_duoi_2s_%": 67.5,
+  "kcal_trong_5%_%": 86.0,
+  "bua_trong_10%_%": 100.0,
+  "bua_trua_toi_dung_kieu_viet_%": 60.2,
+  "dung_che_do_an_%": 100.0,
+  "thoi_gian_tb_s": 0.98,
+  "thoi_gian_p95_s": 4.53,
+  "dat_theo_che_do_an": {
+   "Cân bằng": 20,
+   "Ăn chay": 20,
+   "Thuần chay": 19,
+   "Chay có cá": 20,
+   "Linh hoạt": 20,
+   "Ít tinh bột": 3,
+   "Keto": 0,
+   "Địa Trung Hải": 20,
+   "Paleo": 19,
+   "Thực phẩm nguyên chất": 20
+  },
+  "khong_co_thuc_don_theo_che_do_an": {
+   "Ít tinh bột": 7,
+   "Keto": 20,
+   "Paleo": 1
+  }
+ },
+ "porsona-noi-chay (2 s)": {
+  "co_thuc_don_%": 85.5,
+  "dat_ca_kcal_va_macro_%": 78.0,
+  "dat_va_duoi_2s_%": 78.0,
+  "kcal_trong_5%_%": 85.5,
+  "bua_trong_10%_%": 100.0,
+  "bua_trua_toi_dung_kieu_viet_%": 58.8,
+  "dung_che_do_an_%": 100.0,
+  "thoi_gian_tb_s": 0.62,
+  "thoi_gian_p95_s": 2.02,
+  "dat_theo_che_do_an": {
+   "Cân bằng": 20,
+   "Ăn chay": 20,
+   "Thuần chay": 19,
+   "Chay có cá": 19,
+   "Linh hoạt": 18,
+   "Ít tinh bột": 3,
+   "Keto": 0,
+   "Địa Trung Hải": 19,
+   "Paleo": 19,
+   "Thực phẩm nguyên chất": 19
+  },
+  "khong_co_thuc_don_theo_che_do_an": {
+   "Ít tinh bột": 7,
+   "Keto": 20,
+   "Địa Trung Hải": 1,
+   "Paleo": 1
+  }
+ }
+}

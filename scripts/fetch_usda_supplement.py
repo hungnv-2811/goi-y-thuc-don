@@ -16,6 +16,8 @@ API = "https://api.nal.usda.gov/fdc/v1/food/{id}?api_key={key}&format=abridged"
 FOODS = {
     171077: ("Ức gà, bỏ da, sống", "Thịt và sản phẩm chế biến"),
     168878: ("Cơm trắng (gạo tẻ hạt dài), đã nấu", "Ngũ cốc và sản phẩm chế biến"),
+    173727: ("Đậu đỏ (đậu azuki), hạt, khô", "Hạt, quả giàu đạm, béo và sản phẩm chế biến"),
+    172930: ("Patê gan, đóng hộp", "Thịt và sản phẩm chế biến"),
 }
 NUTRIENTS = {"208": "energy_kcal", "203": "protein_g", "204": "fat_g", "205": "carb_g", "291": "fiber_g", "255": "water_g"}
 
@@ -23,16 +25,18 @@ NUTRIENTS = {"208": "energy_kcal", "203": "protein_g", "204": "fat_g", "205": "c
 def main():
     key = os.environ.get("FDC_API_KEY", "DEMO_KEY")
     out = ROOT / "data" / "ingredients_supplement.csv"
-    with out.open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["code", "name_vi", "name_en", "category", *NUTRIENTS.values(), "nguon"])
-        for fdc_id, (name_vi, category) in FOODS.items():
-            with urllib.request.urlopen(API.format(id=fdc_id, key=key), timeout=60) as resp:
-                food = json.load(resp)
-            values = {n.get("number"): n.get("amount") for n in food.get("foodNutrients", [])}
-            w.writerow([f"USDA-{fdc_id}", name_vi, food["description"], category,
-                        *(values.get(k, "") for k in NUTRIENTS), f"USDA FoodData Central, {food['dataType']}, fdcId {fdc_id}"])
-            print(fdc_id, food["description"])
+    rows = [["code", "name_vi", "name_en", "category", *NUTRIENTS.values(), "nguon"]]
+    for fdc_id, (name_vi, category) in FOODS.items():
+        with urllib.request.urlopen(API.format(id=fdc_id, key=key), timeout=60) as resp:
+            food = json.load(resp)
+        values = {n.get("number"): n.get("amount") for n in food.get("foodNutrients", [])}
+        rows.append([f"USDA-{fdc_id}", name_vi, food["description"], category,
+                     *(values.get(k, "") for k in NUTRIENTS), f"USDA FoodData Central, {food['dataType']}, fdcId {fdc_id}"])
+        print(fdc_id, food["description"])
+    tmp = out.with_suffix(".tmp")                            # tải đủ mới ghi, ghi xong mới thay file cũ
+    with tmp.open("w", newline="", encoding="utf-8-sig") as f:
+        csv.writer(f).writerows(rows)
+    os.replace(tmp, out)
     print(f"-> {out.relative_to(ROOT)}")
 
 

@@ -45,6 +45,8 @@ class TestDiets(unittest.TestCase):
         self.assertIn("thit_do", food_groups("Thịt bò, loại I, tươi", "Thịt và sản phẩm chế biến"))
         self.assertIn("thuy_san", food_groups("Nước mắm cá", "Gia vị, nước chấm"))
         self.assertIn("dau_do", food_groups("Đậu phụ, sống", "Hạt, quả giàu đạm, béo và sản phẩm chế biến"))
+        self.assertIn("che_bien_san", food_groups("Giò lụa, chín", "Thịt và sản phẩm chế biến"))
+        self.assertNotIn("che_bien_san", food_groups("Chân giò lợn, tươi", "Thịt và sản phẩm chế biến"))
 
     def test_compatibility(self):
         tofu_tomato = dish_groups([("3025", 150), ("13017", 5)], ING)   # có nước mắm

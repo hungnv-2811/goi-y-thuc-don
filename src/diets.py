@@ -38,8 +38,8 @@ def food_groups(name, category):
         g.add("do_ngot")
     if category == "Quả chín":
         g.add("qua_chin")
-    if category in ("Đồ hộp", "Nước giải khát") or any(
-            k in n for k in ("chả", "xúc xích", "lạp xường", "ăn liền", "patê", "giò ", "mỳ chính")):
+    processed = ("chả", "xúc xích", "lạp xường", "ăn liền", "patê", "giò ", "mỳ chính")
+    if category in ("Đồ hộp", "Nước giải khát") or any(k in n.replace("chân giò", "") for k in processed):
         g.add("che_bien_san")
     return g
 
@@ -76,6 +76,62 @@ DIETS = {d.key: d for d in [
     Diet("nguyen_chat", "Thực phẩm nguyên chất", "Không đồ hộp, đồ ngọt, nước ngọt, thực phẩm chế biến sẵn",
          frozenset({"che_bien_san", "do_ngot"})),
 ]}
+
+
+DEFAULT_DIETS = dict(DIETS)          # cấu hình gốc, để quản trị viên khôi phục sau khi sửa
+
+GROUP_NAMES = {"thit": "Thịt", "thit_do": "Thịt đỏ", "thuy_san": "Thủy sản, mắm", "trung": "Trứng", "sua": "Sữa",
+               "mo_dong_vat": "Mỡ động vật", "ngu_coc": "Ngũ cốc", "khoai_cu": "Khoai củ", "dau_do": "Đậu đỗ, lạc",
+               "do_ngot": "Đồ ngọt", "qua_chin": "Quả chín", "che_bien_san": "Đồ chế biến sẵn"}
+
+
+def update_diet(key, data):
+    """Thay một chế độ ăn trong DIETS bằng bản build_diet tạo ra; trả về Diet mới."""
+    DIETS[key] = build_diet(key, data)
+    return DIETS[key]
+
+
+def build_diet(key, data):
+    """Quản trị viên sửa một chế độ ăn (tên, mô tả, nhóm loại trừ, tỉ lệ macro, giới hạn tuần): kiểm tra rồi trả về
+    Diet mới, chưa áp dụng. data=None: cấu hình gốc."""
+    if key not in DEFAULT_DIETS:
+        raise ValueError(f"không có chế độ ăn {key}")
+    if data is None:
+        return DEFAULT_DIETS[key]
+    base = DEFAULT_DIETS[key]
+    excl = frozenset(data.get("exclude", base.exclude))
+    if excl - set(GROUP_NAMES):
+        raise ValueError(f"nhóm không hợp lệ: {sorted(excl - set(GROUP_NAMES))}")
+    try:
+        limits = {g: int(n) for g, n in (data.get("weekly_limits") or {}).items() if n is not None and str(n).strip() != ""}
+    except (TypeError, ValueError, OverflowError):
+        raise ValueError("giới hạn tuần phải là số bữa")
+    if set(limits) - set(GROUP_NAMES) or any(n < 0 or n > 21 for n in limits.values()):
+        raise ValueError("giới hạn tuần phải là số bữa 0–21 của một nhóm hợp lệ")
+
+    def share(k, lo, hi):
+        v = data.get(k, getattr(base, k))
+        if v in (None, ""):
+            return None
+        name = {"carb_share": "tỉ lệ tinh bột", "fat_share": "tỉ lệ béo", "carb_cap_g": "gam tinh bột tối đa"}[k]
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            raise ValueError(f"{name} phải là số")
+        if not lo <= v <= hi:
+            raise ValueError(f"{name} phải trong khoảng " + (f"{lo}–{hi} g" if k == "carb_cap_g" else f"{lo:.0%}–{hi:.0%}"))
+        return v
+
+    carb_share, fat_share = share("carb_share", 0.05, 0.7), share("fat_share", 0.1, 0.7)
+    carb_cap = share("carb_cap_g", 20, 400)
+    return Diet(key, str(data.get("name") or base.name).strip(), str(data.get("description") or base.description).strip(),
+                excl, carb_share, carb_cap, fat_share if fat_share is not None else base.fat_share, limits)
+
+
+def diet_to_json(d):
+    return {"key": d.key, "name": d.name, "description": d.description, "exclude": sorted(d.exclude),
+            "carb_share": d.carb_share, "carb_cap_g": d.carb_cap_g, "fat_share": d.fat_share,
+            "weekly_limits": dict(d.weekly_limits), "modified": DIETS[d.key] is not DEFAULT_DIETS[d.key]}
 
 
 def dish_groups(lines, ingredients):

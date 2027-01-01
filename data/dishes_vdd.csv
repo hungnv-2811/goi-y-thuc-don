@@ -1,0 +1,1025 @@
+﻿code,name_vi,name_en,category,region,energy_kcal,protein_g,fat_g,carb_g,fiber_g
+HAN-111001,Phở bò sốt vang,Vietnamese Red Wine Beef Noodle Soup,"Bánh đa, bún, phở",Hà Nội (HAN),825.6,60.8,29.3,79.7,
+HAN-111002,Bánh cuốn nóng,Hot steamed rice rolls,Các loại bánh,Hà Nội (HAN),761.2,35.9,31.7,83.2,
+HAN-111003,Bánh mỳ bít tết,Steak baguette,Các loại bánh,Hà Nội (HAN),997,47.3,43,105.2,
+HAN-111006,Bún riêu gánh,Crab paste noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),673.9,43.5,29.2,59.2,
+HAN-111008,Caramen hoa quả,Fruit caramel pudding,"Chè, caramen, kem",Hà Nội (HAN),136.7,5.9,4.2,18.8,
+HAN-111010,Phở cuốn (10 cái),Rolled up beef noodles,"Bánh đa, bún, phở",Hà Nội (HAN),781.4,41,28.8,89.4,
+HAN-111011,Phở bò xào,Fried rice noodles with beef,"Bánh đa, bún, phở",Hà Nội (HAN),576.3,28.8,17.1,76.8,
+HAN-111013,Chè xoài,Mango sweet soup,"Chè, caramen, kem",Hà Nội (HAN),151.9,3.1,2.3,29.7,
+HAN-111015,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hà Nội (HAN),362.6,23.7,5.8,53.9,
+HAN-111018,Burger BBQ,Burger BBQ,"Burger, pizza",Hà Nội (HAN),754.8,55.1,35.4,53.9,
+HAN-111019,Burger Cheesy,Burger Cheesy,Các loại bánh,Hà Nội (HAN),832.6,50.2,46.4,53.5,
+HAN-111022,Phở gà,Sliced-chicken noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),445.3,31.6,17.7,39.8,
+HAN-111023,Bún ốc,Snail rice noodles,"Bánh đa, bún, phở",Hà Nội (HAN),502.6,42.3,11.8,56.8,
+HAN-111026,Bánh tôm,Shrimp fritters,Các loại bánh,Hà Nội (HAN),553.1,20.2,18.4,76.8,
+HAN-111027,Bánh bột lọc,Tapioca dumplings,Các loại bánh,Hà Nội (HAN),449.3,10.3,19.4,58.4,
+HAN-111028,Bánh tôm (5 cái),Shrimp fritters (5 pieces),Các loại bánh,Hà Nội (HAN),587.5,21.6,18.2,84.3,
+HAN-111033,Miến ngan,Muscovy duck vermicelli,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),519.3,15,20,69.9,
+HAN-111034,Cốm Huy Linh,Huy Linh young green rice,Các món khác,Hà Nội (HAN),1496,30.5,4,334.5,
+HAN-111035,Phở cuốn (10 cái),Rolled up beef noodles,"Bánh đa, bún, phở",Hà Nội (HAN),712,33,19.1,102,
+HAN-112014,Hủ tiếu Nam vang nước,Phnom Penh-style noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),482.6,31.5,17,50.9,
+HAN-112017,Bún bò Nam Bộ,Southern-style Vietnamese Beef Vermicelli,"Bánh đa, bún, phở",Hà Nội (HAN),457.7,26.3,7.4,71.5,
+HAN-112018,Mỳ vằn thắn Thắng Huyền,Thang Huyen's Wheat noodle with Wonton soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),540,31,18,63.5,
+HAN-112019,Bánh cuốn chả bà hoành,Steamed rice rolls with pork sausage (Ba Hoanh style),Các loại bánh,Hà Nội (HAN),762.7,26.2,31,94.7,
+HAN-112021,Cháo tim,Heart congee,"Cơm, cháo, xôi",Hà Nội (HAN),327.2,16.3,4.3,55.7,
+HAN-112022,Miến lươn (nước),Vermicelli soup with eel,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),447.8,14.1,9.4,76.6,
+HAN-112023,Nem nướng (5 cái),Grilled pork rolls (5 pieces),Các món khác,Hà Nội (HAN),162,25,4.3,5.8,
+HAN-112025,Chân gà nướng mắm (5 cái),Grilled chicken feet with fish sauce (5 pieces),Các món khác,Hà Nội (HAN),175.5,9.9,8.6,14.6,
+HAN-112028,Chân gà nướng muối,Grilled chicken feet with salt,Các món khác,Hà Nội (HAN),162.2,6.4,9.7,12.4,
+HAN-112029,Chân gà nướng (5 cái),Grilled chicken feet (5 pieces),Các món khác,Hà Nội (HAN),162,12.4,8,10.1,
+HAN-112037,Bún chả nem,Rice vermicelli with grilled pork and spring rolls,"Bánh đa, bún, phở",Hà Nội (HAN),1209.1,40.1,62.7,121.1,
+HAN-112038,Chè thập cẩm,Mixed sweet soup,"Chè, caramen, kem",Hà Nội (HAN),442,13.3,6.2,83.3,
+HAN-112047,Caramen,Caramen,"Chè, caramen, kem",Hà Nội (HAN),74.1,3.5,2.8,8.7,
+HAN-112048,Bánh mì thập cẩm,Mixed Vietnamese baguette,Các loại bánh,Hà Nội (HAN),678.8,30.6,40.5,48.1,
+HAN-112050,Cháo sườn,Pork bone congee,"Cơm, cháo, xôi",Hà Nội (HAN),332.9,11,11.2,47,
+HAN-112051,Cháo trai,Clam rice porridge,"Cơm, cháo, xôi",Hà Nội (HAN),383.5,17,12.7,50.4,
+HAN-112053,Bánh bột lọc,Tapioca dumplings,Các loại bánh,Hà Nội (HAN),681,14.5,32.8,82,
+HAN-112055,Bún đậu mắm tôm,Vermicelli with fried tofu and shrimp paste,"Bánh đa, bún, phở",Hà Nội (HAN),1194.9,44.1,61.4,116.5,
+HAN-112056,Bún giả cày,Vietnamese rice vermicelli with fermented pork knuckle stew,"Bánh đa, bún, phở",Hà Nội (HAN),817,21.5,17.6,143.2,
+HAN-112060,Caramen,Caramen,"Chè, caramen, kem",Hà Nội (HAN),77.4,3.7,2.9,9.1,
+HAN-112061,Nộm bò khô,Dried beef salad,Các món khác,Hà Nội (HAN),397.6,30.4,19.4,25.1,
+HAN-113006,Cháo sườn lợn,Pork rib congee,"Cơm, cháo, xôi",Hà Nội (HAN),458.1,20.2,18.1,53.6,
+HAN-113007,Cháo trai,Clam rice porridge,"Cơm, cháo, xôi",Hà Nội (HAN),498,27.7,17.2,58.1,
+HAN-113008,Cháo gà,Chicken congee,"Cơm, cháo, xôi",Hà Nội (HAN),587.4,33.7,22,63.6,
+HAN-113009,Bánh cuốn nhân thịt,Steamed rice rolls with minced pork filling,Các loại bánh,Hà Nội (HAN),476.8,24,22.2,45.1,
+HAN-113012,Chả cá thăng long chảo,Pan-fried Thang Long fish,Các món khác,Hà Nội (HAN),782,54,17.1,103,
+HAN-113014,Cháo sườn sụn,Rice congee with pork cartilage,"Cơm, cháo, xôi",Hà Nội (HAN),420.1,25,17.7,40.3,
+HAN-113015,Cháo sườn,Pork bone congee,"Cơm, cháo, xôi",Hà Nội (HAN),358.6,18.6,13.7,40.2,
+HAN-113016,Bún chả,Grilled Pork with Vermicelli Noodles,"Bánh đa, bún, phở",Hà Nội (HAN),1230.6,44.8,57.5,133.5,
+HAN-113018,Xôi chè bà cốt,Ms.Cot's Sticky rice with sweet soup,"Cơm, cháo, xôi",Hà Nội (HAN),476.8,15.2,2.6,98.1,
+HAN-113019,Bún dọc mùng,Colocasia gigantea noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),503.9,29,18.2,56,
+HAN-113021,Hoa quả dầm,Mixed fruit bowl,"Chè, caramen, kem",Hà Nội (HAN),297.2,6.2,6.1,54.3,
+HAN-113022,Kem trứng,Egg ice cream,"Chè, caramen, kem",Hà Nội (HAN),218.9,8.9,16,9.9,
+HAN-113024,Bún thang,Hot rice noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),534.5,26.1,17.7,67.7,
+HAN-113026,Bánh trôi,Floating rice balls,Các loại bánh,Hà Nội (HAN),355.3,7,9.3,60.9,
+HAN-113028,Bánh mỳ pate trứng chả,"Pâté, egg, and pork sausage baguette",Các loại bánh,Hà Nội (HAN),359.5,20.1,11.3,44.5,
+HAN-113029,Bánh mỳ pate trứng,Pâté and egg baguette,Các loại bánh,Hà Nội (HAN),351.5,20.3,10.7,43.5,
+HAN-113030,Bánh mỳ gà quay,Roasted chicken baguette,Các loại bánh,Hà Nội (HAN),358.6,22.5,12.1,39.9,
+HAN-113035,Bánh mỳ sốt vang,Red wine beef stew baguette,Các loại bánh,Hà Nội (HAN),527.7,46.6,21.9,36,
+HAN-113036,Phở gà,Sliced-chicken noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),826.9,62.9,29.9,76.5,
+HAN-113038,Bún trộn nam bộ,Southern Vietnamese beef noodle salad,"Bánh đa, bún, phở",Hà Nội (HAN),492.8,20,12.8,74.5,
+HAN-113039,Tào phớ truyền thống,Traditional tofu pudding,"Chè, caramen, kem",Hà Nội (HAN),83.8,4.3,0.4,15.8,
+HAN-113041,Phở bò sốt vang,Vietnamese Red Wine Beef Noodle Soup,"Bánh đa, bún, phở",Hà Nội (HAN),479,29,16.8,53,
+HAN-113043,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hà Nội (HAN),313.8,19.2,5.7,46.4,
+HAN-113044,Bánh tôm,Shrimp fritters,Các loại bánh,Hà Nội (HAN),558,20.4,19.6,75,
+HAN-113045,Phở bò chín,Noodle soup with brisket & meat balls,"Bánh đa, bún, phở",Hà Nội (HAN),474.9,22.4,11.8,69.8,
+HAN-113047,Phở bò tái,Noodle soup with eye round steak and meat balls,"Bánh đa, bún, phở",Hà Nội (HAN),441.7,22.6,7,72.1,
+HAN-113048,Phở xào,Stir-fried pho,"Bánh đa, bún, phở",Hà Nội (HAN),456.5,18.5,20.3,49.9,
+HAN-113052,Bún ốc nóng,Snail noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),522.2,29.8,5,89.5,
+HAN-113053,Bánh cuốn,Steamed rice rolls,Các loại bánh,Hà Nội (HAN),444.8,13.8,21,50.1,
+HAN-113056,Bún đậu mẹt,Vermicelli with fried tofu and shrimp paste,"Bánh đa, bún, phở",Hà Nội (HAN),857.7,40.5,30.6,105.2,
+HAN-113058,Xôi xéo,Sticky rice with mung bean,"Cơm, cháo, xôi",Hà Nội (HAN),588,15.4,9.3,110.7,
+HAN-113061,Bún dọc mùng,Colocasia gigantea noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),789.3,39.1,33.7,82.4,
+HAN-113063,Phở chiên,Stir-fried pho,"Bánh đa, bún, phở",Hà Nội (HAN),648.9,23,19.6,95.2,
+HAN-113064,Bánh canh ghẹ,Crab thick noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),337.8,22.4,9,41.7,
+HAN-113065,Cháo gà,Chicken congee,"Cơm, cháo, xôi",Hà Nội (HAN),371.4,20.1,12.2,45.2,
+HAN-113066,Bún thang,Hot rice noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),391.7,30.3,11.7,41.3,
+HAN-113068,Nộm bò khô,Dried beef salad,Các món khác,Hà Nội (HAN),349,30.3,18.9,13.6,
+HAN-113070,Đùi gà rán,Fried chicken thigh,Các món khác,Hà Nội (HAN),287.2,14.9,21.9,7.6,
+HAN-113074,Khoai tây chiên,French fries,Các món khác,Hà Nội (HAN),216.1,2.7,9.4,30.1,
+HAN-113076,Chè khúc bạch,Almond milk jelly dessert,"Chè, caramen, kem",Hà Nội (HAN),284.5,8.2,13.9,31.6,
+HAN-113077,Kem cốm,Young green rice ice cream,"Chè, caramen, kem",Hà Nội (HAN),139.2,2.2,5.9,19.3,
+HAN-113078,Kem đậu xanh,Mung bean ice cream,"Chè, caramen, kem",Hà Nội (HAN),139.2,2.2,5.9,19.3,
+HAN-113080,Kem sầu riêng,Durian ice cream,"Chè, caramen, kem",Hà Nội (HAN),137.2,2.2,5.8,19,
+HAN-113081,Kem socola,Chocolate ice cream,"Chè, caramen, kem",Hà Nội (HAN),134.9,2.2,6,18.1,
+HAN-113082,Kem khoai môn,Taro ice cream,"Chè, caramen, kem",Hà Nội (HAN),141.2,2.3,6,19.6,
+HAN-113083,Kem cacao,Cocoa ice cream,"Chè, caramen, kem",Hà Nội (HAN),161.2,2.7,7.8,20,
+HAN-113084,Kem sữa dừa,Coconut milk ice cream,"Chè, caramen, kem",Hà Nội (HAN),139.2,2.2,5.9,19.3,
+HAN-113085,Kem ốc quế vani,Vanilla cone ice cream,"Chè, caramen, kem",Hà Nội (HAN),180,3.1,6.6,27.1,
+HAN-113086,Kem ốc quế cacao,Cocoa cone ice cream,"Chè, caramen, kem",Hà Nội (HAN),195.2,3.4,8.1,27.2,
+HAN-113087,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hà Nội (HAN),262.4,18.7,6.7,31.7,
+HAN-113088,Xôi xéo,Sticky rice with mung bean,"Cơm, cháo, xôi",Hà Nội (HAN),723.9,18.8,29.1,96.6,
+HAN-113089,Phở bò chín,Noodle soup with brisket & meat balls,"Bánh đa, bún, phở",Hà Nội (HAN),448.5,33.2,11.4,53.2,
+HAN-113091,Phở bò tái,Noodle soup with eye round steak and meat balls,"Bánh đa, bún, phở",Hà Nội (HAN),423.4,25.2,10,58.1,
+HAN-113092,Mỳ tim cật,Wheat noodle soup with mixed pork organs,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),517.5,34.1,15.5,60.4,
+HAN-113094,Bánh đa cua trộn,Mixed crab noodle salad with rice paper,"Bánh đa, bún, phở",Hà Nội (HAN),533.1,18.6,17.5,75.3,
+HAN-113095,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hà Nội (HAN),358.5,37.3,9,32,
+HAN-113096,Phở sốt vang,Beef stew pho noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),582.1,40.9,25.4,47.4,
+HAN-113099,Bánh trôi tàu,Black sesame glutinous rice balls in ginger syrup,Các loại bánh,Hà Nội (HAN),255.9,5.3,6,45.2,
+HAN-113103,Bún ốc nóng,Snail noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),436.5,29.4,6,66.3,
+HAN-113104,Bún thang,Hot rice noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),466.2,31.7,11.8,58.2,
+HAN-113106,Phở gà,Sliced-chicken noodle soup,"Bánh đa, bún, phở",Hà Nội (HAN),455.7,20.2,13.9,62.4,
+HAN-113108,Cánh gà nướng,Grilled chicken wings,Các món khác,Hà Nội (HAN),739,64.1,51.2,5.5,
+HAN-113109,Chân gà nướng,Grilled chicken feet,Các món khác,Hà Nội (HAN),128.2,7,8.9,5.1,
+HAN-113110,Mỳ tim cật,Wheat noodle soup with mixed pork organs,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hà Nội (HAN),517.5,34.1,15.5,60.4,
+HAN-121004,Bánh rán mặn,Savory fried cake,Các loại bánh,Hà Nội (HAN),406.1,9.3,20,47.3,
+HAN-121010,Nước ép dưa hấu,Watermelon juice,"Chè, các loại giải khát",Hà Nội (HAN),85.1,5.7,1,13.4,
+HAN-121013,Nước ép chanh leo,Passion fruit juice,"Chè, các loại giải khát",Hà Nội (HAN),67.3,0.7,0.2,15.7,
+HAN-121016,Cháo trai có quẩy,Clam porridge with fried dough sticks,"Bún, cơm, xôi, cháo",Hà Nội (HAN),272,9.3,6.2,44.8,
+HAN-121017,cơm rang dưa bò,Fried rice with pickled mustard greens and beef,"Bún, cơm, xôi, cháo",Hà Nội (HAN),753.4,36.9,17.1,113,
+HAN-121018,Cơm rang thập cẩm,Mixed fried rice,"Bún, cơm, xôi, cháo",Hà Nội (HAN),930.8,39.8,24.5,137.8,
+HAN-121019,Bún đậu mắm tôm,Vermicelli with fried tofu and shrimp paste,"Bún, cơm, xôi, cháo",Hà Nội (HAN),980.6,40.1,47.5,98.1,
+HAN-121025,Khoai lang luộc,Boiled sweet potato,Các món khác,Hà Nội (HAN),393.3,2.5,0.6,94.4,
+HAN-121026,Sắn luộc,Boiled cassava,Các món khác,Hà Nội (HAN),281.7,2,0.4,67.7,
+HAN-121030,Bánh mỳ que,Breadstick,Các loại bánh,Hà Nội (HAN),478,5.6,42.1,19.1,
+HAN-121035,Xôi xéo,Savory sticky rice with mung bean paste,"Bún, cơm, xôi, cháo",Hà Nội (HAN),461.4,10.2,9.5,83.7,
+HAN-121037,Xôi lạc vừng,Sticky rice with peanuts and sesame,"Bún, cơm, xôi, cháo",Hà Nội (HAN),692.8,20.6,16.2,116.3,
+HAN-121038,Xôi đỗ xanh,Mung bean sticky rice,"Bún, cơm, xôi, cháo",Hà Nội (HAN),603.4,17.2,12.8,104.9,
+HAN-121039,Xôi dừa,Coconut sticky rice,"Bún, cơm, xôi, cháo",Hà Nội (HAN),596.3,14.5,6,121,
+HAN-121041,Bún ngan Thanh Hà,Thanh Ha duck noodle soup,"Bún, cơm, xôi, cháo",Hà Nội (HAN),707,28.1,30.1,81.1,
+HAN-121042,Bánh gối 3 cái,Three fried pillow cakes,Các loại bánh,Hà Nội (HAN),573.8,16.1,25.3,70.4,
+HAN-121045,Bánh tráng trộn,Mixed rice paper salad,Các loại bánh,Hà Nội (HAN),436.7,12.6,14.4,63.6,
+HAN-121047,Bún cá,Fish noodle soup,"Bún, cơm, xôi, cháo",Hà Nội (HAN),370.5,29.5,9.2,42.5,
+HAN-121048,Bún riêu,Crab noodle soup,"Bún, cơm, xôi, cháo",Hà Nội (HAN),334.5,9.7,8.1,55.8,
+HAN-121050,Bánh quẩy,Fried dough sticks,Các loại bánh,Hà Nội (HAN),100.4,2.4,3.2,15.4,
+HAN-121053,Cháo đậu đen đường,Black bean sweet porridge,"Bún, cơm, xôi, cháo",Hà Nội (HAN),322,4.9,0.5,74.4,
+HAN-121054,Bánh rán mật (5 cái),Molasses-fried cakes (5 pieces),Các loại bánh,Hà Nội (HAN),297.6,4.6,14,38.3,
+HAN-121055,Bánh rán đường (5 cái),Sugar-coated fried cakes (5 pieces),Các loại bánh,Hà Nội (HAN),325.9,5.1,15.3,41.9,
+HAN-121056,Bánh rán vừng (5 cái),Sesame fried cakes (5 pieces),Các loại bánh,Hà Nội (HAN),508.6,8.3,28.1,55.6,
+HAN-121058,Nem rán (4 cái),Fried spring rolls (4 pieces),Các món khác,Hà Nội (HAN),413.2,14.2,24.1,34.8,
+HAN-121061,Bánh cuốn,Steamed rice rolls,Các loại bánh,Hà Nội (HAN),572.3,27.5,20.1,70.4,
+HAN-121062,Cơm suất 30k,Set meal 30k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),718.8,39,18.3,99.4,
+HAN-121063,Cơm suất 30k,Set meal 30k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),866.2,33.3,22.1,133.5,
+HAN-121066,cơm suất 35k,Set meal 35k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),669.7,29.4,16.9,100,
+HAN-121068,Cơm suất 40k,Set meal 40k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),596.7,32,11.2,91.9,
+HAN-121069,Cơm suất 40K,Set meal 40k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),631.1,30.2,22.6,76.8,
+HAN-121070,Cơm suất 45k,Set meal 45k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),740.4,34.8,17.8,110.2,
+HAN-121071,Cơm suất 45k,Set meal 45k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),686.2,35.9,16.8,97.8,
+HAN-121072,Cơm suất 45k,Set meal 45k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),925,54.9,28.7,111.9,
+HAN-121074,Bún sườn mọc,Pork rib and meatball noodle soup,"Bún, cơm, xôi, cháo",Hà Nội (HAN),510.2,25.1,14.5,69.8,
+HAN-121075,Bánh bỏng kê,Popped millet cake,Các món khác,Hà Nội (HAN),286,3.7,1.6,64.2,
+HAN-121082,Xúc xích rán (5 cái),Fried sausages (5 pieces),Các món khác,Hà Nội (HAN),333.2,18.5,27.1,4,
+HAN-122007,Bánh mỳ thập cẩm,Mixed sandwich,Các loại bánh,Hà Nội (HAN),541.4,22.8,30.3,44.5,
+HAN-122010,Quả xoài dầm,Shredded mango with seasoning,Các món khác,Hà Nội (HAN),360.7,4.2,1,83.7,
+HAN-122017,Củ từ luộc,Boiled taro,Các món khác,Hà Nội (HAN),357.4,5.5,,83.8,
+HAN-122023,Nước ép ổi (size l),Guava juice (large size),"Chè, các loại giải khát",Hà Nội (HAN),346.3,3.5,,83.1,
+HAN-122024,Nước ép cam (size l),Orange juice (large size),"Chè, các loại giải khát",Hà Nội (HAN),176.8,3.4,,40.8,
+HAN-122025,Ngô luộc,Boiled corn,Các món khác,Hà Nội (HAN),286.4,6.5,3.7,56.8,
+HAN-122026,Bánh đa,Sesame rice cracker,Các loại bánh,Hà Nội (HAN),818.1,25.9,7.3,162.2,
+HAN-122029,Khoai lang mật nướng,Roasted honey sweet potato,Các món khác,Hà Nội (HAN),746.2,4.8,1.2,179,
+HAN-122030,Bánh giò,Pyramid rice dumpling,Các loại bánh,Hà Nội (HAN),325.5,15,11.1,41.3,
+HAN-122032,Bánh rán đường,Sugar-coated fried cake,Các loại bánh,Hà Nội (HAN),680,10.5,32,87.5,
+HAN-122033,Bánh rán vừng,Sesame fried cake,Các loại bánh,Hà Nội (HAN),1042,17.1,57.8,113.3,
+HAN-122034,Bánh rán mật,Molasses-fried cake,Các loại bánh,Hà Nội (HAN),691,10.7,32.5,88.9,
+HAN-122035,Xôi chè,Sweet sticky rice and pudding,"Bún, cơm, xôi, cháo",Hà Nội (HAN),803.8,25.6,4.5,165.3,
+HAN-122036,Bánh trôi tàu,Sweet glutinous rice dumplings in syrup,Các loại bánh,Hà Nội (HAN),354.8,8,7.2,64.5,
+HAN-122038,Bánh dày,Sticky rice cake,Các loại bánh,Hà Nội (HAN),222.7,7,1.1,46.1,
+HAN-122039,Bánh dày ngọt,Sweet sticky rice cake,Các loại bánh,Hà Nội (HAN),374.9,9.6,1.4,81.1,
+HAN-122040,Bánh nếp,Glutinous rice cake,Các loại bánh,Hà Nội (HAN),282.9,8,3.7,54.3,
+HAN-122041,Bánh chay,Sweet mung bean glutinous rice balls,Các loại bánh,Hà Nội (HAN),200.5,2.8,5.6,34.8,
+HAN-122042,Bánh chưng rán,Fried square sticky rice cake,Các loại bánh,Hà Nội (HAN),416,15,5.5,76.6,
+HAN-122044,Tào phớ,Soybean pudding,"Chè, các loại giải khát",Hà Nội (HAN),421.4,8.7,0.7,95.1,
+HAN-122045,Hạt dẻ luộc,Boiled chestnuts,Các món khác,Hà Nội (HAN),159.3,3,0.8,35,
+HAN-122047,Hạt dẻ nướng,Roasted chestnuts,Các món khác,Hà Nội (HAN),227.5,4.3,1.1,50.1,
+HAN-122048,Bánh gai,Black sticky rice cake,Các loại bánh,Hà Nội (HAN),175.4,3.3,1.8,36.6,
+HAN-122051,Bánh chuối,Banana cake,Các loại bánh,Hà Nội (HAN),177.1,2,9.5,20.9,
+HAN-122052,Bánh tẻ,Savory steamed rice cake,Các loại bánh,Hà Nội (HAN),336.4,13.7,9.8,48.4,
+HAN-122053,Bánh đúc,Plain rice cake,Các loại bánh,Hà Nội (HAN),193.7,4.6,1.2,41.1,
+HAN-122055,Thịt xiên nướng,Grilled meat skewers,Các món khác,Hà Nội (HAN),227.4,31.3,11,0.9,
+HAN-122056,Quẩy rán,Fried dough sticks,Các món khác,Hà Nội (HAN),150.4,4.1,5.5,21.1,
+HAN-122062,Bún ốc,Snail noodle soup,"Bún, cơm, xôi, cháo",Hà Nội (HAN),878.8,72.9,22.8,95.4,
+HAN-122065,Bánh mỳ giò chả,Bread with pork sausage,Các loại bánh,Hà Nội (HAN),337.1,10.4,19,31.1,
+HAN-122066,Bánh dày giò,Sticky rice cake with pork sausage,Các loại bánh,Hà Nội (HAN),290.3,16.6,3.9,47.1,
+HAN-122067,Xôi khúc,Pandan sticky rice cake,"Bún, cơm, xôi, cháo",Hà Nội (HAN),611,16.2,16.8,98.8,
+HAN-122068,Xôi trắng muối vừng,Plain sticky rice with sesame salt,"Bún, cơm, xôi, cháo",Hà Nội (HAN),505.7,12.5,3.5,106.2,
+HAN-123001,Bún riêu cua bò giò,Crab noodle soup with beef and pork trotters,"Bún, cơm, xôi, cháo",Hà Nội (HAN),515.6,22.1,23.3,54.3,
+HAN-123002,Trứng vịt lộn,Balut (fertilized duck egg),Các món khác,Hà Nội (HAN),118.2,8.8,8,2.7,
+HAN-123003,Bánh cuốn chả,Steamed rice rolls with pork sausage,Các loại bánh,Hà Nội (HAN),492.3,26.1,17.3,58.1,
+HAN-123006,cơm bình dân 35k,Affordable set rice meal 35k,"Bún, cơm, xôi, cháo",Hà Nội (HAN),595.9,32,14.7,83.9,
+HAN-123008,Cháo đỗ xanh,Mung bean porridge,"Bún, cơm, xôi, cháo",Hà Nội (HAN),229,6.9,0.9,48.4,
+HAN-123009,Bún ngan,Duck noodle soup,"Bún, cơm, xôi, cháo",Hà Nội (HAN),688.6,28.8,31.3,72.8,
+HAN-123019,Bánh mỳ bate trứng,Bread with pâté and egg,Các loại bánh,Hà Nội (HAN),415.8,17.6,20.9,39.5,
+HAN-123021,Bánh mỳ,Bread,Các loại bánh,Hà Nội (HAN),125,4,0.4,26.4,
+HAN-123026,Khoai lang chiên,Fried sweet potato,Các món khác,Hà Nội (HAN),376.8,2.2,23.4,39.4,
+HAN-123027,Khoai tây chiên,French fries,Các món khác,Hà Nội (HAN),296,3.8,12.9,41.3,
+HAN-123033,Nước mía,Sugarcane juice,"Chè, các loại giải khát",Hà Nội (HAN),228.9,,,,
+HAN-123035,Cháo trai không quẩy,Clam porridge without fried dough sticks,"Bún, cơm, xôi, cháo",Hà Nội (HAN),253.7,12.5,3.1,43.9,
+HAN-123037,Cháo sườn,Pork rib porridge,"Bún, cơm, xôi, cháo",Hà Nội (HAN),319.7,14.3,11.1,40.6,
+HAN-123038,Nem chua rán 5 cái,Fried fermented pork rolls (5 pieces),Các món khác,Hà Nội (HAN),157.9,25,4.3,4.9,
+HAN-123040,Bánh chưng rán,Fried square sticky rice cake,Các loại bánh,Hà Nội (HAN),374.5,14.3,4.8,68.4,
+HAN-123041,Bánh tiêu,Hollow fried doughnut,Các loại bánh,Hà Nội (HAN),199.6,2.9,11.9,20.4,
+HAN-123042,Bánh rán ngọt,Sweet fried cake,Các loại bánh,Hà Nội (HAN),250.9,3.6,0.4,58.4,
+HAN-123045,Bánh bột lọc,Tapioca dumplings,Các loại bánh,Hà Nội (HAN),366.6,8.6,18.4,41.7,
+HAN-13034,Bún cá chấm,Rice vermicelli with fried fish and dipping broth,"Bánh đa, bún, phở",Hà Nội (HAN),451.2,37.6,4.8,64.4,
+HAP-211002,Bánh đúc tàu,Rice cake made of rice flour and lime water,Các loại bánh,Hải Phòng (HAP),175.6,9.6,2.2,29.3,
+HAP-211003,Chè thập cẩm,Mixed sweet soup,Giải khát,Hải Phòng (HAP),629.1,11.3,10.2,123,
+HAP-211004,Bánh cuốn chay chả,Vegetarian steamed pancake with 'chả',Các loại bánh,Hải Phòng (HAP),673.4,13,36.2,73.9,
+HAP-211007,Bún chả nem,Grilled pork with vermicelli and spring rolls,"Bánh đa, bún, phở",Hải Phòng (HAP),810.5,22.1,26.9,120.1,
+HAP-211008,Bún chả quạt,Grilled pork patties and vermicelli noodles,"Bánh đa, bún, phở",Hải Phòng (HAP),837,35.4,35,95.1,
+HAP-211009,Bánh cuốn thịt,Pork stuffed pancake,Các loại bánh,Hải Phòng (HAP),493.1,13.8,19.8,65,
+HAP-211011,Bún bò dấm,Vietnamese beef and rice vermicelli with vinegar sauce,"Bánh đa, bún, phở",Hải Phòng (HAP),553.8,32.5,8.5,86.7,
+HAP-211014,Ốc đĩa luộc mắm,Boiled dish snails with fish sauce,"Ngao, ốc",Hải Phòng (HAP),185.1,29.9,1.1,13.9,
+HAP-211016,Hàu nướng mọi (10 con),Grilled oysters (10 pieces),"Ngao, ốc",Hải Phòng (HAP),152.1,17.7,5.3,8.4,
+HAP-211017,Nem chua rán,Fried fermented pork rolls,Các món khác,Hải Phòng (HAP),273,40.8,7.1,11.4,
+HAP-211018,Phở bò tái,Noodle soup with eye round steak,"Bánh đa, bún, phở",Hải Phòng (HAP),431.7,21.5,6.7,71.2,
+HAP-211019,Phở bò chín,Noodle soup with brisket & meat balls,"Bánh đa, bún, phở",Hải Phòng (HAP),549.7,29.8,15.8,72.1,
+HAP-211020,Bánh mỳ cay,Spicy baguette,Các loại bánh,Hải Phòng (HAP),751.9,24.1,35.6,83.9,
+HAP-211021,Bún riêu cua sườn sụn,Crab and Pork Rib Noodle Soup,"Bánh đa, bún, phở",Hải Phòng (HAP),582.9,38.7,38.7,68.1,
+HAP-211022,Bún cá cay chú Khò,Spicy Fish Noodle Soup of Chef Khò,"Bánh đa, bún, phở",Hải Phòng (HAP),515.8,36.1,17.1,54.4,
+HAP-211025,Cơm suất 30k,30.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),813.3,32.1,20.8,124.4,
+HAP-211027,Cơm suất 35k,35.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),888.4,39.8,26.2,123.4,
+HAP-211029,Cơm suất 40k,40.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),841.7,43,18.6,125.7,
+HAP-211030,Cơm suất 40k,40.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),704.8,25.2,10.8,126.7,
+HAP-211031,Cơm suất 40k,40.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),833.4,35.2,21.7,124.3,
+HAP-211040,Bánh rán vừng (5 chiếc),Sesame fried cake (5 pieces),Các loại bánh,Hải Phòng (HAP),159,4.2,7.2,19.4,
+HAP-211043,Gà tần,Stewed chicken,Các món khác,Hải Phòng (HAP),344.6,35.6,16,14.7,
+HAP-211045,Bánh đa cua,Crab noodle soup with red rice noodles,"Bánh đa, bún, phở",Hải Phòng (HAP),420.5,19.7,11.9,58.7,
+HAP-211047,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hải Phòng (HAP),500.2,36.7,25,32.1,
+HAP-211048,Cháo đỗ xanh,Mung bean congee,"Cơm, cháo, xôi",Hải Phòng (HAP),244.6,3.8,0.6,56,
+HAP-211049,Cơm rang thập cẩm,Fried rice with meat and vegetables,"Cơm, cháo, xôi",Hải Phòng (HAP),836.1,41.3,40.1,77.5,
+HAP-211050,Mỳ vằn thắn,Wheat noodle with Wonton soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hải Phòng (HAP),435.3,23.4,24.2,31,
+HAP-211051,Bún đậu mắm tôm,Vermicelli with fried tofu and shrimp paste,"Bánh đa, bún, phở",Hải Phòng (HAP),874.6,39.2,35,100.8,
+HAP-211052,Gà tần,Stewed chicken,Các món khác,Hải Phòng (HAP),337.8,35.5,15.8,13.5,
+HAP-211054,Bánh bèo,Water fern cake,Các loại bánh,Hải Phòng (HAP),451.1,19,17.2,55.1,
+HAP-211056,Bún ngan,Muscovy duck noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),457.4,17.6,22.4,46.4,
+HAP-211058,Bánh mỳ cay 5 cái,Spicy baguette (5 pieces),Các loại bánh,Hải Phòng (HAP),241.4,7.7,7.9,34.9,
+HAP-211059,Cơm rang dưa bò,Fried rice with beef and pickles,"Cơm, cháo, xôi",Hải Phòng (HAP),675.5,33.8,27.9,72.3,
+HAP-211060,Phở chiên phồng,Fried Pho Noodle,"Bánh đa, bún, phở",Hải Phòng (HAP),773.7,40.7,27.7,90.6,
+HAP-211062,Nộm bò khô,Dried beef salad,Các món khác,Hải Phòng (HAP),494.5,28.8,17.6,55.2,
+HAP-211063,Chim quay,Roasted bird,Các món khác,Hải Phòng (HAP),434.9,71.5,71.5,3.4,
+HAP-211065,Bánh bột lọc (5 cái),Vietnamese Tapioca Dumplings (5 pieces),Các loại bánh,Hải Phòng (HAP),199.9,4.3,8.7,26.1,
+HAP-211067,Trà cúc táo đỏ,Chrysanthemum tea with red dates,Giải khát,Hải Phòng (HAP),20.3,0.1,,5,
+HAP-211069,Cháo gà,Chicken congee,"Cơm, cháo, xôi",Hải Phòng (HAP),375.9,26.1,4.6,57.6,
+HAP-211076,Bún tôm,Shrimp noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),458.4,14.5,6,84.3,
+HAP-211078,Bún đậu mắm tôm,Vermicelli with fried tofu and shrimp paste,"Bánh đa, bún, phở",Hải Phòng (HAP),899.1,46.1,50.2,65.6,
+HAP-211079,Bún đậu mắm tôm,Vermicelli with fried tofu and shrimp paste,"Bánh đa, bún, phở",Hải Phòng (HAP),913.3,40,50.1,75.6,
+HAP-211080,Bún chả cô Thu,Cô Thu's Kebab Rice Noodles,"Bánh đa, bún, phở",Hải Phòng (HAP),434.8,15.4,11.5,67.4,
+HAP-211081,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hải Phòng (HAP),291.1,21.7,12.7,22.5,
+HAP-211082,Xôi thịt thập cẩm,Sticky Rice with Mixed Meat,"Cơm, cháo, xôi",Hải Phòng (HAP),856.4,36.8,20.9,130.2,
+HAP-211084,Cháo sườn,Pork bone congee,"Cơm, cháo, xôi",Hải Phòng (HAP),574.7,29.6,255,56.7,
+HAP-211086,Nem Lụi,Grilled minced pork skewers,Các món khác,Hải Phòng (HAP),707,48.7,17.4,88.9,
+HAP-211087,Phở bò chín,Noodle soup with brisket & meat balls,"Bánh đa, bún, phở",Hải Phòng (HAP),448.5,31.2,6.7,65.7,
+HAP-211088,Bún ngan,Muscovy duck noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),694.7,30.2,29.9,76.2,
+HAP-211089,Tào phớ,Tofu pudding,Giải khát,Hải Phòng (HAP),257.5,6.4,2.9,51.5,
+HAP-211090,Bún riêu cua,Crab noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),497.5,19.5,19.6,60.9,
+HAP-211091,Bún ốc cô Mít,Ms. Mit's Snail Noodle Soup,"Bánh đa, bún, phở",Hải Phòng (HAP),659.4,41.1,26.1,65.1,
+HAP-211095,Gà tần,Stewed chicken,Các món khác,Hải Phòng (HAP),151.8,24.9,5.4,0.9,
+HAP-211097,Sò huyết nướng,Grilled blood cockles,"Ngao, ốc",Hải Phòng (HAP),414,68.7,3.7,26.4,
+HAP-211099,Nem rán (5 cái),Fried spring rolls (5 pieces),Các món khác,Hải Phòng (HAP),333.9,11,21.3,24.7,
+HAP-211100,Mỳ vằn thắn,Wheat noodle with Wonton soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hải Phòng (HAP),384.1,20,20.2,30.5,
+HAP-211103,Xôi chè,Sticky rice with sweet soup,"Cơm, cháo, xôi",Hải Phòng (HAP),404.6,11,5.4,78,
+HAP-211105,Miến ngan nước,Vermicelli soup with muscovy duck,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hải Phòng (HAP),588.4,18.9,27.9,65.4,
+HAP-211106,Bún ngan,Muscovy duck noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),800.8,33.6,28.5,102.3,
+HAP-211107,Bánh giò,Pyramid rice dumpling,Các loại bánh,Hải Phòng (HAP),473.9,28.4,16.6,52.7,
+HAP-211108,Thịt xiên nướng (5 cái),Grilled meat skewers (5 pieces),Các món khác,Hải Phòng (HAP),443.3,27.8,34.9,4.5,
+HAP-211113,Phở sốt vang,Pho with beef stew in red wine,"Bánh đa, bún, phở",Hải Phòng (HAP),660.6,52.5,14.2,80.7,
+HAP-211115,Bún rươi,Rice vermicelli with freshwater crab,"Bánh đa, bún, phở",Hải Phòng (HAP),371.4,13.8,6.7,64.1,
+HAP-213001,Cơm suất 30k,30.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),798.2,40.8,11.4,133,
+HAP-213004,Cơm suất 45k,45.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),967.1,35.1,19.7,162.4,
+HAP-213005,Bánh mỳ que 1 cái,French baguette (1 piece),Các loại bánh,Hải Phòng (HAP),116,5.5,7.2,7.4,
+HAP-213007,Chè sen,Lotus seed sweet soup,Giải khát,Hải Phòng (HAP),262.9,5.2,0.5,59.4,
+HAP-213010,Cháo lòng,Pork organ congee,"Cơm, cháo, xôi",Hải Phòng (HAP),257.9,21.9,10,20.1,
+HAP-213016,Bánh đa bò nhừ,Crispy rice paper with tender beef,"Bánh đa, bún, phở",Hải Phòng (HAP),407.3,32,8.6,50.6,
+HAP-213018,Bún nem cua bể,Crab spring roll vermicelli,Các món khác,Hải Phòng (HAP),929.9,32.6,12.2,172.5,
+HAP-213022,Nem chua rán 10 cái,Fried fermented pork rolls (10 pieces),Các món khác,Hải Phòng (HAP),646.2,45.7,34.5,38.2,
+HAP-213023,Bì bò,Spring roll with mixed beef and vegetables,Các loại bánh,Hải Phòng (HAP),684.1,55.2,12.8,87,
+HAP-213024,Bánh mỳ bò sốt vang,Baguette with beef stew sauce,Các loại bánh,Hải Phòng (HAP),501,55,0.7,68.7,
+HAP-213025,Bánh đa cua,Crab noodle soup with red rice noodles,"Bánh đa, bún, phở",Hải Phòng (HAP),420.6,20.8,9.1,63.8,
+HAP-213026,Sủi dìn,Glutinous rice balls in ginger syrup,Các món khác,Hải Phòng (HAP),273,5.4,5.8,49.8,
+HAP-213028,Bún tôm,Shrimp noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),382.4,15.6,4.4,70.1,
+HAP-213031,Nem thính,Fermented and toasted rice pork roll,Các món khác,Hải Phòng (HAP),640,47.8,30.6,43.2,
+HAP-213032,Bún chả,Kebab rice noodles,"Bánh đa, bún, phở",Hải Phòng (HAP),746.5,22.3,21.5,116,
+HAP-213035,Cơm suất 35k,35.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),597.4,31.8,31.8,31.8,
+HAP-213037,Cơm suất 45k,45.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),934.6,50.6,33.7,107.4,
+HAP-213038,Cơm suất 45k,45.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),952.5,60.7,31,107.7,
+HAP-213039,Cơm suất 40k,40.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),727.4,40.2,29,76.4,
+HAP-213041,Cơm suất 35k,35.000 VNĐ Set meal,"Cơm, cháo, xôi",Hải Phòng (HAP),713,40,21.4,90.1,
+HAP-213042,Bún nem nướng,Grilled spring roll vermicelli,Các món khác,Hải Phòng (HAP),615.3,33.7,17.3,81.2,
+HAP-213043,Ốc hương xào sốt bơ,Stir-fried sweet snails with butter sauce,"Ngao, ốc",Hải Phòng (HAP),284.7,9.3,20.7,15.3,
+HAP-213046,Ngao hoa hấp sả,Steamed venus clams with lemongrass,"Ngao, ốc",Hải Phòng (HAP),486.2,37.5,14.6,51.2,
+HAP-213047,Phở tái bò,Noodle soup with eye round steak and meat balls,"Bánh đa, bún, phở",Hải Phòng (HAP),528.8,50.6,5.6,69.1,
+HAP-213049,Bánh bột lọc 6 cái,Vietnamese Tapioca Dumplings (6 pieces),Các loại bánh,Hải Phòng (HAP),335.2,7.4,14.4,44,
+HAP-213051,Xôi đỗ đen,Black Bean Sticky Rice,"Cơm, cháo, xôi",Hải Phòng (HAP),677.8,19,24.6,95,
+HAP-213052,Quẩy nóng,Freshly fried dough sticks,Các món khác,Hải Phòng (HAP),483.6,13.4,16.8,69.9,
+HAP-213054,Gà tần,Stewed chicken,Các món khác,Hải Phòng (HAP),297.4,28.9,15.1,11.4,
+HAP-213055,Mỳ trọn bò,Wheat noodle mixed with beef,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hải Phòng (HAP),670.2,36.9,23.4,78,
+HAP-213056,Xôi thịt thập cẩm,Sticky Rice with Mixed Meat,"Cơm, cháo, xôi",Hải Phòng (HAP),856.4,36.8,20.9,130.2,
+HAP-213057,Trà hoa cúc,Chrysanthemum tea,Giải khát,Hải Phòng (HAP),19.4,0.2,,4.7,
+HAP-213061,Vịt rang me,Tamarind stir-fried duck,Các món khác,Hải Phòng (HAP),851.2,42.2,67.8,18.1,
+HAP-213064,Cơm rang thập cẩm,Fried rice with meat and vegetables,"Cơm, cháo, xôi",Hải Phòng (HAP),1068.1,59.2,56.5,80.6,
+HAP-213065,Nem chua,Fermented pork roll,Các món khác,Hải Phòng (HAP),180.7,23.9,3.8,12.7,
+HAP-213067,Nem lụi nướng,Grilled minced pork skewers,Các món khác,Hải Phòng (HAP),598.4,49.6,16.4,63.1,
+HAP-213068,Nộm bò khô,Dried beef salad,Các món khác,Hải Phòng (HAP),184.8,18.5,6.9,11.7,
+HAP-213072,Mỳ vằn thắn,Wheat noodle with Wonton soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Hải Phòng (HAP),392.6,24.2,18.8,31.6,
+HAP-213075,Xôi thịt,Sticky rice with braised pork,"Cơm, cháo, xôi",Hải Phòng (HAP),785,42.3,10.1,131.3,
+HAP-213076,Phở Trâu,Noodle soup with buffalo meat,"Bánh đa, bún, phở",Hải Phòng (HAP),572.7,36.6,14.3,74.4,
+HAP-213077,Bánh bèo 2 cái,Two water fern cake,Các loại bánh,Hải Phòng (HAP),899,35.8,47.5,82.2,
+HAP-213078,Bánh giò,Pyramid rice dumpling,Các loại bánh,Hải Phòng (HAP),337.9,22.9,12,34.6,
+HAP-213079,Bánh mỳ nướng muối ớt,Salt and pepper toast,Các loại bánh,Hải Phòng (HAP),420.6,12.3,32.2,20.4,
+HAP-213080,Bún tôm,Shrimp noodle soup,"Bánh đa, bún, phở",Hải Phòng (HAP),422.7,16.8,13,59.6,
+HAP-213081,Bún ốc,Snail rice noodles,"Bánh đa, bún, phở",Hải Phòng (HAP),548.5,28.6,24.6,24.6,
+HAP-221001,Bánh su kem,Cream puff,Các loại bánh,Hải Phòng (HAP),227.3,7,16.5,12.9,
+HAP-221002,Bánh rán vừng 3 cái,Sesame fried cake (3 pieces),Các loại bánh,Hải Phòng (HAP),332.9,5.3,18.2,37,
+HAP-221003,Bánh dày ngọt 3 cái,Sweet sticky rice cakes (3 pieces),Các loại bánh,Hải Phòng (HAP),276.7,9.7,1.4,56.3,
+HAP-221004,Bánh nếp,Glutinous rice cake,Các loại bánh,Hải Phòng (HAP),292.4,7.5,1.1,63.2,
+HAP-221006,Chè đỗ xanh,Mung bean sweet soup,"Chè, các loại giải khát",Hải Phòng (HAP),325.6,13.4,3.3,60.7,
+HAP-221008,Xôi chè,Sweet sticky rice with pudding,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),604.5,17,6.2,120.3,
+HAP-221009,Bánh đa vừng,Sesame rice cracker,Các loại bánh,Hải Phòng (HAP),419,13.3,3.7,83.1,
+HAP-221010,Cháo trai,Clam porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),251.5,6.6,7.6,39.1,
+HAP-221012,Nước ép dứa,Pineapple juice,"Chè, các loại giải khát",Hải Phòng (HAP),177.6,4.4,,40,
+HAP-221014,Nước mía,Sugarcane juice,"Chè, các loại giải khát",Hải Phòng (HAP),269.4,0.1,,67.3,
+HAP-221015,Khoai lang luộc,Boiled sweet potato,Các món khác,Hải Phòng (HAP),707.1,4.6,1.1,169.7,
+HAP-221016,Sắn luộc,Boiled cassava,Các món khác,Hải Phòng (HAP),580.2,4,0.7,139.4,
+HAP-221017,Bánh giò,Pyramid rice dumpling,Các loại bánh,Hải Phòng (HAP),367.2,17.1,11.9,47.8,
+HAP-221018,Bánh mỳ giò chả,Baguette with pork sausage,Các loại bánh,Hải Phòng (HAP),195.7,18.6,4.2,20.9,
+HAP-221019,Bánh dày giò,Sticky rice cake with pork sausage,Các loại bánh,Hải Phòng (HAP),347.8,24.3,5.8,49.6,
+HAP-221020,Nem rán,Fried spring rolls,Các món khác,Hải Phòng (HAP),336.7,9.7,19.2,31.3,
+HAP-221021,Khoai tây chiên,French fries,Các món khác,Hải Phòng (HAP),372.1,4.6,4.6,50.6,
+HAP-221023,Tào phớ,Tofu pudding,"Chè, các loại giải khát",Hải Phòng (HAP),80.7,4,0.4,15.4,
+HAP-221024,Cháo trai,Clam porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),196.8,6.9,6.4,28,
+HAP-221025,Cháo đỗ xanh,Mung bean porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),274.3,3.6,0.5,63.9,
+HAP-221027,Ngô luộc,Boiled corn,Các món khác,Hải Phòng (HAP),301.4,6.8,3.9,59.8,
+HAP-221028,Ngô nướng,Grilled corn,Các món khác,Hải Phòng (HAP),265.6,5.4,3.1,54.1,
+HAP-221029,Bún cá,Fish noodle soup,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),331.1,12.8,8.1,51.8,
+HAP-221030,Cháo sườn,Pork rib porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),199.7,7.8,6.9,26.7,
+HAP-221031,Cháo thịt,Meat porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),234,12.7,3.9,37,
+HAP-221032,Bún riêu cua,Crab paste noodle soup,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),321,10.7,6.6,54.6,
+HAP-221033,Cháo tim,Heart porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),350.6,19.7,16.3,31.3,
+HAP-221034,Bún ngan,Duck noodle soup,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),521.8,18.7,20.9,64.8,
+HAP-221035,Bún móng giò,Pork trotter noodle soup,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),443,18.8,15.6,56.8,
+HAP-221036,Hạt dẻ nướng,Roasted chestnuts,Các món khác,Hải Phòng (HAP),196.7,3.7,1,43.3,
+HAP-221037,Cháo lòng,Pork offal porridge,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),464.7,37.4,15.9,43,
+HAP-221038,Bún thang,Chicken broth noodle soup,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),378.2,27.9,9.4,45.6,
+HAP-221039,Bún đậu mắm tôm,Fermented shrimp paste noodle platter,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),985.1,42.5,51.7,87.4,
+HAP-223001,Cá viên chiên đường phố,Street-style fried fish balls,Các món khác,Hải Phòng (HAP),278,7.9,22.3,11.3,
+HAP-223003,Bò viên chiên đường phố,Street-style fried beef balls,Các món khác,Hải Phòng (HAP),227,12.4,15.3,9.9,
+HAP-223004,Bánh tráng trộn,Mixed rice paper salad,Các loại bánh,Hải Phòng (HAP),510.8,26.5,13.6,70.6,
+HAP-223005,Bánh gối rán 2 cái,Fried pillow dumplings (2 pieces),Các loại bánh,Hải Phòng (HAP),573.5,17.4,24.5,70.9,
+HAP-223007,Phô mai chiên,Fried cheese,Các món khác,Hải Phòng (HAP),783.9,31.6,63.5,21.5,
+HAP-223008,Bánh mỳ pate trứng,Baguette with pâté and egg,Các loại bánh,Hải Phòng (HAP),444.2,28.4,14.6,49.8,
+HAP-223009,Bánh mỳ không,Plain baguette,Các loại bánh,Hải Phòng (HAP),100,3.2,0.3,21.1,
+HAP-223011,Bánh cuốn chả 5 cái,Steamed rice rolls with pork sausage (5 pieces),Các loại bánh,Hải Phòng (HAP),548.3,31.5,16.2,69.2,
+HAP-223012,Hoa quả dầm,Mixed fruit dessert,"Chè, các loại giải khát",Hải Phòng (HAP),335.9,7.7,8.2,57.8,
+HAP-223013,Bỏng ngô,Popcorn,Các món khác,Hải Phòng (HAP),370.2,8.3,1.5,80.8,
+HAP-223014,Bánh rán ngọt có vừng (3c),Sweet sesame fried cake (3 pieces),Các loại bánh,Hải Phòng (HAP),289.5,4.6,15.8,32.1,
+HAP-223015,Bánh rán ngọt không vừng 5 cái,Sweet fried cake without sesame (5 pieces),Các loại bánh,Hải Phòng (HAP),554.9,8.8,30.4,61.6,
+HAP-223016,Trứng vịt lộn 2 quả,Balut (2 pieces),Các món khác,Hải Phòng (HAP),120.9,9.7,6.2,6.5,
+HAP-223017,Bánh xiên quẩy đường,Sugar-coated fried dough skewers,Các loại bánh,Hải Phòng (HAP),513,13.9,18,73.8,
+HAP-223018,Thịt xiên nướng 6 cái,Grilled meat skewers (6 pieces),Các món khác,Hải Phòng (HAP),247.7,15.5,20.1,1.2,
+HAP-223020,Giò lợn,Pork ham,Các món khác,Hải Phòng (HAP),170.7,27.1,6.9,,
+HAP-223021,Ngô cay,Spicy corn,Các món khác,Hải Phòng (HAP),791.6,10.2,41.9,93.5,
+HAP-223022,Bánh dày giò,Sticky rice cake with pork sausage,Các loại bánh,Hải Phòng (HAP),340.2,18.1,4.2,57.5,
+HAP-223023,Bánh chưng rán,Fried bánh chưng,Các loại bánh,Hải Phòng (HAP),647.7,19.4,19.1,99.4,
+HAP-223024,Thịt lợn quay,Roast pork,Các món khác,Hải Phòng (HAP),529.9,81.1,21.3,3.4,
+HAP-223026,Lòng lợn luộc,Boiled pork offal,Các món khác,Hải Phòng (HAP),303.8,33.3,16,6.6,
+HAP-223027,Bánh trôi,Glutinous rice balls in syrup,Các loại bánh,Hải Phòng (HAP),87,1.5,2.2,15.4,
+HAP-223028,Chè vừng đen,Black sesame sweet soup,"Chè, các loại giải khát",Hải Phòng (HAP),457.1,12.8,20.7,54.9,
+HAP-223029,Bánh mỳ cay,Spicy baguette,Các loại bánh,Hải Phòng (HAP),155,8.6,3,23.4,
+HAP-223030,Bánh chuối,Banana cake,Các loại bánh,Hải Phòng (HAP),167.1,1.9,9,19.7,
+HAP-223031,Bánh tiêu,Hollow fried doughnut,Các loại bánh,Hải Phòng (HAP),469.5,6.7,27.9,47.9,
+HAP-223032,Bánh quẩy đùi gà,Chicken-drumstick–shaped fried cruller,Các loại bánh,Hải Phòng (HAP),533.6,14.5,19.6,74.9,
+HAP-223033,Xôi lạc,Peanut sticky rice,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),733.1,21.1,14.6,129.4,
+HAP-223034,Xôi đỗ xanh,Mung bean sticky rice,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),834.8,24.2,19.1,141.5,
+HAP-223035,Xôi khúc,Khúc sticky rice cake,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),512.6,14.5,14.5,80.3,
+HAP-223036,Xôi xéo,Mung bean shredded sticky rice,"Bún, cơm, xôi, cháo",Hải Phòng (HAP),420.2,12.6,3.6,84.3,
+HAP-223037,Bánh đa kê,Sesame rice cracker with mung bean mash,Các loại bánh,Hải Phòng (HAP),351.9,10.1,2.7,71.8,
+HAP-223038,Bánh chay (10 viên),Sweet glutinous rice balls (10 pieces),Các loại bánh,Hải Phòng (HAP),411.7,7.7,14.9,61.7,
+SFF-111004,Bánh mỳ bít tết,Banh my with steak,Các loại bánh,Miền Bắc (SFF),920,44.5,34,109,
+SFF-111005,Bún chả rươi,Rice vermicelli with sandworm omelet,"Bánh đa, bún, phở",Miền Bắc (SFF),719.8,50.2,24,75.9,
+SFF-111007,Caramen,Caramel,"Chè, các loại giải khát",Miền Bắc (SFF),111.9,5.2,4.1,13.5,
+SFF-111009,Caramen thập cẩm (có xôi),"Caramel mixed with black sticky rice, tapioca pearls and fruit","Chè, các loại giải khát",Miền Bắc (SFF),522.9,12.6,7.2,102,
+SFF-111012,Phở chiên phồng,Fried Pho,"Bánh đa, bún, phở",Miền Bắc (SFF),677.1,25.2,33.1,69.6,
+SFF-111014,Bún ốc chấm,Rice vermicelli with snail and dipping sauce,"Bánh đa, bún, phở",Miền Bắc (SFF),661.3,58.2,7.9,89.3,
+SFF-111016,Bánh mỳ pa tê trứng,Banh my with Pate and fried egg,Các loại bánh,Miền Bắc (SFF),426.5,23.5,18.4,41.7,
+SFF-111017,Chả cá lã vọng,Rice vermicelli with fried fish-paste (La Vong style),Các món khác,Miền Bắc (SFF),666.1,39.9,17.5,87.3,
+SFF-111020,Cháo sườn sụn,Rice congee with pork cartilage,"Cơm, cháo, xôi",Miền Bắc (SFF),470.5,31.4,12.7,57.7,
+SFF-111021,Nộm bò khô,Salad with dried beef and green papaya,Các món khác,Miền Bắc (SFF),416.5,32.8,20.4,25.3,
+SFF-111024,Bánh tôm Hồ Tây,Ho Tay crispy prawn fritters,Các loại bánh,Miền Bắc (SFF),479.8,17.9,16.6,64.8,
+SFF-111029,"Bún đậu mắm tôm, lòng lợn","Rice vermicelli with tofu, pork intestine and fermented shrimp paste","Bánh đa, bún, phở",Miền Bắc (SFF),914.9,42.2,36,105.7,
+SFF-111030,"Bánh đa cua, bò, mọc","Red thick rice noodle soup with crab paste, beef and meatball","Bánh đa, bún, phở",Miền Bắc (SFF),749.7,59.4,24.4,73.1,
+SFF-111031,Bánh mì chảo,Banh my with bacon and sausage served in frying pan,Các loại bánh,Miền Bắc (SFF),708.4,38.3,26.9,78.4,
+SFF-111032,Cốm làng vòng,Vong village green rice,Các món khác,Miền Bắc (SFF),2992,61,8,669,
+SFF-111036,Chè khúc bạch,Almond panna cotta dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),145.5,3.4,2.1,28.2,
+SFF-112001,Xôi cá rô đồng,Sticky rice with shredded Tilapia fish,"Cơm, cháo, xôi",Miền Bắc (SFF),572.6,23.6,5,108.3,
+SFF-112002,Phở Thìn,Pho Thin,"Bánh đa, bún, phở",Miền Bắc (SFF),873,42,41.4,83.1,
+SFF-112003,Cơm rang dưa bò,Fried rice with beef and pickles,"Cơm, cháo, xôi",Miền Bắc (SFF),1022.3,48.1,44.7,107,
+SFF-112004,Cơm rang thập cẩm,Fried rice with meat and vegetables,"Cơm, cháo, xôi",Miền Bắc (SFF),1088.2,33.6,55.6,113.5,
+SFF-112005,Phô mai chiên (2 viên),Deep fried cheesecake (2 pieces),Các món khác,Miền Bắc (SFF),210,6.2,15.7,11,
+SFF-112006,Burger gà,Chicken Burger,"Burger, pizza",Miền Bắc (SFF),490.5,19.4,27.3,41.8,
+SFF-112007,"Set cánh, đùi gà tẩm bột chiên",Set of deep fried chicken wings and drumsticks,Các món khác,Miền Bắc (SFF),685.9,21.1,43.1,53.4,
+SFF-112008,Burger cá,Fish Burger,"Burger, pizza",Miền Bắc (SFF),305.7,22.1,7.1,38.4,
+SFF-112009,Burger Tôm,Shrimp burger,"Burger, pizza",Miền Bắc (SFF),537.4,20.8,28.1,50.2,
+SFF-112010,Bánh mỳ chảo lợn,Banh my with pork served in frying pan,Các loại bánh,Miền Bắc (SFF),726.2,35.7,39.7,56.5,
+SFF-112011,Bánh mỳ chảo bò,Banh my with beef served in frying pan,Các loại bánh,Miền Bắc (SFF),686.5,37.4,34.9,55.7,
+SFF-112012,Bánh canh ghẹ,Thick rice noodle soup with flower crab,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),590,21.6,18.1,85.2,
+SFF-112013,Bánh canh sườn heo,Thick rice noodle soup with pork-rib,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),487.6,20.6,12.7,72.8,
+SFF-112015,Bún ốc sườn,Rice vermicelli with stuffed snails and pork-rib,"Bánh đa, bún, phở",Miền Bắc (SFF),540.9,35.3,14,68.4,
+SFF-112016,Bánh đa đỏ trộn,Red thick rice noodle mixed with meat and vegetables,"Bánh đa, bún, phở",Miền Bắc (SFF),550.7,24,19.4,70.1,
+SFF-112020,Hủ tiếu Nam Vang,Rice noodle soup with pork and shrimp (Nam Vang style),"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),537.1,30.1,9.5,82.8,
+SFF-112024,Xôi xíu,Sticky rice with Char siu,"Cơm, cháo, xôi",Miền Bắc (SFF),1022,36.7,46.4,114.4,
+SFF-112026,"Set cánh, đùi gà chiên mắm",Set of fish sauce glazed chicken wings and drumsticks,Các món khác,Miền Bắc (SFF),694.4,35.9,52.5,19.7,
+SFF-112030,Cánh gà nướng (5 cái),BBQ chicken wings (5 pieces),Các món khác,Miền Bắc (SFF),731.1,82.2,39.8,11.1,
+SFF-112031,Hủ tiếu đại dương,Rice noodle soup with mixed seafood,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),572.1,47.4,18.9,53.1,
+SFF-112032,Hủ tiếu thịt bằm,Rice noodle soup with minced pork,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),530.9,31.7,18.5,59.5,
+SFF-112033,Pizza hải sản (cỡ L),Seafood pizza (L size),"Burger, pizza",Miền Bắc (SFF),1751.7,113.2,47.6,217.6,
+SFF-112034,Pizza thập cẩm (cỡ L),Mixed pizza (L size),"Burger, pizza",Miền Bắc (SFF),1890.9,98.5,68.5,220.1,
+SFF-112035,Pizza gà nướng nấm (cỡ L),BBQ chicken mushroom pizza (L size),"Burger, pizza",Miền Bắc (SFF),1728.6,85.8,56.2,219.9,
+SFF-112036,Pizza thịt xông khói (cỡ L),Bacon pizza (L size),"Burger, pizza",Miền Bắc (SFF),2027.2,100.8,82.4,220.6,
+SFF-112039,Sữa chua trân châu,Yogurt with tapioca pearls,"Chè, các loại giải khát",Miền Bắc (SFF),271.4,6.7,6.7,44.1,
+SFF-112040,Sữa chua đậu xanh rau má,Mungbean-greenwort yogurt smoothie,"Chè, các loại giải khát",Miền Bắc (SFF),291.1,14.2,6.2,44.6,
+SFF-112041,Sữa chua nếp cẩm,Black sticky rice yogurt,"Chè, các loại giải khát",Miền Bắc (SFF),437.4,11.2,8.8,78.3,
+SFF-112042,Sữa tươi trân châu,Bubble milk,"Chè, các loại giải khát",Miền Bắc (SFF),424.5,9.2,9.9,74.7,
+SFF-112043,Nem nướng cuốn,Vietnamese grilled pork sausage rolls,Các món khác,Miền Bắc (SFF),641.2,26.2,12.5,106,
+SFF-112044,Nha đam trộn mít caramen,Caramel with aloe vera and jackfruit,"Chè, các loại giải khát",Miền Bắc (SFF),401.1,8.3,5.8,79,
+SFF-112045,Caramen matcha trộn,Caramel mixed with match jelly,"Chè, các loại giải khát",Miền Bắc (SFF),390.2,8.3,5.8,76.2,
+SFF-112046,"Sữa chua nếp cẩm, mít, caramen",Black sticky rice yogurt with jackfruit and caramel,"Chè, các loại giải khát",Miền Bắc (SFF),566.3,12.3,8.7,109.7,
+SFF-112049,Xôi thập cẩm,Sticky rice with mixed meat and vegetables,"Cơm, cháo, xôi",Miền Bắc (SFF),1227.1,56.9,50.8,135.5,
+SFF-112052,Chả rươi,Sandworm omelet,Các món khác,Miền Bắc (SFF),423.1,49.4,16.1,20.2,
+SFF-112054,Bánh gà Hồng Mai,Hong Mai Chicken nugget,Các món khác,Miền Bắc (SFF),1603,81.5,129,29,
+SFF-112057,Bún ốc nguội,Rice vermicelli with cold stuffed snails,"Bánh đa, bún, phở",Miền Bắc (SFF),563.5,38,6.1,89.3,
+SFF-112058,Caramen thập cẩm (không xôi),Caramel mixed with tapioca pearls,"Chè, các loại giải khát",Miền Bắc (SFF),299.2,5.6,4.6,58.8,
+SFF-112059,Caramen hoa quả tươi,Caramel with mixed fruit,"Chè, các loại giải khát",Miền Bắc (SFF),251.5,5.8,6.9,41.5,
+SFF-113001,Bún riêu bò,Rice vermicelli with with beef and fresh water crab paste,"Bánh đa, bún, phở",Miền Bắc (SFF),527,31,23,49,
+SFF-113002,"Bánh đa cua, bò, giò","Red thick rice noodle soup with crab paste, beef and steamed pork-paste","Bánh đa, bún, phở",Miền Bắc (SFF),480.1,18.6,20,56.4,
+SFF-113004,Miến ngan mọc,Vermicelli soup with muscovy duck and meatball,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),569.3,27,28.5,51.2,
+SFF-113005,Bún ngan măng tươi,Rice vermicelli with boiled muscovy and fresh Bamboo shoots,"Bánh đa, bún, phở",Miền Bắc (SFF),601.2,31.1,29.2,53.5,
+SFF-113010,Miến lươn nước,Vermicelli soup with eel,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),338.2,8.9,7,59.9,
+SFF-113011,Miến lươn trộn,Vermicelli mixed with eel,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),308.8,8.5,6.1,54.9,
+SFF-113013,"Bún riêu cua, giò, bò","Rice vermicelli with crab paste, beef and steamed pork","Bánh đa, bún, phở",Miền Bắc (SFF),661.3,19.7,19,43.9,
+SFF-113017,Bún nem cua bể,Rice vermicelli with Crab spring rolls,"Bánh đa, bún, phở",Miền Bắc (SFF),596.3,13.4,7.1,119.7,
+SFF-113020,Bún chả nem,Rice vermicelli with grilled pork and spring rolls,"Bánh đa, bún, phở",Miền Bắc (SFF),901.1,40.8,33.1,110,
+SFF-113025,Hoa quả dầm,Mixed fresh fruit,"Chè, các loại giải khát",Miền Bắc (SFF),233.2,3.6,3.4,47.1,
+SFF-113027,Bánh mỳ Pate thập cẩm,Banh my with Pate and mixed,Các loại bánh,Miền Bắc (SFF),662.1,26.2,42.5,43.6,
+SFF-113031,Sữa chua thạch lá nếp,Yogurt with pandan leaf jelly,"Chè, các loại giải khát",Miền Bắc (SFF),395.8,8.6,6.8,74.9,
+SFF-113033,Bún nem cá,Rice vermicelli with fish springrolls,"Bánh đa, bún, phở",Miền Bắc (SFF),668.2,38.5,17.8,88.5,
+SFF-113034,Bún cá chấm,Rice vermicelli with fried fish and dipping broth,"Bánh đa, bún, phở",Miền Bắc (SFF),451.2,37.6,4.8,64.4,
+SFF-113040,Tào phớ thập cẩm,Tofu with tapioca pearls,"Chè, các loại giải khát",Miền Bắc (SFF),356.3,13.2,2.1,71.2,
+SFF-113046,Phở bò tái gầu,Pho with rare beef brisket,"Bánh đa, bún, phở",Miền Bắc (SFF),581.5,28.1,17.5,77.9,
+SFF-113049,Phở lõi bò,Pho with Beef heel muscle,"Bánh đa, bún, phở",Miền Bắc (SFF),461.8,19.9,11.4,69.9,
+SFF-113050,Miến riêu cua (nước),Vermicelli soup with fresh water crab paste,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),461.2,22.5,17.6,53.2,
+SFF-113051,Miến riêu cua (trộn),Vermicelli mixed with fresh water crab paste,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),493,24,17.7,59.4,
+SFF-113054,Chè thập cẩm (có xôi),Mixed bean dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),458.7,4.6,2.7,103.9,
+SFF-113055,Chè kem dừa,Coconut ice cream dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),385.5,5.5,10.8,66.5,
+SFF-113057,Phở gà trộn,Pho mixed with chicken,"Bánh đa, bún, phở",Miền Bắc (SFF),524.6,30.4,14.6,68,
+SFF-113059,Xôi xéo thịt,Sticky rice with braised pork belly and mung bean paste,"Cơm, cháo, xôi",Miền Bắc (SFF),676.1,23.2,14.8,112.6,
+SFF-113060,Cà phê trứng,Egg coffee,"Chè, các loại giải khát",Miền Bắc (SFF),228.8,8.7,17.7,8.7,
+SFF-113062,Mỳ tim cật,Wheat noodle soup with mixed pork organs,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),332.7,14.9,6.4,53.8,
+SFF-113067,Mỳ vằn thắn,Wheat noodle with Wonton soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),579.6,35.6,22.8,58,
+SFF-113069,Cánh gà tẩm bột chiên,Deep fried chicken wings,Các món khác,Miền Bắc (SFF),335.8,14.4,27.7,7.2,
+SFF-113071,Hamburger Gà,Chicken Humburger,"Burger, pizza",Miền Bắc (SFF),451.7,29.3,19.6,39.4,
+SFF-113072,Hamburger Bò,Beef Hamburger,"Burger, pizza",Miền Bắc (SFF),308.9,18,11.5,33.2,
+SFF-113073,Hamburger lợn,Pork hamburger,"Burger, pizza",Miền Bắc (SFF),282.5,18.4,9.9,30.1,
+SFF-113075,Bánh cuốn Thanh Trì,Rice pancake rolled with pork (Thanh Tri style),Các loại bánh,Miền Bắc (SFF),518.5,31.6,17.9,57.7,
+SFF-113090,Phở bò tái chín,Pho with rare beef,"Bánh đa, bún, phở",Miền Bắc (SFF),503.6,36.4,11.9,62.6,
+SFF-113093,"Bánh đa cua, giò",Red thick rice noodle soup with crab paste and steamed pork ear roll,"Bánh đa, bún, phở",Miền Bắc (SFF),479.1,13.8,22.4,55,
+SFF-113097,Chè thập cẩm (không có xôi),Almond panna cotta dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),287.1,4.8,0.5,65.9,
+SFF-113098,Bánh trôi tàu,Glutinous rice balls filled with mung bean patse and black sesame patse in syrup,Các loại bánh,Miền Bắc (SFF),393.2,10.8,15.2,53.5,
+SFF-113100,Pizza hải sản (cỡ M),Seafood pizza (M size),"Burger, pizza",Miền Bắc (SFF),935.9,51.9,30.1,114.4,
+SFF-113101,Pizza bò (cỡ M),Premium beed pizza (M size),"Burger, pizza",Miền Bắc (SFF),1111.9,51,45.1,125.5,
+SFF-113102,Pizza gà phô mai (cỡ S),Cheesy Chicken Pizza (S size),"Burger, pizza",Miền Bắc (SFF),638.1,28,28.5,67.4,
+SFF-113105,Bún ngan măng khô,Rice vermicelli with boiled muscovy and dried Bamboo shoots,"Bánh đa, bún, phở",Miền Bắc (SFF),630.1,29.7,32.1,55.6,
+SFF-113107,Trứng chén nướng,Grilled eggs,Các món khác,Miền Bắc (SFF),154.9,6,13.8,1.7,
+SFF-121001,Chè đỗ đen,Black bean dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),386.8,7.7,8.5,70,
+SFF-121002,Chè đỗ xanh trân châu,Mung bean dessert soup with tapioca pearls,"Chè, các loại giải khát",Miền Bắc (SFF),388.7,10.3,10.6,63,
+SFF-121003,Chè thập cẩm,Mixed bean dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),593.2,20.7,16.8,89.8,
+SFF-121008,Cháo ruốc thịt lợn,Rice congee with dried shredded pork,"Cơm, cháo, xôi",Miền Bắc (SFF),223.6,7.7,4.3,38.6,
+SFF-121020,Bánh ngô,Sweet corn fritters,Các loại bánh,Miền Bắc (SFF),458.7,6.7,21.6,59.4,
+SFF-121028,Tào phớ thập cẩm,Tofu with tapioca pearls and jelly,"Chè, các loại giải khát",Miền Bắc (SFF),236.9,6.6,6.9,37.1,
+SFF-121033,Cơm gà,Economy rice with chicken,"Cơm, cháo, xôi",Miền Bắc (SFF),1140.4,51.8,56.5,106.2,
+SFF-121036,Xôi ngô,Sticky rice with maize seeds and mung bean paste,"Cơm, cháo, xôi",Miền Bắc (SFF),389.9,11.7,8.3,67.1,
+SFF-121051,Bánh tráng nướng,Grilled girdle cake,Các loại bánh,Miền Bắc (SFF),314,13,20.2,19.7,
+SFF-121052,"Cháo đậu đen, đậu phụ",Rice congee with black beans and fried tofu,"Cơm, cháo, xôi",Miền Bắc (SFF),307.1,15.2,10.4,38.2,
+SFF-121057,Cháo lòng lợn,Rice congee with hog intestines,"Cơm, cháo, xôi",Miền Bắc (SFF),517,28,11.9,74.6,
+SFF-121064,Cơm bụi,Low-price rice,"Cơm, cháo, xôi",Miền Bắc (SFF),770.9,40.2,23.7,99.3,
+SFF-121065,"Cơm suất (thịt, cá)",Set meal (amur carp and pig leg),"Cơm, cháo, xôi",Miền Bắc (SFF),599.2,27.3,11.5,96.7,
+SFF-121067,"Cơm suất (trứng, thịt ba chỉ)",Set meal (egg and pork belly),"Cơm, cháo, xôi",Miền Bắc (SFF),793.8,29.1,36.8,86.6,
+SFF-121077,Bỏng ngô,Popcorn,Các món khác,Miền Bắc (SFF),262.2,5.9,1.1,57.3,
+SFF-121078,Bánh bỏng ngô mật,Molasses popcorn,Các món khác,Miền Bắc (SFF),195,2.9,0.5,44.7,
+SFF-121079,Bánh bỏng gạo,Poprice cake,Các món khác,Miền Bắc (SFF),398.9,6,0.7,92.2,
+SFF-121080,Quẩy đường (5 cái),Wheat fritters twisted fried,Các món khác,Miền Bắc (SFF),267.5,6.7,9.1,39.7,
+SFF-121083,Cá viên chiên đường phố (5 cái),Fried fish balls on the street (5 pieces),Các món khác,Miền Bắc (SFF),203.5,5.7,15.5,10.3,
+SFF-121084,Mực viên chiên đường phố (5 cái),Fried squid balls on the street (5 pieces),Các món khác,Miền Bắc (SFF),146.9,5.6,9.8,9.1,
+SFF-122002,Xôi lạc vừng ruốc,Sticky rice with dried shredded pork and roasted peanut mixed with sesame and salt,"Cơm, cháo, xôi",Miền Bắc (SFF),457,15.7,8.5,79.5,
+SFF-122003,Xôi trắng thịt trứng,Sticky rice with braised meat and eggs,"Cơm, cháo, xôi",Miền Bắc (SFF),689.7,23.6,14.6,115.9,
+SFF-122009,Quả cóc dầm,Pickled ambarella with chilli powder,Các món khác,Miền Bắc (SFF),217,6.3,,48,
+SFF-122012,Trứng ngải cứu,Mugwort fried eggs,Các món khác,Miền Bắc (SFF),269.8,16.9,16.9,6.4,
+SFF-122016,Củ dong luộc,Boiled arrowroot,Các món khác,Miền Bắc (SFF),287.8,3.1,,68.8,
+SFF-122021,Nước mía chanh leo,Nước mía chanh leo,"Chè, các loại giải khát",Miền Bắc (SFF),256.3,0.3,0.1,63.7,
+SFF-122031,Bánh gio mật mía,Alkaline sticky rice dumplings with molasses,Các loại bánh,Miền Bắc (SFF),432.5,3.4,0.6,103.3,
+SFF-122050,Bánh khoai,Sweet potato fritters,Các loại bánh,Miền Bắc (SFF),162.6,4.7,1.8,31.8,
+SFF-122057,Bánh crepe xúc xích,Sausage crepes cake,Các loại bánh,Miền Bắc (SFF),346.5,11.7,22.8,23.5,
+SFF-122058,Bánh crepe socola chuối,Banana chocolate crepe cake,Các loại bánh,Miền Bắc (SFF),309.1,7.4,14.8,36.7,
+SFF-122059,Bánh crepe dăm bông phô mai,Crepes cake with ham and cheese,Các loại bánh,Miền Bắc (SFF),350.4,10.3,23.8,23.7,
+SFF-122060,Hoa quả dầm,Mixed fruit with condensed milk,"Chè, các loại giải khát",Miền Bắc (SFF),257.8,5.5,5.1,47.5,
+SFF-122069,Bò bía,Sweet popiah,Các loại bánh,Miền Bắc (SFF),184.5,2.1,10,21.6,
+SFF-122070,Kẹo bông gòn,Candy floss,Các món khác,Miền Bắc (SFF),99.3,,,24.8,
+SFF-123004,"Cơm bình dân (cá nục, thịt ba chỉ)",Set meal (scad fish and pork belly),"Cơm, cháo, xôi",Miền Bắc (SFF),637.8,22,15.5,102.8,
+SFF-123005,"Cơm bình dân (thịt gà, tôm, thịt lợn ba chỉ)","Set meal (chicken, shrimp and pork belly)","Cơm, cháo, xôi",Miền Bắc (SFF),558.9,25.1,13.7,83.8,
+SFF-123007,"Cơm bình dân (cá, thịt, tôm, đậu)","Set meal (scad fish, pork belly, shrimp and tofu)","Cơm, cháo, xôi",Miền Bắc (SFF),845.5,40.8,30.1,102.8,
+SFF-123014,Chè đỗ đỏ,Red bean dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),311.5,8,5.5,57.5,
+SFF-123015,Chè bưởi,Pomelo dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),204.7,3.4,4.5,37.7,
+SFF-123024,Pho mai que chiên 2 cái,Deep fried cheese sticks (2 pieces),Các món khác,Miền Bắc (SFF),341.8,14.4,25.1,14.6,
+SFF-123029,Nước chanh leo,Passion fruit juice,"Chè, các loại giải khát",Miền Bắc (SFF),66,0.5,0.2,15.6,
+SFF-123047,Bánh crepe mặn,Crepes cake with sausage and cheese,Các loại bánh,Miền Bắc (SFF),299.8,10,20.5,18.9,
+SFF-123048,Bánh crepe ngọt,Sweet crepes cake,Các loại bánh,Miền Bắc (SFF),284.5,8.5,13.6,32.2,
+SFF-123051,Ngô nướng,Grilled Corn on the,Các món khác,Miền Bắc (SFF),400.6,8.2,4.6,81.6,
+SFF-211001,Bún bò nhừ,Rice vermicelli soup with Beef stew,"Bánh đa, bún, phở",Miền Bắc (SFF),803.3,60.9,19.8,95.1,
+SFF-211005,Bánh cuốn nhân tôm thịt,Rice pancake rolled with pork and shrimp,Các loại bánh,Miền Bắc (SFF),475.7,12.5,19.1,63.4,
+SFF-211006,Bánh cuốn trứng,Rice mixed egg pancake,Các loại bánh,Miền Bắc (SFF),537.6,22.6,28.5,47.7,
+SFF-211010,Bún ngâm,Soft rice vermicelli soup,"Bánh đa, bún, phở",Miền Bắc (SFF),485.5,21.9,9.7,77.7,
+SFF-211012,Giá bể xào,Stir-fried Lamp Shell,Các món khác,Miền Bắc (SFF),308.7,39,3.2,31.1,
+SFF-211013,Ốc đá xào,Stir fried snail,"Chè, các loại giải khát",Miền Bắc (SFF),187.6,30.3,1.2,14,
+SFF-211015,Ốc bông xào bơ trứng mặn,Stir-fried snail with salted butter egg yolk sauce,"Ngao, ốc",Miền Bắc (SFF),575.5,19.9,40.7,32.4,
+SFF-211023,Cháo ếch,Rice congee with frog,"Cơm, cháo, xôi",Miền Bắc (SFF),571.8,66.2,4.4,66.8,
+SFF-211024,Cơm suất (ba chỉ rang),Set meal (fried pork belly),"Cơm, cháo, xôi",Miền Bắc (SFF),877.1,36.1,22.3,133,
+SFF-211026,Cơm suất (ba chỉ kho),Set meal (braised pork belly),"Cơm, cháo, xôi",Miền Bắc (SFF),849.3,34.2,25.8,120.2,
+SFF-211028,"Cơm suất (tôm,ốc, thịt gà)","Set meal (shrimp, snail, and chicken)","Cơm, cháo, xôi",Miền Bắc (SFF),970.3,64.9,21.8,128.6,
+SFF-211032,"Cơm suất (thịt lợn, cá, ốc)","Set meal (pork belly,fish, snail)","Cơm, cháo, xôi",Miền Bắc (SFF),978.7,42.5,28.9,137.3,
+SFF-211033,"Cơm suất (thịt lợn, tôm)","Set meal (pork belly, shrimp)","Cơm, cháo, xôi",Miền Bắc (SFF),1071.8,53.1,28.4,150.9,
+SFF-211034,"Cơm suất (cá, tôm, sườn chua ngọt)","Set meal (fish, shrimp, sweet and sour pork ribs)","Cơm, cháo, xôi",Miền Bắc (SFF),922.7,45.4,24.5,130.2,
+SFF-211035,Sữa chua uống lá nếp,Drinkable yogurt with pandan leaves,"Chè, các loại giải khát",Miền Bắc (SFF),284.2,10.1,8.1,42.8,
+SFF-211036,Sữa chua kem gạo tím,Yogurt ice cream with purple rice,"Chè, các loại giải khát",Miền Bắc (SFF),196.1,6.4,5.3,30.6,
+SFF-211037,Cà phê dừa,Coconut coffee,Giải khát,Miền Bắc (SFF),183.6,2.4,8,25.5,
+SFF-211039,Nem Thính,Pork ear and pork belly mixed with roasted rice powder,Các món khác,Miền Bắc (SFF),612.3,44.8,25.2,51.7,
+SFF-211041,Xôi xéo đùi gà sốt,Sticky rice with sauced chicken drumstick and mung bean patse,"Cơm, cháo, xôi",Miền Bắc (SFF),612.6,29.5,9.2,102.9,
+SFF-211042,Xôi xéo thập cẩm,"Sticky rice with mung bean patse, mixed meat and vegetables","Cơm, cháo, xôi",Miền Bắc (SFF),789.9,27.8,28.2,106.3,
+SFF-211044,Bánh mỳ chảo sốt ngọt,"Banh my with egg, pate and sausage with sweet sauce served in frying pan",Các loại bánh,Miền Bắc (SFF),713.6,24.8,30.2,85.6,
+SFF-211046,Bún gà,Rice vermicelli soup with chicken,"Bánh đa, bún, phở",Miền Bắc (SFF),443,23.4,15.3,53,
+SFF-211053,Cháo trai sườn,Rice congee with mussel and pork rib meat,"Cơm, cháo, xôi",Miền Bắc (SFF),339,14.1,11.8,44.1,
+SFF-211055,Bánh đa bò nhừ,Thick rice noodle soup with Beef stew Hai Phong style,"Bánh đa, bún, phở",Miền Bắc (SFF),545.6,51.5,5.9,71.5,
+SFF-211057,Chè Thái,Variety of jello and milk dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),123,4.5,2.5,20.6,
+SFF-211061,Phở trộn,Pho mixed with beef and vegetables,"Bánh đa, bún, phở",Miền Bắc (SFF),490.2,42.2,8.5,61.3,
+SFF-211066,Nước trà hoa cúc,Daisy tea,"Chè, các loại giải khát",Miền Bắc (SFF),18.3,0.1,,4.5,
+SFF-211068,Chim cút quay lá mắc mật (4 con),Roasted bird with Dalzell oliv leaves,Các món khác,Miền Bắc (SFF),373.7,61,12.9,3.4,
+SFF-211070,Bún tôm,Rice vermicelli soup with shrimp,"Bánh đa, bún, phở",Miền Bắc (SFF),286.8,13.9,4,48.8,
+SFF-211071,Bì bò,Spring roll with mixed beef and vegetables,Các loại bánh,Miền Bắc (SFF),994.4,86.1,24.8,106.7,
+SFF-211072,Bánh mỳ chảo,"Banh my with beef, egg, pate and sausage served in frying pan",Các loại bánh,Miền Bắc (SFF),702.7,33,27.8,80.1,
+SFF-211073,Bánh mỳ thịt xiên mật ong,Honey baked bread with BBQ pork skewers,Các loại bánh,Miền Bắc (SFF),336.3,14.3,19.1,26.8,
+SFF-211074,Miến gà trộn,Vermicelli mixed with chicken,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),452.3,18.2,12.7,66.3,
+SFF-211083,Xôi pate,Sticky rice with pate,"Cơm, cháo, xôi",Miền Bắc (SFF),771.6,22.2,17,132.5,
+SFF-211085,Bánh mì - xôi chảo,"Banh my with pate, sausage, egg and sticky rice with pandan leaves",Các loại bánh,Miền Bắc (SFF),995.8,41.4,62.6,66.7,
+SFF-211092,Mỳ trộn,"Wheat noodle mixed with wonton, meat and vegetables","Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),703.5,23.6,22,102.8,
+SFF-211093,Phá lấu,Offal stew,Các món khác,Miền Bắc (SFF),305.9,21.6,6.1,41.3,
+SFF-211094,Bánh mỳ nướng muối ớt,Salt and pepper toast,Các loại bánh,Miền Bắc (SFF),428.9,16.2,19.8,46.4,
+SFF-211096,Ốc mít luộc mắm,Boiled snail in fish sauce,"Ngao, ốc",Miền Bắc (SFF),158.3,17.6,1.2,19.3,
+SFF-211098,Dồi sụn nướng,Roasted pig small intestine,Các món khác,Miền Bắc (SFF),307.1,23.6,22.2,3.2,
+SFF-211101,Mỳ chờ thập cẩm,Wheat noodle soup with wonton and pork,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),613,27.4,21.7,77,
+SFF-211102,Mỳ chờ,Wheat noodle soup with wonton,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),645,26.1,20.5,89,
+SFF-211104,Bún cá cay Cảng,Rice vermicelli soup with spicy fried fish (Cang style),"Bánh đa, bún, phở",Miền Bắc (SFF),451,20,14.5,60.1,
+SFF-211109,Vịt rang me,Roasted duck with tamarind,Các món khác,Miền Bắc (SFF),656.2,33.7,53.7,9.5,
+SFF-211112,Phở xào mềm,Stir-fried Pho,"Bánh đa, bún, phở",Miền Bắc (SFF),728.6,27.3,18.3,113.7,
+SFF-211114,Sủi dìn,Glutinous rice balls filled with mung bean patse and black sesame patse in syrup,Các món khác,Miền Bắc (SFF),274.8,4.8,6.5,49.3,
+SFF-213002,"Cơm suất (thịt gà, lợn, trứng)","Set meal (chicken, pork belly, and egg)","Cơm, cháo, xôi",Miền Bắc (SFF),893.5,48.4,17.4,135.8,
+SFF-213003,"Cơm suất (sườn, móng giò giả cầy)",Set meal (BBQ pork-ribs and braised pork leg),"Cơm, cháo, xôi",Miền Bắc (SFF),661.5,20,5.8,132.3,
+SFF-213006,Chè sầu riêng,Durian dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),283.2,5.7,1.5,61.7,
+SFF-213008,Sữa chua gạo tím,Yogurt with purple rice,"Chè, các loại giải khát",Miền Bắc (SFF),301.8,10.5,8.6,45.6,
+SFF-213009,Sữa chua chân trâu,Yogurt with tapioca pearls,"Chè, các loại giải khát",Miền Bắc (SFF),244.4,4.5,6.1,42.8,
+SFF-213011,Bánh mỳ sốt trứng cút,Banh my with sauced quail eggs,Các loại bánh,Miền Bắc (SFF),401,24.9,16.3,37.9,
+SFF-213012,Bánh mỳ chả cá sốt cay,Banh my with fish cake in spicy sauce,Các loại bánh,Miền Bắc (SFF),177.5,7.5,4.9,25.8,
+SFF-213015,Lòng dồi sụn,Pork Cartilage blood sausages,Các món khác,Miền Bắc (SFF),309.3,34,12.7,14.9,
+SFF-213017,Xôi pate thịt,Sticky rice with braised porkbelly and pate,"Cơm, cháo, xôi",Miền Bắc (SFF),849.8,32.3,21.2,132.6,
+SFF-213019,Bún mắm,Rice vermicelli in fermented fish soup,"Bánh đa, bún, phở",Miền Bắc (SFF),471.8,22.5,16.1,59.3,
+SFF-213020,Bún cá chấm,Rice vermicelli soup with fried fish and broth,"Bánh đa, bún, phở",Miền Bắc (SFF),670.4,34.7,16,97,
+SFF-213021,Cháo lươn cay,Spicy eel porridge,"Cơm, cháo, xôi",Miền Bắc (SFF),174.1,7.1,3.1,29.5,
+SFF-213027,Miến ngan trộn,Vermicelli mixed with goose,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Miền Bắc (SFF),802.7,40.1,43,63.9,
+SFF-213029,Phở gà chặt,Pho with chicken with bones,"Bánh đa, bún, phở",Miền Bắc (SFF),414.7,17.9,13.5,55.4,
+SFF-213030,Bún cá cay,Rice vermicelli soup with spicy fried fish,"Bánh đa, bún, phở",Miền Bắc (SFF),548.8,24.3,15.5,78.1,
+SFF-213033,Thạch găng,Randia jelly,"Chè, các loại giải khát",Miền Bắc (SFF),175.5,5.9,0.3,37.3,
+SFF-213034,"Cơm suất (sườn, đậu, chả lá lốt)","Set meal (porkrib, tofu, and Pork rolled with lolot leaves)","Cơm, cháo, xôi",Miền Bắc (SFF),664.6,33.3,20.6,86.6,
+SFF-213036,"Cơm suất (cá, trứng, thịt)","Set meal (scad fish, egg and pork belly)","Cơm, cháo, xôi",Miền Bắc (SFF),799.7,41.7,36.7,75.7,
+SFF-213044,Ốc mỡ xào ngô,Fried snail with maize seeds,"Ngao, ốc",Miền Bắc (SFF),420.9,42.1,10.7,39.1,
+SFF-213045,Ốc bông xào me,Stir-fried snail with tamarind sauce,"Ngao, ốc",Miền Bắc (SFF),488.7,38.6,23.8,30.1,
+SFF-213048,Bún cua thập cẩm,Rice vermicelli soup with crab and mixed seafood,"Bánh đa, bún, phở",Miền Bắc (SFF),595.3,24.2,6.9,109.1,
+SFF-213053,Cuốn bỗng 8 cái,Lettuce roll with shrimp with vinegar dipping sauce,Các loại bánh,Miền Bắc (SFF),284.6,25.2,6.6,31.1,
+SFF-213058,Kem trứng,Curtard cream,"Chè, các loại giải khát",Miền Bắc (SFF),390.8,10.4,22.1,37.5,
+SFF-213059,Tào phớ caramen,Tofu with caramel,"Chè, các loại giải khát",Miền Bắc (SFF),174,7.5,2.7,29.9,
+SFF-213060,Sữa ngô,Corn soup,"Chè, các loại giải khát",Miền Bắc (SFF),123.8,4.3,2.5,21,
+SFF-213062,Sữa chua kem,Frozen yogurt,"Chè, các loại giải khát",Miền Bắc (SFF),117.3,5.9,6.7,8.4,
+SFF-213063,Kem sữa chua trân châu,Frozen yogurt with tapioca pearls,"Chè, các loại giải khát",Miền Bắc (SFF),284.2,6.4,7.5,47.8,
+SFF-213066,Nộm bò khô,Salad with dried beef and green papaya,Các món khác,Miền Bắc (SFF),239.7,14.6,9.8,23,
+SFF-213069,Bánh đa ngan,Thick rice noodle soup with goose Hai Phong style,"Bánh đa, bún, phở",Miền Bắc (SFF),534.1,23.2,24.2,55.8,
+SFF-213070,Ốc bé hấp,Steamed small snail,"Ngao, ốc",Miền Bắc (SFF),232.4,36.7,2.1,16.7,
+SFF-213071,Ngao trắng hấp,Steamed white clams,"Ngao, ốc",Miền Bắc (SFF),226.2,27.5,2.2,24.1,
+SFF-213073,Chè dừa dầm,Coconut dessert soup,"Chè, các loại giải khát",Miền Bắc (SFF),469.8,12.4,8.2,86.6,
+SFF-213074,Phở trâu,Pho with buffalo,"Bánh đa, bún, phở",Miền Bắc (SFF),466.7,43.4,10.7,49.3,
+SFF-213082,Cháo khoái,Rice and spinach porridge with mung bean patse,"Cơm, cháo, xôi",Miền Bắc (SFF),195.7,8.2,5.9,27.4,
+SFF-221011,Nước ép lựu,Pomegranate Juice,Giải khát,Miền Bắc (SFF),211.8,0.6,1.1,49.9,
+SFF-221013,Nước ép lê,Pear juice,Giải khát,Miền Bắc (SFF),229.2,3.4,1,51.8,
+SFF-221022,Bắp xào tép,Stir-fried maize seeds with small shrimp,Các món khác,Miền Bắc (SFF),758.7,11,41.1,86.3,
+SFF-223002,Tôm viên chiên đường phố,Fried shrimp balls,Các món khác,Miền Bắc (SFF),264.6,10.8,19,12.9,
+SFF-223010,Trứng gà rán ngải cứu,Mugwort fried eggs,Các món khác,Miền Bắc (SFF),114.6,6.9,8.8,2,
+SFF-223019,Chả lợn mỡ,Fatty pork-patse,Các món khác,Miền Bắc (SFF),367.2,7.7,35.8,3.6,
+SFF-223025,Tiết luộc,Boiled pig blood,Các món khác,Miền Bắc (SFF),65.9,11.4,0.2,4.6,
+VPF-000001,Cơm tẻ lưng bát,A small bowl of plain rice,Cơm các loại,Chung toàn quốc (VPF),189,4.2,,41.9,0.2
+VPF-000002,Cơm nắm,Compressed rice ball,Cơm các loại,Chung toàn quốc (VPF),336,8.7,,62.2,1.2
+VPF-000003,Cơn hến,Baby Clam Rice,Cơm các loại,Chung toàn quốc (VPF),291,18,,40.1,2.1
+VPF-000004,Cơm rang thập cẩm,Mixed Fried Rice,Cơm các loại,Chung toàn quốc (VPF),623,19.9,,86.6,1.5
+VPF-000005,"Cơm suất văn phòng ( Thịt nạc vai, đậu phụ)",Office Set Meal (Pork Shoulder & Tofu),Cơm các loại,Chung toàn quốc (VPF),759,29.9,,100.7,3.7
+VPF-000006,Cơm tẻ miệng bát,Broken rice with pork and shrimp paste,Cơm các loại,Chung toàn quốc (VPF),258,5.7,,57.2,0.3
+VPF-000007,Cơm nắm,Rice ball,Cơm các loại,Chung toàn quốc (VPF),336,8.7,5.7,62.2,
+VPF-000008,Cơm hến,Baby clam rice,Cơm các loại,Chung toàn quốc (VPF),291,18,6.3,40.1,2.1
+VPF-000009,Cơm rang thập cẩm,Mixed fried rice,Cơm các loại,Chung toàn quốc (VPF),623,19.9,21.9,86.6,1.5
+VPF-000010,"Cơm suất văn phòng (Thịt nạc vai, đậu phụ)","Office set meal (pork shoulder, tofu)",Cơm các loại,Chung toàn quốc (VPF),759,29.9,26.3,100.7,3.7
+VPF-000011,"Cơm suất văn phòng (Thịt nạc vai, su hào)","Office set meal (pork shoulder, kohlrabi)",Cơm các loại,Chung toàn quốc (VPF),650,25.1,18.9,94.9,4.3
+VPF-000012,"Cơm suất văn phòng (Thịt ba chỉ, đậu phụ)","Office set meal (pork belly, tofu)",Cơm các loại,Chung toàn quốc (VPF),682,26,24,90,3
+VPF-000013,Cơm sườn,Pork rib rice,Cơm các loại,Chung toàn quốc (VPF),616,24.5,16.2,93,0.8
+VPF-000014,Sushi phô mai,Cheese sushi,Cơm các loại,Chung toàn quốc (VPF),42,1.7,1.5,,0.3
+VPF-000015,Sushi thập cẩm,Mixed sushi,Cơm các loại,Chung toàn quốc (VPF),54,2.7,1.2,8.2,0.12
+VPF-000016,Sushi xúc xích,Sausage sushi,Các món khác,Chung toàn quốc (VPF),45,1.8,2.4,4,0.02
+VPF-000017,Cá chép nấu dưa,Carp cooked with pickled mustard greens,Các món khác,Chung toàn quốc (VPF),1525,188,75.8,22.8,13.6
+VPF-000018,Canh bầu nấu tôm,Winter melon soup with shrimp,Các món khác,Chung toàn quốc (VPF),88,5.4,5.4,4.6,1.5
+VPF-000019,Canh bí đao nấu sườn lợn,Winter melon soup with pork ribs,Các món khác,Chung toàn quốc (VPF),,168,12.2,6.2,2.5
+VPF-000020,Canh bí đỏ thịt nạt,Pumpkin soup with lean pork,Các món khác,Chung toàn quốc (VPF),176,10.3,8.7,14,1.8
+VPF-000021,Canh cá lóc (Các quả) nấu chua,Sour snakehead fish soup (with assorted vegetables),Các món khác,Chung toàn quốc (VPF),294,34.6,14.8,5.6,1.36
+VPF-000022,Canh cá mè nấu chuối,Carp fish soup with banana,Các món khác,Chung toàn quốc (VPF),588,31.7,43.3,,1.3
+VPF-000023,Canh cá rô đồng nấu rau cải,Field perch fish soup with mustard greens,Các món khác,Chung toàn quốc (VPF),117,9.9,7.4,2.7,
+VPF-000024,Canh cà tím nấu bung,Braised eggplant soup,Các món khác,Chung toàn quốc (VPF),408,18.7,33,9.1,2.9
+VPF-000025,Canh cải xanh thịt nạc,Mustard greens soup with lean pork,Các món khác,Chung toàn quốc (VPF),48,5.9,1.4,3,2.2
+VPF-000026,Canh chân giò nấu măng,Pork leg soup with bamboo shoots,Các món khác,Chung toàn quốc (VPF),370,19.6,30.8,3.9,4.5
+VPF-000027,"Canh đậu, thịt, cà chua","Tofu, pork, and tomato soup",Các món khác,Chung toàn quốc (VPF),228,26.4,11.6,4.5,1.2
+VPF-000028,Canh đậu trắng nấu xương lợn,White bean soup with pork bones,Các món khác,Chung toàn quốc (VPF),410,28,8.6,54.9,3.7
+VPF-000029,"Canh đu đủ xanh, thịt nạc",Green papaya soup with lean pork,Các món khác,Chung toàn quốc (VPF),155,16.7,5.6,9.3,3.8
+VPF-000030,"Canh khoai sọ nấu xương, rau rút",Taro soup with pork bones and rice-paddy herb,Các món khác,Chung toàn quốc (VPF),384,13.5,12.4,54.5,0.34
+VPF-000031,Canh khổ qua (mướp đắng) nhồi thịt,Bitter melon stuffed with meat soup,Các món khác,Chung toàn quốc (VPF),127,7.5,7.7,7.1,1.7
+VPF-000032,Canh mướp lạc,Luffa and peanut soup,Các món khác,Chung toàn quốc (VPF),141,6.2,10,6.7,2
+VPF-000033,Canh rau ngót nấu thịt,Sweet leaf soup with pork,Các món khác,Chung toàn quốc (VPF),114,6,9.3,1.7,1.3
+VPF-000034,Canh rau nhút nấu bò,Rice-paddy herb soup with beef,Các món khác,Chung toàn quốc (VPF),84,10.7,3.9,1.4,1.5
+VPF-000035,Canh rau cua,Water mimosa soup with beef,Các món khác,Chung toàn quốc (VPF),60,6.6,1.6,4.7,0.5
+VPF-000036,"Canh sườn khoai tây, cà rốt",Crab paste soup,Các món khác,Chung toàn quốc (VPF),316,19.1,11,35.1,2
+VPF-000037,Canh trai nấu chua,Sour mussel soup,Các món khác,Chung toàn quốc (VPF),88,8.6,1.8,9.5,1.5
+VPF-000038,Canh mực nấu rau rút,Squid soup with rice-paddy herb,Các món khác,Chung toàn quốc (VPF),33,6.6,0.2,1.3,1.4
+VPF-000039,Cá bống kho,Braised goby fish,Các món khác,Chung toàn quốc (VPF),110,5.6,5.3,10,0.3
+VPF-000040,Cá chày kho,Braised mud carp,Các món khác,Chung toàn quốc (VPF),147,26.6,4.7,0.4,
+VPF-000041,Cá Diếc kho,Braised crucian carp,Các món khác,Chung toàn quốc (VPF),247,26.2,13.6,5,
+VPF-000042,Cá Ngừ kho dứa,Braised tuna with pineapple,Các món khác,Chung toàn quốc (VPF),159,36.4,0.5,2.2,0.3
+VPF-000043,Cá Nục kho,Braised mackerel (short mackerel),Các món khác,Chung toàn quốc (VPF),565,71,27,10,
+VPF-000044,Cá quả (Cá lóc) kho,Braised snakehead fish,Các món khác,Chung toàn quốc (VPF),54,10.2,1.5,,
+VPF-000045,Cá thu kho,Braised Spanish mackerel,Các món khác,Chung toàn quốc (VPF),116,13,7.2,0.3,
+VPF-000046,Cá Trạch kho,Braised loach fish,Các món khác,Chung toàn quốc (VPF),298,31.2,10,,0.6
+VPF-000047,Cá Trắm kho,Braised grass carp,Các món khác,Chung toàn quốc (VPF),,110,20.4,3.1,
+VPF-000048,Đậu phụ kho nấm,Braised tofu with mushrooms,Các món khác,Chung toàn quốc (VPF),194,22.1,9,6.41,2.3
+VPF-000049,Đậu phụ kho thịt,Braised tofu with pork,Các món khác,Chung toàn quốc (VPF),452,30.8,35.9,2,0.8
+VPF-000050,Gà Tần thuốc bắc,Herbal stewed chicken,Các món khác,Chung toàn quốc (VPF),283,28.7,16.8,4.2,1.2
+VPF-000051,Lươn om chuối đậu,Eel braised with banana and tofu,Các món khác,Chung toàn quốc (VPF),530,33.3,33.3,24.2,1.3
+VPF-000052,Ốc om chuối đậu,Snail braised with banana and tofu,Các món khác,Chung toàn quốc (VPF),600,37,41.3,21,2.3
+VPF-000053,Thịt bò kho,Braised beef,Các món khác,Chung toàn quốc (VPF),421,36,31,,
+VPF-000054,Thịt bò sốt vang,Beef stew in red wine sauce,Các món khác,Chung toàn quốc (VPF),905,65.9,42,46.7,4.3
+VPF-000055,Thịt chân giò nấu đông,Jellied pork leg stew,Các món khác,Chung toàn quốc (VPF),419,25.6,32.8,5.7,2.1
+VPF-000056,Thịt lợn ba chỉ kho tàu,Caramelized braised pork belly,Các món khác,Chung toàn quốc (VPF),260,16.5,21.5,,
+VPF-000057,Thịt lợn ba chỉ kho trứng cút,Braised pork belly with quail eggs,Các món khác,Chung toàn quốc (VPF),473,26.3,36.3,10.1,
+VPF-000058,Thịt lợn sốt cà chua,Pork in tomato sauce,Các món khác,Chung toàn quốc (VPF),98,7.5,7.1,1.1,0.2
+VPF-000059,Thịt lợn thăn rim,Caramelized pork tenderloin,Các món khác,Chung toàn quốc (VPF),139,19,7,,
+VPF-000060,Thịt mông sấn kho củ cải,Braised pork haunch with daikon,Các món khác,Chung toàn quốc (VPF),861,51.2,67.2,12.4,2.4
+VPF-000061,Thịt mông sấn kho cùi dừa,Braised pork haunch with coconut flesh,Các món khác,Chung toàn quốc (VPF),309,14.4,25.9,4.5,1.1
+VPF-000062,Vịt om sấu,Duck braised with dracontomelon,Các món khác,Chung toàn quốc (VPF),2814,79.9,265.5,26.1,0.7
+VPF-000063,Bí đỏ luộc,Boiled pumpkin,Các món khác,Chung toàn quốc (VPF),19,0.2,,4.5,0.6
+VPF-000064,Bí xanh luộc,Boiled winter melon,Các món khác,Chung toàn quốc (VPF),10,0.5,,1.9,0.8
+VPF-000065,Cua biển hấp,Steamed crab,Các món khác,Chung toàn quốc (VPF),186,22.3,2.6,18.4,
+VPF-000066,Củ cải luộc,Boiled radish,Các món khác,Chung toàn quốc (VPF),63,4.4,,10.7,4.4
+VPF-000067,Dạ dày luộc,Boiled pork stomach,Các món khác,Chung toàn quốc (VPF),159,27.4,5.4,,
+VPF-000068,Dê tái chanh,Rare goat with lime,Các món khác,Chung toàn quốc (VPF),501,73.7,17.3,12.2,1.5
+VPF-000069,Dồi lợn luộc,Boiled pork sausage,Các món khác,Chung toàn quốc (VPF),274,29.8,17,,
+VPF-000070,Đậu đũa luộc,Boiled yardlong beans,Các món khác,Chung toàn quốc (VPF),243,24,1.6,33.2,8
+VPF-000071,Đậu cove luộc,Boiled green beans,Các món khác,Chung toàn quốc (VPF),58,4,,10.6,0.8
+VPF-000072,Đậu phụ luộc,Boiled tofu,Các món khác,Chung toàn quốc (VPF),190,21.8,10.8,,0.8
+VPF-000073,Đuôi lợn luộc,Boiled pork tail,Các món khác,Chung toàn quốc (VPF),374,8.6,37.7,,
+VPF-000074,Gan lợn luộc,Boiled pork liver,Các món khác,Chung toàn quốc (VPF),371,60.2,11.5,6.4,
+VPF-000075,Gà xé phay,Shredded chicken,Các món khác,Chung toàn quốc (VPF),496,35.9,19.7,44.1,3.1
+VPF-000076,Ghẹ hấp,Steamed crab,Các món khác,Chung toàn quốc (VPF),81,17.9,1.1,,
+VPF-000077,Giá đỗ luộc,Boiled bean sprouts,Các món khác,Chung toàn quốc (VPF),65,8.3,,8,3
+VPF-000078,Lòng lợn luộc,Boiled pork intestines,Các món khác,Chung toàn quốc (VPF),250,30.8,13.6,1.2,
+VPF-000079,Lưỡi lợn luộc,Boiled pork tongue,Các món khác,Chung toàn quốc (VPF),550,40.8,43,,
+VPF-000080,Mực hấp,Steamed squid,Các món khác,Chung toàn quốc (VPF),95,17,0.8,4.9,1.8
+VPF-000081,Ngọn su su luộc,Boiled chayote shoots,Các món khác,Chung toàn quốc (VPF),14,2.2,,1.4,1.4
+VPF-000082,Ốc nhồi hấp,Steamed stuffed snails,Các món khác,Chung toàn quốc (VPF),191,19.9,4.3,18.1,0.4
+VPF-000083,Ốc vặn luộc,Boiled whelk,Các món khác,Chung toàn quốc (VPF),91,15.4,0.9,,
+VPF-000084,Rau bắp cải luộc,Boiled cabbage,Các món khác,Chung toàn quốc (VPF),58,3.6,,10.8,3.2
+VPF-000085,Rau giền luộc,Boiled amaranth leaves,Các món khác,Chung toàn quốc (VPF),74,5.9,0.5,11.2,2.9
+VPF-000086,Rau muống luộc,Boiled water spinach,Các món khác,Chung toàn quốc (VPF),78,10,1.2,,3.1
+VPF-000087,Rau mùng tơi luộc,Boiled Malabar spinach,Các món khác,Chung toàn quốc (VPF),11,1.6,,1.1,2
+VPF-000088,Rau ngót luộc,Boiled sweet leaf,Các món khác,Chung toàn quốc (VPF),28,4.2,,2.7,2
+VPF-000089,"Su hào, cà rốt luộc",Boiled kohlrabi and carrot,Các món khác,Chung toàn quốc (VPF),112,7.2,0.4,20,
+VPF-000090,Tai lợn luộc,Boiled pork ear,Các món khác,Chung toàn quốc (VPF),126,21,4.1,1.3,
+VPF-000091,Thịt bê hấp,Steamed veal,Các món khác,Chung toàn quốc (VPF),514,67.2,26.3,2.1,
+VPF-000092,Thịt bò bắp luộc,Boiled beef shank,Các món khác,Chung toàn quốc (VPF),59,10.5,1.9,,
+VPF-000093,Thịt chân giò luộc,Boiled pork leg,Các món khác,Chung toàn quốc (VPF),216,15.7,17,,
+VPF-000094,Thịt gà luộc,Boiled chicken,Các món khác,Chung toàn quốc (VPF),577,58.9,38,,
+VPF-000095,Thịt lợn ba chỉ luộc,Boiled pork belly,Các món khác,Chung toàn quốc (VPF),117,7.4,9.7,,
+VPF-000096,Thịt lợn nạc vai luộc,Boiled pork shoulder,Các món khác,Chung toàn quốc (VPF),92,7.1,7,,
+VPF-000097,Thịt lợn thăn luộc,Boiled pork tenderloin,Các món khác,Chung toàn quốc (VPF),49,6.7,2.5,,
+VPF-000098,Thịt vịt luộc,Boiled duck,Các món khác,Chung toàn quốc (VPF),1500,43.1,147.5,,
+VPF-000099,Tim lợn luộc,Boiled pork heart,Các món khác,Chung toàn quốc (VPF),125,18.8,4.7,1.9,0.1
+VPF-000100,Tôm biển hấp,Steamed shrimp,Các món khác,Chung toàn quốc (VPF),189,40.5,2.1,2.1,
+VPF-000101,Bê nướng,Grilled veal,Các món khác,Chung toàn quốc (VPF),277,60.5,2,4.2,0.6
+VPF-000102,Bò nướng,Grilled beef,Các món khác,Chung toàn quốc (VPF),428,67.8,12.7,10.8,0.2
+VPF-000103,Cá trê nướng,Grilled catfish,Các món khác,Chung toàn quốc (VPF),396,47,22.9,0.4,0.8
+VPF-000104,Chim câu nướng,Grilled pigeon,Các món khác,Chung toàn quốc (VPF),363,18.3,30.1,4.7,0.2
+VPF-000105,Gà nướng,Grilled chicken,Các món khác,Chung toàn quốc (VPF),242,14.2,19.5,1.9,
+VPF-000106,Sò huyết nướng mỡ hành,Grilled blood cockles with scallion oil,Các món khác,Chung toàn quốc (VPF),169,3.4,15.8,3.4,0.3
+VPF-000107,Thịt lợn ba chỉ quay,Roast pork belly,Các món khác,Chung toàn quốc (VPF),473,30,38.7,1.1,0.2
+VPF-000108,Thịt lợn ba chỉ quay,Roasted pork belly,Các món khác,Chung toàn quốc (VPF),309,40.3,14.6,3.8,1.5
+VPF-000109,Thịt lợn xiên nướng,Grilled pork skewers,Các món khác,Chung toàn quốc (VPF),222,27.6,10.02,5.1,
+VPF-000110,Tôm nướng,Grilled shrimp,Các món khác,Chung toàn quốc (VPF),86,16.8,0.9,2.8,1.3
+VPF-000111,Vịt quay,Roast duck,Các món khác,Chung toàn quốc (VPF),1220,34,118,5,
+VPF-000112,Cá nục rán,Fried mackerel (short mackerel),Các món khác,Chung toàn quốc (VPF),156,15.2,10.6,,
+VPF-000113,Cá rô đồng rán,Fried field perch,Các món khác,Chung toàn quốc (VPF),333,22.1,26.2,2.5,2.2
+VPF-000114,Cá rô phi rán,Fried tilapia,Các món khác,Chung toàn quốc (VPF),622,104.8,22.3,0.4,0.8
+VPF-000115,Cá tẩm bột rán,Battered fried fish,Các món khác,Chung toàn quốc (VPF),246,18.3,17.1,4.4,
+VPF-000116,Cá thu rán,Fried mackerel,Các món khác,Chung toàn quốc (VPF),338,27.3,25.4,,
+VPF-000117,Cá thu rán sốt cà chua,Fried mackerel with tomato sauce,Các món khác,Chung toàn quốc (VPF),511,45.8,35.8,1.4,
+VPF-000118,Cá trắm rán,Fried grass carp,Các món khác,Chung toàn quốc (VPF),227,25.5,13.9,,
+VPF-000119,Cá trôi rán sốt cà chua,Fried carp with tomato sauce,Các món khác,Chung toàn quốc (VPF),449,36.5,30.7,6.5,
+VPF-000120,Cánh gà tẩm bột rán,Battered fried chicken wings,Các món khác,Chung toàn quốc (VPF),205,11.7,14.9,9.6,
+VPF-000121,Chả cá rán,Fried fish cakes,Các món khác,Chung toàn quốc (VPF),235,19.7,17.3,,
+VPF-000122,Chả xương xông,Fried meat wrapped in Piper lolot leaves,Các món khác,Chung toàn quốc (VPF),111,7.3,9,0.1,0.3
+VPF-000123,Đậu phụ nhồi thịt sốt cà chua,Tofu stuffed with meat in tomato sauce,Các món khác,Chung toàn quốc (VPF),248,20,17.6,0.9,0.5
+VPF-000124,Đậu phụ rán,Fried tofu,"Chè, các loại giải khát",Chung toàn quốc (VPF),139,8.7,11.3,0.6,0.3
+VPF-000125,Đậu phụ sốt cà chua,Tofu in tomato sauce,Các món khác,Chung toàn quốc (VPF),320,20,24.8,4.2,1.3
+VPF-000126,Đùi gà rán,Fried chicken thigh,Các món khác,Chung toàn quốc (VPF),251,24.3,17.4,0.9,0.4
+VPF-000127,Khoai lang chiên,Fried sweet potato,Các món khác,Chung toàn quốc (VPF),574,4.7,25.2,82.8,2.6
+VPF-000128,Khoai môn chiên,Fried taro,Các món khác,Chung toàn quốc (VPF),579,10.7,21.2,87.3,3.5
+VPF-000129,Khoai tây chiên,French fries,Các món khác,Chung toàn quốc (VPF),466,1.6,10,17,0.8
+VPF-000130,Lạc chiên muối,Salted fried peanuts,Các món khác,Chung toàn quốc (VPF),618,27.5,49.5,15.5,2.5
+VPF-000131,Mực ống nhồi thịt chiên bơ,Butter-fried stuffed squid,Các món khác,Chung toàn quốc (VPF),601,51.2,34.3,22.1,1.7
+VPF-000132,Mực trứng chiên,Fried squid with roe,Các món khác,Chung toàn quốc (VPF),462,50.8,24.4,9.9,
+VPF-000133,Nem rán / Chả giò chiên,Fried spring rolls,Các món khác,Chung toàn quốc (VPF),102,7.8,7.5,83.1,0.9
+VPF-000134,Ngô chiên,Fried corn,Các món khác,Chung toàn quốc (VPF),806,10.5,43.1,93.8,2.5
+VPF-000135,Sườn lợn rán,Fried pork ribs,Các món khác,Chung toàn quốc (VPF),452,26.6,36.4,5,
+VPF-000136,Thịt bò bít tết khoai tây chiên,Beef steak with French fries,Các món khác,Chung toàn quốc (VPF),210,20,8,13,1
+VPF-000137,Thịt ếch tẩm bột chiên,Battered fried frog meat,Các món khác,Chung toàn quốc (VPF),476,26.5,30.9,22.9,0.3
+VPF-000138,Thịt lợn băm viên rán,Fried minced pork balls,Các món khác,Chung toàn quốc (VPF),319,17.7,27.6,,
+VPF-000139,Thịt lợn chiên xù,Breaded fried pork,Các món khác,Chung toàn quốc (VPF),204,12.3,14.3,6.6,
+VPF-000140,Thịt lợn rán,Fried pork,Các món khác,Chung toàn quốc (VPF),195,11.6,16.5,,
+VPF-000141,Thịt lợn xá xíu,Char siu pork,Các món khác,Chung toàn quốc (VPF),846,503,68.2,7.3,0.4
+VPF-000142,Tôm chiên,Fried shrimp,Các món khác,Chung toàn quốc (VPF),145,17.6,7.9,,
+VPF-000143,Tôm lăn bột chiên,Battered fried shrimp,Các món khác,Chung toàn quốc (VPF),305,36.1,15.5,31.8,
+VPF-000144,Tôm sốt cà chua,Shrimp in tomato sauce,Các món khác,Chung toàn quốc (VPF),105,16.5,2.9,3.1,
+VPF-000145,Trạch tẩm bột chiên,Battered fried loach fish,Các món khác,Chung toàn quốc (VPF),886,62.7,38.1,73.1,0.3
+VPF-000146,Trứng đúc thịt rán,Fried omelette with pork,Các món khác,Chung toàn quốc (VPF),282,10.7,26.2,0.8,
+VPF-000147,Cua đồng rang,Stir-fried freshwater crab,Các món khác,Chung toàn quốc (VPF),207,15,11,12,
+VPF-000148,Cua đồng rang,Stir-fried freshwater crab,Các món khác,Chung toàn quốc (VPF),224,15.6,16.6,,1.8
+VPF-000149,Nhộng rang lá chanh,Stir-fried silkworm pupae with kaffir lime leaves,Các món khác,Chung toàn quốc (VPF),223,18.7,15.9,,0.2
+VPF-000150,Thịt lợn ba chỉ rang cháy cạnh,Crispy caramelized pork belly,Các món khác,Chung toàn quốc (VPF),798,50,65,5,
+VPF-000151,Tôm biển rang,Stir-fried sea shrimp,Các món khác,Chung toàn quốc (VPF),247,35.2,8.8,6.8,
+VPF-000152,Tôm đồng rang,Stir-fried freshwater shrimp,Các món khác,Chung toàn quốc (VPF),103,7.4,3.7,10,
+VPF-000153,Vịt rang,Stir-fried duck,Các món khác,Chung toàn quốc (VPF),2047,59,201,1,1
+VPF-000154,Bê xào sả ớt,Veal stir-fried with lemongrass and chili,Các món khác,Chung toàn quốc (VPF),335,36.7,16.7,9.4,0.4
+VPF-000155,Bí đỏ xào,Stir-fried pumpkin,Các món khác,Chung toàn quốc (VPF),66,0.2,5,5.1,0.6
+VPF-000156,Bí xanh xào,Stir-fried winter melon,Các món khác,Chung toàn quốc (VPF),55,0.5,5,1.9,0.8
+VPF-000157,Củ cải xào,Stir-fried radish,Các món khác,Chung toàn quốc (VPF),38,1.4,2,3.7,
+VPF-000158,Củ cải xào trứng,Stir-fried radish with eggs,Các món khác,Chung toàn quốc (VPF),193,10.4,13.1,8.3,3
+VPF-000159,Đậu cove xào,Stir-fried green beans,Các món khác,Chung toàn quốc (VPF),107,4,5,11.7,0.8
+VPF-000160,Ếch xào măng,Frog stir-fried with bamboo shoots,Các món khác,Chung toàn quốc (VPF),203,23.6,11.2,2,4.3
+VPF-000161,Gan xào giá,Stir-fried liver with bean sprouts,Các món khác,Chung toàn quốc (VPF),370,48.9,11.3,18.1,5.3
+VPF-000162,Khoai tây xào,Stir-fried potato,Các món khác,Chung toàn quốc (VPF),246,3.9,9.1,39.8,1.9
+VPF-000163,"Lòng gà xào mướp, giá",Stir-fried chicken intestines with loofah and bean sprouts,Các món khác,Chung toàn quốc (VPF),196,16.5,10.5,9.1,1.5
+VPF-000164,Lòng xào dưa,Stir-fried pork intestines with pickled mustard greens,Các món khác,Chung toàn quốc (VPF),240,6.6,22.1,3.7,1.8
+VPF-000165,Lươn xào sả ớt,Stir-fried eel with lemongrass and chili,Các món khác,Chung toàn quốc (VPF),358,27.7,27.5,,
+VPF-000166,Mực xào dưa,Stir-fried squid with pickled mustard greens,Các món khác,Chung toàn quốc (VPF),175,85,11.1,4.1,1.3
+VPF-000167,Mực xào dứa,Stir-fried squid with pineapple,Các món khác,Chung toàn quốc (VPF),203,14.5,11.1,11.1,1
+VPF-000168,Mực xào thập cẩm,Stir-fried squid with mixed vegetables,Các món khác,Chung toàn quốc (VPF),154,11.3,6.2,13.3,1.1
+VPF-000169,Mướp đắng xào trứng,Stir-fried bitter melon with eggs,Các món khác,Chung toàn quốc (VPF),140,7.5,10,,1.7
+VPF-000170,Ngọn su su xào,Stir-fried chayote shoots,Các món khác,Chung toàn quốc (VPF),63,2.2,5,2.4,1.4
+VPF-000171,Ớt đỏ xào,Stir-fried red chili peppers,Các món khác,Chung toàn quốc (VPF),66,0.7,5.1,4.4,0.6
+VPF-000172,Rau bí xào tỏi,Stir-fried pumpkin leaves with garlic,Các món khác,Chung toàn quốc (VPF),95,6,5,6.4,3.6
+VPF-000173,Rau cải bắp xào,Stir-fried cabbage,Các món khác,Chung toàn quốc (VPF),72,1.5,5,5.4,1.3
+VPF-000174,Rau cải chíp xào nấm,Stir-fried bok choy with mushrooms,Các món khác,Chung toàn quốc (VPF),216,14.3,11.7,13.6,9.6
+VPF-000175,Rau cải ngọt xào,Stir-fried Chinese mustard greens,Các món khác,Chung toàn quốc (VPF),62,1.1,5,3.1,
+VPF-000176,Rau cải ngồng xào tỏi,Stir-fried broccoli stems with garlic,Các món khác,Chung toàn quốc (VPF),122,5.8,5,13.3,6.5
+VPF-000177,Rau cải xoong xào tỏi,Stir-fried watercress with garlic,Các món khác,Chung toàn quốc (VPF),83,5.4,5.2,3.6,5.1
+VPF-000178,Rau khoai lang xào tỏi,Stir-fried sweet potato leaves with garlic,Các món khác,Chung toàn quốc (VPF),114,4,8,6.5,2
+VPF-000179,Rau muống xào,Stir-fried water spinach,Món xào,Chung toàn quốc (VPF),177,10.2,11.2,,3.2
+VPF-000180,Su hào xào,Stir-fried kohlrabi,Món xào,Chung toàn quốc (VPF),78,2.3,5,6.1,1.4
+VPF-000181,Sườn xào chua ngọt,Sweet and sour ribs,Món xào,Chung toàn quốc (VPF),289,17.3,16,18.8,1.4
+VPF-000182,Thịt bò xào cần tỏi,Stir-fried beef with celery and garlic,Món xào,Chung toàn quốc (VPF),216,23,11,6.6,1
+VPF-000183,Thịt bò xào dứa,Stir-fried beef with pineapple,Món xào,Chung toàn quốc (VPF),275,24.8,11,19.3,2.2
+VPF-000184,Thịt bò xào đậu cove,Stir-fried beef with green beans,Món xào,Chung toàn quốc (VPF),162,14.5,5.7,13.3,1
+VPF-000185,"Thịt bò xào hành tây, cà chua",Stir-fried beef with onions and tomatoes,Món xào,Chung toàn quốc (VPF),281,23.7,14.1,14.8,2
+VPF-000186,Thịt bò xào hoa thiên lý,Stir-fried beef with Tonkin jasmine flowers,Món xào,Chung toàn quốc (VPF),270,27.1,13.7,9.5,6.2
+VPF-000187,Thịt bò xào lúc lắc,Shaking beef,Món canh,Chung toàn quốc (VPF),469,47.3,18.3,28.7,2.6
+VPF-000188,Thịt bò xào măng,Stir-fried beef with bamboo shoots,Món xào,Chung toàn quốc (VPF),158,24.2,3.7,7,8.5
+VPF-000189,Thịt bò xào nấm,Stir-fried beef with mushrooms,Món xào,Chung toàn quốc (VPF),182,22.5,8.5,3.9,3
+VPF-000190,Thịt bò xào su su,Stir-fried beef with chayote,Món xào,Chung toàn quốc (VPF),203,21.9,10.9,4.2,1.2
+VPF-000191,Thịt chim câu xào răm,Stir-fried pigeon with Vietnamese coriander,Món xào,Chung toàn quốc (VPF),688,31.1,61.6,2.4,0.7
+VPF-000192,Thịt trâu xào rau muống,Stir-fried buffalo meat with water spinach,Món xào,Chung toàn quốc (VPF),283,30.6,14.9,2.1,3
+VPF-000193,Thịt gà xào sả,Stir-fried chicken with lemongrass,Món xào,Chung toàn quốc (VPF),241,23.2,16.4,0,0
+VPF-000194,Tim bầu dục xào cần tỏi,Stir-fried kidneys with celery and garlic,Món xào,Chung toàn quốc (VPF),339,28.4,15.2,22.4,3.6
+VPF-000195,Bánh đa cuốn thập cẩm,Mixed rice paper rolls,Các món khác,Chung toàn quốc (VPF),615,42,30.2,43.2,2.2
+VPF-000196,Bò cuốn lá cải,Beef wrapped in mustard greens,Các món khác,Chung toàn quốc (VPF),222,19.7,3.1,28.9,2
+VPF-000197,Bò xíu mại,Beef meatballs,Các món khác,Chung toàn quốc (VPF),423,33,29,7,
+VPF-000198,Cà chua,Tomato,Các món khác,Chung toàn quốc (VPF),19,0.6,0.2,3.9,0.8
+VPF-000199,Cá ngừ sống,Raw tuna,Các món khác,Chung toàn quốc (VPF),118,19.4,4.5,0,0
+VPF-000200,Cà pháo muối,Pickled eggplant,Các món khác,Chung toàn quốc (VPF),7,0.7,,1.1,0.9
+VPF-000201,Củ đậu,Jicama,Các món khác,Chung toàn quốc (VPF),56,2,0,12,1.4
+VPF-000202,Dưa chuột,Cucumber,Các món khác,Chung toàn quốc (VPF),21,1,0.1,3.7,0.9
+VPF-000203,Gỏi ngó sen,Lotus stem salad,Các món khác,Chung toàn quốc (VPF),615,35.8,33.8,42.4,2.7
+VPF-000204,Gỏi xoài,Mango salad,Các món khác,Chung toàn quốc (VPF),105,1,1,24,3
+VPF-000205,Hành củ muối,Pickled shallots,Các món khác,Chung toàn quốc (VPF),20,1.3,,3.6,0.6
+VPF-000206,Kiệu muối,Pickled scallions,Các món khác,Chung toàn quốc (VPF),12,0.7,,2.4,0.6
+VPF-000207,Lợn mẹt,Assorted pork platter,Các món khác,Chung toàn quốc (VPF),2460,176,135,135,10
+VPF-000208,Nem lụi,Grilled pork skewers,Các món khác,Chung toàn quốc (VPF),382,22.2,25.2,16.7,0.3
+VPF-000209,Nem tai,Pork ear salad,Các món khác,Chung toàn quốc (VPF),300,28.3,7.5,18.8,0.1
+VPF-000210,Nộm hoa chuối thịt gà,Banana blossom and chicken salad,Các món khác,Chung toàn quốc (VPF),604,34.1,29.3,50.1,6.9
+VPF-000211,Nộm rau muống,Water spinach salad,Các món khác,Chung toàn quốc (VPF),230,10.8,15.9,7.7,4
+VPF-000212,Nộm tai heo thập cẩm,Mixed pork ear salad,Các món khác,Chung toàn quốc (VPF),505,44,25,27,6
+VPF-000213,Salad rau củ,Vegetable salad,Các món khác,Chung toàn quốc (VPF),181,2,16,8,2
+VPF-000214,Bánh canh cá rô,Thick noodle soup with perch,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),167,14.9,5.5,15.8,0.6
+VPF-000215,Bánh canh thịt gà,Thick noodle soup with chicken,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),337,12.5,11,46.8,0.9
+VPF-000216,Bánh canh thịt heo,Thick noodle soup with pork,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),547,23.7,29.4,46.8,0.9
+VPF-000217,Bánh đa nấu thịt,Rice cracker noodle soup with pork,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),191,11.7,8.4,17.2,0.3
+VPF-000218,Bánh đa trộn,Mixed rice cracker noodles,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),409,18.3,16.6,46.6,2.7
+VPF-000219,Bún bò giò heo (Huế),Hue-style beef noodle soup with pork hock,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),524,28.3,16.7,65.1,1.4
+VPF-000220,Bún bò Nam Bộ,Southern-style beef vermicelli,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),429,23.3,13.3,53.9,2.6
+VPF-000221,Bún cá,Fish vermicelli soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),439,20.5,12.5,61.2,1.9
+VPF-000222,Bún chả cá,Fish cake vermicelli soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),635,21.7,30,69.6,4.5
+VPF-000223,Bún chả,Grilled pork with vermicelli,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),518,25.8,11,90.3,1.6
+VPF-000224,Bún dọc mùng mọc,Vermicelli soup with taro stem and pork meatballs,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),287,10.9,5.8,47.9,1.7
+VPF-000225,Bún dọc mùng sườn,Vermicelli soup with taro stem and pork ribs,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),326,10.6,10,48.4,1.8
+VPF-000226,Bún dọc mùng thịt chân giò,Vermicelli soup with taro stem and pork hock,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),394,13.1,15.2,51.4,3
+VPF-000227,Bún đậu mắm tôm,Vermicelli with fried tofu and shrimp paste,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),700,47.5,27.2,66.3,2.7
+VPF-000228,Bún đậu mắm tôm thịt chân giò,"Vermicelli with fried tofu, shrimp paste, and pork hock","Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),779,45.5,37.6,64.5,1.9
+VPF-000229,Bún giả cầy,Vermicelli with mock dog meat,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),669,23.7,19.6,99.1,2
+VPF-000230,Bún lòng lợn,Vermicelli with pork offal,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),399,24.7,13.1,39.7,0.8
+VPF-000231,Bún nem,Vermicelli with spring rolls,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),920,21,21.7,160,4
+VPF-000232,Bún ốc,Snail vermicelli soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),330,11.8,3.5,63,1.2
+VPF-000233,Bún riêu cua,Crab noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),275,5.9,3.6,54.8,1.1
+VPF-000234,"Bún riêu cua, ốc đậu",Crab noodle soup with snails and tofu,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),422,20.8,2.8,78.3,2.9
+VPF-000235,Bún thang,Hanoi-style chicken vermicelli soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),288,16.1,7.5,39.1,1.1
+VPF-000236,Bún vịt,Duck vermicelli soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),402,9.1,19.7,47.1,1.1
+VPF-000237,Cháo bầu dục,Pork kidney congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),205,11.1,5,28.9,0.2
+VPF-000238,Cháo chim câu,Pigeon congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),388,17,24.4,25.3,0.3
+VPF-000239,Cháo dinh dưỡng thịt bò,Nutritious beef congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),317,9,6.6,55.4,
+VPF-000240,Cháo dinh dưỡng tôm,Nutritious shrimp congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),200,6.9,5.3,31.3,
+VPF-000241,Cháo đỗ đen,Black bean congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),158,4,,34,1
+VPF-000242,Cháo đỗ xanh,Mung bean congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),153,6.7,0.7,30,1
+VPF-000243,Cháo gà,Chicken congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),225,9.8,7.8,28.8,0.2
+VPF-000244,Cháo lòng,Pork offal congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),278,25.5,9.3,23.2,0.1
+VPF-000245,Cháo lươn,Eel congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),298,11.7,16,26.7,0.1
+VPF-000246,Cháo óc lợn,Pork brain congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),210,10.2,8.6,23.2,0.1
+VPF-000247,Cháo sườn,Pork rib congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),159,5.9,4,24.8,
+VPF-000248,Cháo thịt băm,Minced pork congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),,11.8,12.2,,0.2
+VPF-000249,Cháo tim,Pork heart congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),214,11.6,5.5,29.5,0.2
+VPF-000250,Cháo trai,Freshwater clam congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),217,5.4,5.9,35.6,0.3
+VPF-000251,Cháo vịt,Duck congee,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),296,7.5,14.2,34.5,0.3
+VPF-000252,Súp hải sản,Seafood soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),80,3.3,4.3,6.8,0.1
+VPF-000253,Súp nấm gà,Chicken mushroom soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),77,5.8,3.2,6.2,0.5
+VPF-000254,Súp ngô cua,Corn and crab soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),145,9.5,3.5,18.8,0.4
+VPF-000255,Hủ tiếu nước,Hu tieu noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),454,34.8,10.7,54.5,1
+VPF-000256,Hủ tiếu xào hải sản,Stir-fried hu tieu noodles with seafood,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),461,23.5,24.2,40.9,1.9
+VPF-000257,Miến gà,Glass noodle soup with chicken,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),300,9.5,9,45.4,0.9
+VPF-000258,Miến lươn nước,Glass noodle soup with eel,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),255,11.8,8.5,39.5,1.8
+VPF-000259,Miến lươn xào,Stir-fried glass noodles with eel,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),442,21.7,21.1,41.3,2.2
+VPF-000260,Miến ngan,Glass noodle soup with duck,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),327,5.5,14.9,42.8,3.1
+VPF-000261,Mỳ Quảng,Quang-style noodles,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),453,18.3,7.7,77.8,0.2
+VPF-000262,Mỳ spaghetti hải sản,Seafood spaghetti,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),340,14.2,12,42,0.6
+VPF-000263,Mỳ spaghetti thịt bò,Beef spaghetti,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),509,20.2,15.5,72.2,1.6
+VPF-000264,Mỳ thịt bò,Beef noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),422,16.6,18.5,47.4,0.5
+VPF-000265,Mỳ thịt lợn,Pork noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),445,17.6,20.8,46.8,0
+VPF-000266,"Mỳ vằn thắn, sủi cảo","Wonton noodle soup, dumplings","Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),373,24.2,12,40.6,0.6
+VPF-000267,Mỳ vịt tiềm,Braised duck noodle soup,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),656,34.1,28.3,81.2,3.4
+VPF-000268,Mỳ xào thập cẩm,Mixed stir-fried noodles,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),339,13.4,12.5,41.5,1.6
+VPF-000269,Phở bò chín 24h,Beef pho slow-cooked 24h,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),352,25.4,6.7,47.4,0.4
+VPF-000270,Phở bò chín bình dân,Affordable beef pho,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),291,16.1,5.1,45.3,0.1
+VPF-000271,Phở bò sốt vang,Beef pho with red wine sauce,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),483,37.7,10.7,59.1,0.3
+VPF-000272,Phở bò tái 24h,Rare beef pho slow-cooked 24h,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),314,18.7,5.5,47.4,0.4
+VPF-000273,Phở bò tái bình dân,Affordable rare beef pho,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),276,13.4,4.6,45.3,0.1
+VPF-000274,Phở bò tái lăn,Stir-fried rare beef pho,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),620,45.6,16.8,71.7,0.6
+VPF-000275,Phở bò xào,Stir-fried beef pho,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),517,19.8,12,85.2,1.4
+VPF-000276,Phở cuốn,Pho rolls,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),47,2.2,1.3,6.8,
+VPF-000277,Phở gà 24h,Chicken pho slow-cooked 24h,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),356,19,12.2,42.6,0.5
+VPF-000278,Phở gà bình dân,Affordable chicken pho,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),343,15.2,9.5,49,0.2
+VPF-000279,Phở xào tim cật,Stir-fried pho with chicken heart and gizzard,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),485,18.3,12.1,76,1.4
+VPF-000280,Phở vịt quay,Roast duck pho,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),592,22,15.9,90.4,0
+VPF-000281,"Lẩu cua, thịt bò",Crab and beef hot pot,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),1584,178,85,27,6
+VPF-000282,Lẩu ếch,Frog hot pot,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),1643,144.6,41.5,179.1,24
+VPF-000283,Lẩu gà,Chicken hot pot,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),1388,109.1,74.9,69.1,11.4
+VPF-000284,Lẩu hải sản,Seafood hot pot,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),666,86,18,38,10
+VPF-000285,Lẩu thập cẩm,Mixed hot pot,"Bánh canh, bánh đa, bún, cháo, súp, hoành thánh, hủ tiếu, miến, mỳ, phở, lẩu",Chung toàn quốc (VPF),2605,197.2,119.6,194,10.3
+VPF-000286,Bánh bao chay,Vegetarian steamed bun,"Các món bánh, kẹo",Chung toàn quốc (VPF),33,0.9,0.1,7.1,0.1
+VPF-000287,Bánh bao nhân thịt,Steamed bun with pork filling,"Các món bánh, kẹo",Chung toàn quốc (VPF),409,11.4,0.9,88.8,0.9
+VPF-000288,Bánh bột lọc,Clear shrimp and pork dumplings,"Các món bánh, kẹo",Chung toàn quốc (VPF),298,14.9,5.5,47.3,0.4
+VPF-000289,Bánh chay,Sweet rice dumplings,"Các món bánh, kẹo",Chung toàn quốc (VPF),349,7.7,1.4,76.5,1.1
+VPF-000290,Bánh chưng cỡ vừa,Medium-sized square sticky rice cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),204,4.7,5.6,33.9,
+VPF-000291,Bánh cốm,Green rice cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),168,2.9,0.3,38.4,
+VPF-000292,Bánh cuốn chả,Steamed rice rolls with pork sausage,"Các món bánh, kẹo",Chung toàn quốc (VPF),353,10.1,19.4,34.3,
+VPF-000293,Bánh cuốn thịt,Steamed rice rolls with pork,"Các món bánh, kẹo",Chung toàn quốc (VPF),440,16.7,18.5,51.5,0.4
+VPF-000294,Bánh cuốn trứng + chả,Steamed rice rolls with egg and pork sausage,"Các món bánh, kẹo",Chung toàn quốc (VPF),354,18,22.5,20,0.7
+VPF-000295,Bánh dày nhân đậu loại nhỏ,mall sticky rice cake with mung bean filling,"Các món bánh, kẹo",Chung toàn quốc (VPF),50,1.8,0.7,9.2,
+VPF-000296,Bánh đúc,Steamed rice flour cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),110,2.7,2.7,18.9,
+VPF-000297,Bánh gai,Black sticky rice cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),361,9.3,4.2,71.4,
+VPF-000298,Bánh giò,Steamed pork rice cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),437,5.13,33.6,28.7,
+VPF-000299,Bánh nếp,Sticky rice cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),576,16.3,8,109.6,2.3
+VPF-000300,Bánh tẻ,Steamed rice cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),251,3.9,5.2,47,0.3
+VPF-000301,Bánh trôi,Sweet glutinous rice balls,"Các món bánh, kẹo",Chung toàn quốc (VPF),473,8.6,2.5,104,0.7
+VPF-000302,Bánh xu xê,Sweet cassava cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),110,1.2,0.9,,
+VPF-000303,Bánh mỳ vuông,Square bread,"Các món bánh, kẹo",Chung toàn quốc (VPF),95,3,0.3,20,0.1
+VPF-000304,Bánh mỳ que Hải Phòng,Hai Phong stick bread,"Các món bánh, kẹo",Chung toàn quốc (VPF),55,1.7,0.2,11.6,0
+VPF-000305,Bánh mỳ hot-dog nhân xúc xích,Hot dog bread with sausage,"Các món bánh, kẹo",Chung toàn quốc (VPF),332,12.1,16.3,34.4,0.2
+VPF-000306,Bánh mỳ kẹp chả,Vietnamese baguette with pork sausage,"Các món bánh, kẹo",Chung toàn quốc (VPF),391,14.1,22,34.3,0.2
+VPF-000307,BÁNH MỲ KẸP THẬP CẨM,Vietnamese baguette with assorted fillings,"Các món bánh, kẹo",Chung toàn quốc (VPF),558,23.8,38.7,28.4,0.2
+VPF-000308,Bánh mỳ ngọt (Kinh Đô),Sweet bread (Kinh Do),"Các món bánh, kẹo",Chung toàn quốc (VPF),239,,10.9,29.8,
+VPF-000309,Bánh mỳ ốp la,Baguette with fried egg,"Các món bánh, kẹo",Chung toàn quốc (VPF),428,16.5,21.7,41.5,0.1
+VPF-000310,Bánh mỳ pate,Baguette with pate,"Các món bánh, kẹo",Chung toàn quốc (VPF),361,19.3,14.8,37.5,0.2
+VPF-000311,Bánh mỳ ruốc,Baguette with pork floss,"Các món bánh, kẹo",Chung toàn quốc (VPF),129,3,2,20.4,0
+VPF-000312,Bánh mỳ sốt vang,Baguette with beef stew,"Các món bánh, kẹo",Chung toàn quốc (VPF),382,19.3,12.6,41.6,1.5
+VPF-000313,Bánh bông lan,Sponge cak,"Các món bánh, kẹo",Chung toàn quốc (VPF),117,1,5.5,12.5,2.6
+VPF-000314,Bánh Chocopie,Choco Pie,"Các món bánh, kẹo",Chung toàn quốc (VPF),140,2,5,22,1
+VPF-000315,Bánh dẻo thập cẩm,Mixed snow skin mooncake,"Các món bánh, kẹo",Chung toàn quốc (VPF),566,16.3,6.6,110.2,
+VPF-000316,Bánh dẻo trứng đậu xanh,Snow skin mooncake with mung bean and egg yolk,"Các món bánh, kẹo",Chung toàn quốc (VPF),648,19.5,27.5,80.6,
+VPF-000317,Bánh đậu xanh,Mung bean cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),113,3.5,5.4,,
+VPF-000318,Bánh đa vừng đen,Black sesame rice cracker,"Các món bánh, kẹo",Chung toàn quốc (VPF),156,5,1.4,31,
+VPF-000319,Bánh đa vừng trắng,White sesame rice cracker,"Các món bánh, kẹo",Chung toàn quốc (VPF),124,3.9,1.1,24.6,
+VPF-000320,Bánh gạo,Rice crackers,"Các món bánh, kẹo",Chung toàn quốc (VPF),76,0,3,,0
+VPF-000321,Bánh gấu,Bear-shaped biscuits,"Các món bánh, kẹo",Chung toàn quốc (VPF),157,2,8,20,
+VPF-000322,Bánh kem xốp,Wafer rolls,"Các món bánh, kẹo",Chung toàn quốc (VPF),109,13.4,4.9,15,
+VPF-000323,Bánh ngũ cốc cao năng lượng,High-energy cereal bars,"Các món bánh, kẹo",Chung toàn quốc (VPF),110,3,5,16,1
+VPF-000324,Bánh nướng thập cẩm,Mixed baked mooncake,"Các món bánh, kẹo",Chung toàn quốc (VPF),706,18,31.5,87.5,
+VPF-000325,Bánh nướng trứng đậu xanh,Baked mooncake with mung bean and egg yolk,"Các món bánh, kẹo",Chung toàn quốc (VPF),648,19.5,27.5,80.6,
+VPF-000326,Bánh quế,Wafer rolls,"Các món bánh, kẹo",Chung toàn quốc (VPF),28,0.5,0.9,4.6,
+VPF-000327,Bánh quy,Biscuits,"Các món bánh, kẹo",Chung toàn quốc (VPF),130,3,1.6,26,0
+VPF-000328,Bánh quy tròn nhân kem Ritz,Ritz cream sandwich crackers,"Các món bánh, kẹo",Chung toàn quốc (VPF),140,2,7,16,0
+VPF-000329,Bánh trứng Custas,Custas egg cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),117,1,6,12.5,
+VPF-000330,Bánh chuối,Banana cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),198,39.3,2.4,10.2,24
+VPF-000331,Bánh gối,Vietnamese pillow cake,"Các món bánh, kẹo",Chung toàn quốc (VPF),196,5.8,13,13.8,
+VPF-000332,Bánh rán đường,Sugar-coated fried dough balls,"Các món bánh, kẹo",Chung toàn quốc (VPF),252,3.3,10.2,36.7,0.4
+VPF-000333,Bánh rán mặn,Savory fried dough balls,"Các món bánh, kẹo",Chung toàn quốc (VPF),207,4.2,11.1,22.6,0.5
+VPF-000334,Bánh rán nhân đỗ,Fried dough balls with mung bean filling,"Các món bánh, kẹo",Chung toàn quốc (VPF),192,3.3,10.2,21.9,0.4
+VPF-000335,Bánh tiêu,Vietnamese hollow fried dough,"Các món bánh, kẹo",Chung toàn quốc (VPF),234,3.4,13.9,23.8,0.2
+VPF-000336,Bánh xèo,Vietnamese sizzling pancake,"Các món bánh, kẹo",Chung toàn quốc (VPF),306,20.7,2.9,49.5,2.1
+VPF-000337,Phồng tôm chiên,Fried prawn crackers,"Các món bánh, kẹo",Chung toàn quốc (VPF),104,2.6,11.6,42.4,
+VPF-000338,Kẹo bạc hà,Mint candy,"Các món bánh, kẹo",Chung toàn quốc (VPF),4,0,0,1,0
+VPF-000339,Kẹo cà phê,Coffee candy,"Các món bánh, kẹo",Chung toàn quốc (VPF),11,0,0,2.7,0
+VPF-000340,Kẹo dừa,Coconut candy,"Các món bánh, kẹo",Chung toàn quốc (VPF),20,0,0.6,3.7,0.1
+VPF-000341,Kẹo sô cô la,Chocolate candy,"Các món bánh, kẹo",Chung toàn quốc (VPF),27,6.2,30.7,55.3,0
+VPF-000342,Bánh sữa,Milk candy,"Các món bánh, kẹo",Chung toàn quốc (VPF),30,0,0,7,
+VPF-000343,Bim bim,Snack chips,"Các món bánh, kẹo",Chung toàn quốc (VPF),35,1.2,5.1,9.9,
+VPF-000344,Kem đậu xanh,Mung bean ice cream,"Các món bánh, kẹo",Chung toàn quốc (VPF),100,1.2,4.9,12.8,
+VPF-000345,Kem socola,Chocolate ice cream,"Các món bánh, kẹo",Chung toàn quốc (VPF),170,1.1,12.5,13.3,
+VPF-000346,Socola thanh,Chocolate bar,"Các món bánh, kẹo",Chung toàn quốc (VPF),233,2.1,13.1,26.9,0
+VPF-000347,Thạch trái cây,Fruit jelly,"Các món bánh, kẹo",Chung toàn quốc (VPF),22,0.02,0.04,5.7,0
+VPF-000348,Xôi bánh khúc,Sticky rice with mugwort rice balls,"Các món xôi, chè",Chung toàn quốc (VPF),341,11.2,3.1,67.4,1.3
+VPF-000349,Xôi chả,Sticky rice with pork sausage,"Các món xôi, chè",Chung toàn quốc (VPF),650,18.5,20.4,98,0.7
+VPF-000350,Xôi dừa,Coconut sticky rice,"Các món xôi, chè",Chung toàn quốc (VPF),527,11,6.4,106.3,1.1
+VPF-000351,Xôi đỗ đen miệng bát,Black bean sticky rice (bowl-sized),"Các món xôi, chè",Chung toàn quốc (VPF),456,14.6,1.7,95.3,
+VPF-000352,Xôi đỗ xanh,Mung bean sticky rice,"Các món xôi, chè",Chung toàn quốc (VPF),438,11.2,0.8,96.6,
+VPF-000353,Xôi gà,Sticky rice with chicken,"Các món xôi, chè",Chung toàn quốc (VPF),588,28,13,90,1
+VPF-000354,Xôi gấc,Red sticky rice with gac fruit,"Các món xôi, chè",Chung toàn quốc (VPF),483,6.9,2.3,108.4,
+VPF-000355,Xôi giò,Sticky rice with pork roll,"Các món xôi, chè",Chung toàn quốc (VPF),478,19.3,4.3,90.5,0.6
+VPF-000356,Xôi lạc,Peanut sticky rice,"Các món xôi, chè",Chung toàn quốc (VPF),490,9.2,8.6,93.8,
+VPF-000357,Xôi lạp xưởng,Sticky rice with Chinese sausage,"Các món xôi, chè",Chung toàn quốc (VPF),657,18.3,22.4,95.6,0.6
+VPF-000358,Xôi sắn,Cassava sticky rice,"Các món xôi, chè",Chung toàn quốc (VPF),878,20.6,3.8,190.4,1.8
+VPF-000359,Xôi thịt,Sticky rice with pork,"Các món xôi, chè",Chung toàn quốc (VPF),681,16.3,27.6,91.8,4.2
+VPF-000360,Xôi trắng miệng bát,Plain sticky rice (bowl-sized),"Các món xôi, chè",Chung toàn quốc (VPF),420,10.1,11.9,90.5,0.6
+VPF-000361,Xôi trứng ốp la,Sticky rice with fried egg,"Các món xôi, chè",Chung toàn quốc (VPF),697,23.8,24.3,95.8,0.6
+VPF-000362,Xôi ngô,Corn sticky rice,"Các món xôi, chè",Chung toàn quốc (VPF),376,9.7,7.4,67.7,1.7
+VPF-000363,Xôi xéo,Sticky rice with mung bean and fried shallots,"Các món xôi, chè",Chung toàn quốc (VPF),425,12.1,,79.3,1.5
+VPF-000364,Chè bà cốt,Sweet glutinous rice dessert with ginger,"Các món xôi, chè",Chung toàn quốc (VPF),210,4,1,47,
+VPF-000365,Chè cốm,Green rice sweet dessert,"Các món xôi, chè",Chung toàn quốc (VPF),474,12.4,10.7,81.8,3.1
+VPF-000366,Chè đỗ xanh,Mung bean sweet dessert,"Các món xôi, chè",Chung toàn quốc (VPF),227,10.5,1.1,43.8,2.2
+VPF-000367,Chè hạt sen long nhãn,Lotus seed and longan sweet dessert,"Các món xôi, chè",Chung toàn quốc (VPF),107,2,,24,
+VPF-000368,Chè kho,Thick mung bean sweet dessert,"Các món xôi, chè",Chung toàn quốc (VPF),666,35.8,4.6,120.4,7.2
+VPF-000369,Chè sen,Lotus seed sweet dessert,"Các món xôi, chè",Chung toàn quốc (VPF),92,1.9,,21,0.2
+VPF-000370,Chè thạch nhãn,Longan jelly dessert,"Các món xôi, chè",Chung toàn quốc (VPF),235,2.6,0.3,55.5,0.6
+VPF-000371,Chè thưng,Southern-style mixed sweet dessert,"Các món xôi, chè",Chung toàn quốc (VPF),265,7.5,6.5,44.1,1.5
+VPF-000372,Sữa chua mít,Yogurt with jackfruit,"Các món xôi, chè",Chung toàn quốc (VPF),197,4,5,34,1
+VPF-000373,Tào phớ,Silken tofu dessert,"Các món xôi, chè",Chung toàn quốc (VPF),137,4.8,0.4,28.3,0.4
+VPF-000374,Trứng chim cút luộc,Boiled quail eggs,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),15,1.3,1.1,,
+VPF-000375,Trứng gà công nghiệp luộc,Boiled farm chicken eggs,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),67,5.9,4.7,0.4,
+VPF-000376,Trứng gà ngải cứu,Egg omelette with mugwort,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),96,6.3,7.5,0.7,0.3
+VPF-000377,Trứng gà ta luộc,Boiled free-range chicken eggs,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),57,5.1,4,0.2,
+VPF-000378,Trứng gà ta rán,Fried free-range chicken eggs,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),81,4.8,6.8,0.3,
+VPF-000379,Trứng vịt lộn,Balut,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),82,6.1,5.6,1.8,
+VPF-000380,Trứng vịt luộc,Trứng vịt luộc,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),105,7.4,8.1,0.6,
+VPF-000381,Trứng vịt rán,Fried duck eggs,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),218,15.3,17,1,
+VPF-000382,Sữa bò tươi thanh trùng có đường Mộc Châu,Moc Chau pasteurized fresh milk with sugar,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),178,6.8,7.7,20.9,
+VPF-000383,Sữa bò tươi thanh trùng không đường TH True Milk,TH True Milk pasteurized fresh milk (unsweetened),"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),138,7,7.7,10.1,
+VPF-000384,Sữa bột tách béo,Skim milk powder,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),130,12.6,0.4,18,
+VPF-000385,Sữa bột toàn phần,Whole milk powder,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),171,6.8,8.2,17.4,
+VPF-000386,Sữa chua có đường Ba Vì,Ba Vi sweetened yogurt,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),103,2.9,2.9,16.2,
+VPF-000387,Sữa chua không đường TH True Yogurt,TH True Yogurt unsweetened yogurt,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),61,3.3,3.7,3.6,
+VPF-000388,Sữa chua uống Yakult,Yakult probiotic drink,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),53,0.8,0.1,12.4,
+VPF-000389,Sữa dê thanh trùng không đường,Pasteurized goat milk (unsweetened),"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),138,7,8.2,4.5,
+VPF-000390,Sữa đậu nành,Soy milk,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),108.6,3.8,2.2,18.4,
+VPF-000391,Sữa đặc có đường,Sweetened condensed milk,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),134,3.2,3.5,22.4,
+VPF-000392,Sữa Milo,Milo chocolate malt drink,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),110,2.8,3.5,17,
+VPF-000393,Sữa tươi tiệt trùng có đường Vinamilk,Vinamilk UHT fresh milk (sweetened),"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),137,5,6.3,14.4,
+VPF-000394,Sữa tươi tiệt trùng không đường TH True Milk,TH True Milk UHT fresh milk (unsweetened),"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),110,5.4,5.9,8.8,
+VPF-000395,Váng sữa Monte,Monte cream dessert,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),90,1.5,5.5,8.3,
+VPF-000396,Phô mai tam giác,Triangle cheese,"Các món trứng, sữa và chế phẩm",Chung toàn quốc (VPF),58,3.8,4.8,,
+VPF-000397,Bưởi,Pomelo,Các loại trái cây,Chung toàn quốc (VPF),24,0.2,,5.8,0.6
+VPF-000398,Cam,Orange,Các loại trái cây,Chung toàn quốc (VPF),36,0.9,,8.2,1.4
+VPF-000399,Chôm chôm,Rambutan,Các loại trái cây,Chung toàn quốc (VPF),58,1.2,,,1
+VPF-000400,Chuối tây,Cavendish banana,Các loại trái cây,Chung toàn quốc (VPF),48,0.6,0.2,10.8,
+VPF-000401,Chuối tiêu,Lady finger banana,Các loại trái cây,Chung toàn quốc (VPF),92,1.4,0.2,21,0.8
+VPF-000402,Dưa hấu,Watermelon,Các loại trái cây,Chung toàn quốc (VPF),16,1.2,0.2,2.3,0.5
+VPF-000403,Dưa lê,Oriental melon,Các loại trái cây,Chung toàn quốc (VPF),32,0.7,,7.6,0.9
+VPF-000404,Dưa vàng,Yellow melon,Các loại trái cây,Chung toàn quốc (VPF),13,0.2,,3,
+VPF-000405,Dứa ta,Pineapple,Các loại trái cây,Chung toàn quốc (VPF),23,0.6,,5.2,0.6
+VPF-000406,Đào,Peach,Các loại trái cây,Chung toàn quốc (VPF),68,2,0.4,13.9,3.3
+VPF-000407,Đu đủ,Papaya,Các loại trái cây,Chung toàn quốc (VPF),28,0.8,,6.2,0.5
+VPF-000408,Gioi (mận),Plum,Các loại trái cây,Chung toàn quốc (VPF),38,0.9,,8.3,6.9
+VPF-000409,Hồng xiêm (sapochê),Sapodilla,Các loại trái cây,Chung toàn quốc (VPF),38,0.4,0.6,8,2
+VPF-000410,Lê,Pear,Các loại trái cây,Chung toàn quốc (VPF),167,2.6,0.7,37.7,2.2
+VPF-000411,Măng cụt,Mangosteen,Các loại trái cây,Chung toàn quốc (VPF),19,0.2,0.1,4.9,0.4
+VPF-000412,Mít dai,Jackfruit,Các loại trái cây,Chung toàn quốc (VPF),69,0.9,,16.4,1.7
+VPF-000413,Mận cơm,Plum,Các loại trái cây,Chung toàn quốc (VPF),16,0.5,0.2,3.1,0.6
+VPF-000414,Na,Custard apple,Các loại trái cây,Chung toàn quốc (VPF),51,1.3,,11.6,0.6
+VPF-000415,Nhãn,Longan,Các loại trái cây,Chung toàn quốc (VPF),38,0.7,,8.8,0.8
+VPF-000416,Nho ngọt,Sweet grapes,Các loại trái cây,Chung toàn quốc (VPF),54,0.3,,13.2,0.5
+VPF-000417,Ổi,Guava,Các loại trái cây,Chung toàn quốc (VPF),26,0.5,,6.2,4.8
+VPF-000418,Quả bơ vỏ xanh,Green-skinned avocado,Các loại trái cây,Chung toàn quốc (VPF),138,2.6,12.9,3.2,0.7
+VPF-000419,Quả kiwi,Kiwi fruit,Các loại trái cây,Chung toàn quốc (VPF),63,1.1,0.4,14,1.5
+VPF-000420,Quýt,Mandarin orange,Các loại trái cây,Chung toàn quốc (VPF),39,0.8,,8.8,0.6
+VPF-000421,Sầu riêng,Durian,Các loại trái cây,Chung toàn quốc (VPF),100,1.8,1.2,20.7,1
+VPF-000422,Táo ta,Jujube,Các loại trái cây,Chung toàn quốc (VPF),127,2.7,0.7,27.7,2.3
+VPF-000423,Táo tây,Apple,Các loại trái cây,Chung toàn quốc (VPF),38,0.4,,9,0.5
+VPF-000424,Thanh long,Dragon fruit,Các loại trái cây,Chung toàn quốc (VPF),32,1,0.1,7,1.4
+VPF-000425,Vải thiều,Lychee,Các loại trái cây,Chung toàn quốc (VPF),67,1.1,,15.6,1.7
+VPF-000426,Vú sữa,Star apple,Các loại trái cây,Chung toàn quốc (VPF),49,1.2,,11,2.7
+VPF-000427,Xoài,Mango,Các loại trái cây,Chung toàn quốc (VPF),55,0.5,0.2,12.7,
+VPF-000428,Chuối khô,Dried bananas,Các loại trái cây,Chung toàn quốc (VPF),161,0.5,,,1
+VPF-000429,Mít khô,Dried jackfruit,Các loại trái cây,Chung toàn quốc (VPF),120,2,3,22,5
+VPF-000430,Cá ngừ hộp,Cá ngừ hộp,Các món chế biến sẵn,Chung toàn quốc (VPF),127,14.5,7.6,0.1,0.9
+VPF-000431,Cá nục sốt cà chua (cá hộp),Canned mackerel in tomato sauce,Các món chế biến sẵn,Chung toàn quốc (VPF),177,16.9,10.9,2.7,
+VPF-000432,Cá trích hộp sốt cà chua,Canned herring in tomato sauce,Các món chế biến sẵn,Chung toàn quốc (VPF),198,19,12.2,3,

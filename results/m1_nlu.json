@@ -1,0 +1,192 @@
+{
+ "sizes": {
+  "train": 914,
+  "val": 242,
+  "test": 245
+ },
+ "crf_grid": [
+  {
+   "c1": 0.0,
+   "c2": 0.01,
+   "val_f1": 0.9257
+  },
+  {
+   "c1": 0.0,
+   "c2": 0.05,
+   "val_f1": 0.9212
+  },
+  {
+   "c1": 0.0,
+   "c2": 0.2,
+   "val_f1": 0.9177
+  },
+  {
+   "c1": 0.05,
+   "c2": 0.01,
+   "val_f1": 0.8956
+  },
+  {
+   "c1": 0.05,
+   "c2": 0.05,
+   "val_f1": 0.9046
+  },
+  {
+   "c1": 0.05,
+   "c2": 0.2,
+   "val_f1": 0.9139
+  },
+  {
+   "c1": 0.2,
+   "c2": 0.01,
+   "val_f1": 0.8827
+  },
+  {
+   "c1": 0.2,
+   "c2": 0.05,
+   "val_f1": 0.8858
+  },
+  {
+   "c1": 0.2,
+   "c2": 0.2,
+   "val_f1": 0.9038
+  }
+ ],
+ "crf_chosen": {
+  "c1": 0.0,
+  "c2": 0.01
+ },
+ "crf_train_seconds": 13.57,
+ "results": {
+  "Luật (từ điển + regex)": {
+   "test": {
+    "n": 245,
+    "ner_f1_micro": 0.7771,
+    "ner_f1_macro": 0.8121,
+    "intent_acc": 0.9592,
+    "intent_f1_macro": 0.9611,
+    "per_label_f1": {
+     "BUA": 0.735,
+     "CAN_NANG": 0.875,
+     "CHE_DO_AN": 0.667,
+     "CHIEU_CAO": 0.889,
+     "DON_VI": 0.964,
+     "GIOI_TINH": 0.939,
+     "KIENG": 0.636,
+     "MON": 0.699,
+     "MUC_TIEU": 0.891,
+     "NGAN_SACH": 1.0,
+     "SO_LUONG": 0.991,
+     "TUOI": 0.894,
+     "VAN_DONG": 0.379
+    }
+   },
+   "test_viet_tay": {
+    "n": 101,
+    "ner_f1_micro": 0.8182,
+    "ner_f1_macro": 0.8223,
+    "intent_acc": 0.9109,
+    "intent_f1_macro": 0.9171,
+    "per_label_f1": {
+     "BUA": 0.874,
+     "CAN_NANG": 0.875,
+     "CHE_DO_AN": 0.667,
+     "CHIEU_CAO": 0.889,
+     "DON_VI": 0.974,
+     "GIOI_TINH": 0.824,
+     "KIENG": 0.529,
+     "MON": 0.733,
+     "MUC_TIEU": 0.84,
+     "NGAN_SACH": 1.0,
+     "SO_LUONG": 0.987,
+     "TUOI": 1.0,
+     "VAN_DONG": 0.5
+    }
+   },
+   "test_sinh_mau": {
+    "n": 144,
+    "ner_f1_micro": 0.7315,
+    "ner_f1_macro": 0.7832,
+    "intent_acc": 0.9931,
+    "intent_f1_macro": 0.9931,
+    "per_label_f1": {
+     "BUA": 0.624,
+     "DON_VI": 0.941,
+     "GIOI_TINH": 1.0,
+     "KIENG": 0.75,
+     "MON": 0.67,
+     "MUC_TIEU": 0.933,
+     "SO_LUONG": 1.0,
+     "TUOI": 0.815,
+     "VAN_DONG": 0.316
+    }
+   }
+  },
+  "CRF": {
+   "test": {
+    "n": 245,
+    "ner_f1_micro": 0.8848,
+    "ner_f1_macro": 0.8465,
+    "intent_acc": 0.9592,
+    "intent_f1_macro": 0.9576,
+    "per_label_f1": {
+     "BUA": 0.899,
+     "CAN_NANG": 0.824,
+     "CHE_DO_AN": 0.691,
+     "CHIEU_CAO": 1.0,
+     "DON_VI": 0.991,
+     "GIOI_TINH": 0.875,
+     "KIENG": 0.912,
+     "MON": 0.923,
+     "MUC_TIEU": 0.948,
+     "NGAN_SACH": 0.571,
+     "SO_LUONG": 0.991,
+     "TUOI": 0.875,
+     "VAN_DONG": 0.505
+    }
+   },
+   "test_viet_tay": {
+    "n": 101,
+    "ner_f1_micro": 0.8758,
+    "ner_f1_macro": 0.8393,
+    "intent_acc": 0.9901,
+    "intent_f1_macro": 0.989,
+    "per_label_f1": {
+     "BUA": 0.867,
+     "CAN_NANG": 0.875,
+     "CHE_DO_AN": 0.792,
+     "CHIEU_CAO": 1.0,
+     "DON_VI": 0.987,
+     "GIOI_TINH": 0.875,
+     "KIENG": 0.833,
+     "MON": 0.879,
+     "MUC_TIEU": 0.885,
+     "NGAN_SACH": 0.571,
+     "SO_LUONG": 0.987,
+     "TUOI": 0.842,
+     "VAN_DONG": 0.519
+    }
+   },
+   "test_sinh_mau": {
+    "n": 144,
+    "ner_f1_micro": 0.894,
+    "ner_f1_macro": 0.7411,
+    "intent_acc": 0.9375,
+    "intent_f1_macro": 0.9369,
+    "per_label_f1": {
+     "BUA": 0.922,
+     "CAN_NANG": 0.0,
+     "CHE_DO_AN": 0.0,
+     "DON_VI": 1.0,
+     "GIOI_TINH": 0.875,
+     "KIENG": 1.0,
+     "MON": 0.958,
+     "MUC_TIEU": 1.0,
+     "SO_LUONG": 1.0,
+     "TUOI": 0.897,
+     "VAN_DONG": 0.5
+    }
+   }
+  }
+ },
+ "crf_ms_per_sentence": 0.5
+}

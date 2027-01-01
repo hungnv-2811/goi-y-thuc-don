@@ -1,0 +1,359 @@
+{
+ "diets": [
+  {
+   "key": "can_bang",
+   "name": "Cân bằng",
+   "description": "Đủ các nhóm chất; mặc định",
+   "exclude": [],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  },
+  {
+   "key": "an_chay",
+   "name": "Ăn chay",
+   "description": "Không thịt, không thủy sản; có trứng, sữa",
+   "exclude": [
+    "mỡ động vật",
+    "thịt",
+    "thủy sản (kể cả nước mắm)"
+   ],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  },
+  {
+   "key": "thuan_chay",
+   "name": "Thuần chay",
+   "description": "Không mọi sản phẩm động vật, kể cả nước mắm",
+   "exclude": [
+    "mỡ động vật",
+    "sữa",
+    "thịt",
+    "thủy sản (kể cả nước mắm)",
+    "trứng"
+   ],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  },
+  {
+   "key": "chay_co_ca",
+   "name": "Chay có cá",
+   "description": "Không thịt; có cá, hải sản, trứng, sữa",
+   "exclude": [
+    "mỡ động vật",
+    "thịt"
+   ],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  },
+  {
+   "key": "linh_hoat",
+   "name": "Linh hoạt",
+   "description": "Chủ yếu thực vật; thịt tối đa 4 bữa mỗi tuần",
+   "exclude": [],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {
+    "thịt": 4
+   }
+  },
+  {
+   "key": "it_tinh_bot",
+   "name": "Ít tinh bột",
+   "description": "Tinh bột khoảng 25% năng lượng",
+   "exclude": [],
+   "carb_share": 0.25,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  },
+  {
+   "key": "keto",
+   "name": "Keto",
+   "description": "Tinh bột 8% năng lượng, tối đa 50 g/ngày; không ngũ cốc, khoai củ, đồ ngọt",
+   "exclude": [
+    "đồ ngọt",
+    "khoai củ",
+    "ngũ cốc",
+    "quả chín"
+   ],
+   "carb_share": 0.08,
+   "carb_cap_g": 50,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  },
+  {
+   "key": "dia_trung_hai",
+   "name": "Địa Trung Hải",
+   "description": "Nhiều cá, rau, đậu, dầu thực vật; thịt đỏ tối đa 2 bữa mỗi tuần",
+   "exclude": [
+    "đồ chế biến sẵn",
+    "mỡ động vật"
+   ],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.35,
+   "weekly_limits": {
+    "thịt đỏ": 2
+   }
+  },
+  {
+   "key": "paleo",
+   "name": "Paleo",
+   "description": "Không ngũ cốc, đậu đỗ, sữa, đường, thực phẩm chế biến sẵn",
+   "exclude": [
+    "đồ chế biến sẵn",
+    "đậu đỗ",
+    "đồ ngọt",
+    "ngũ cốc",
+    "sữa"
+   ],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.35,
+   "weekly_limits": {}
+  },
+  {
+   "key": "nguyen_chat",
+   "name": "Thực phẩm nguyên chất",
+   "description": "Không đồ hộp, đồ ngọt, nước ngọt, thực phẩm chế biến sẵn",
+   "exclude": [
+    "đồ chế biến sẵn",
+    "đồ ngọt"
+   ],
+   "carb_share": null,
+   "carb_cap_g": null,
+   "fat_share": 0.25,
+   "weekly_limits": {}
+  }
+ ],
+ "dishes_by_group": {
+  "mon_nuoc": 12,
+  "mon_sang": 17,
+  "mon_chinh": 2,
+  "mon_man": 27,
+  "mon_rau": 12,
+  "mon_phu": 2,
+  "trang_mieng": 7,
+  "tinh_bot": 6,
+  "canh": 10,
+  "trai_cay": 4,
+  "do_uong": 1
+ },
+ "recipe_lines": 479,
+ "distinct_ingredients": 113,
+ "ingredients_total": 857,
+ "flagged": {
+  "THIEU_NANG_LUONG": 2,
+  "NANG_LUONG_VO_LY": 7,
+  "LECH_ATWATER": 10
+ },
+ "recipe_vs_vdd": {
+  "n": 41,
+  "within_5": 31,
+  "within_10": 37,
+  "within_15": 41,
+  "max_dev_%": 14.1,
+  "sources": {
+   "vdd_suat": 29,
+   "uoc_luong": 5,
+   "vdd_suat_gan": 7
+  }
+ },
+ "vdd_dishes": {
+  "n": 1024,
+  "regions": {
+   "Hà Nội (HAN)": 193,
+   "Hải Phòng (HAP)": 173,
+   "Miền Bắc (SFF)": 226,
+   "Chung toàn quốc (VPF)": 432
+  }
+ },
+ "nlp": {
+  "train": {
+   "n": 914,
+   "viet_tay": 50,
+   "intents": {
+    "GHI_NHAT_KY": 308,
+    "DOI_MON": 305,
+    "YEU_CAU_THUC_DON": 301
+   }
+  },
+  "val": {
+   "n": 242,
+   "viet_tay": 50,
+   "intents": {
+    "DOI_MON": 74,
+    "GHI_NHAT_KY": 84,
+    "YEU_CAU_THUC_DON": 84
+   }
+  },
+  "test": {
+   "n": 245,
+   "viet_tay": 101,
+   "intents": {
+    "DOI_MON": 71,
+    "GHI_NHAT_KY": 83,
+    "YEU_CAU_THUC_DON": 91
+   }
+  }
+ },
+ "nlp_entities": {
+  "MON": 1148,
+  "BUA": 651,
+  "DON_VI": 469,
+  "SO_LUONG": 468,
+  "MUC_TIEU": 291,
+  "CHE_DO_AN": 217,
+  "KIENG": 205,
+  "VAN_DONG": 135,
+  "GIOI_TINH": 115,
+  "TUOI": 97,
+  "CAN_NANG": 96,
+  "CHIEU_CAO": 91,
+  "NGAN_SACH": 53
+ },
+ "foodcom": {
+  "raw": {
+   "interactions": 1132367,
+   "users": 226570,
+   "recipes": 231637,
+   "rating_counts": {
+    "0": 60847,
+    "1": 12818,
+    "2": 14123,
+    "3": 40855,
+    "4": 187360,
+    "5": 816364
+   }
+  },
+  "rated": {
+   "interactions": 1071520
+  },
+  "positive": {
+   "interactions": 1003724,
+   "share_of_rated": 0.9367
+  },
+  "5_core": {
+   "interactions": 498607,
+   "users": 16043,
+   "recipes": 37851,
+   "density": 0.000821
+  },
+  "split": {
+   "train": 466521,
+   "val": 16043,
+   "test": 16043
+  },
+  "recipes_with_features": 37851
+ },
+ "sample_day": {
+  "profile": "nữ, 22 tuổi, 55 kg, 160 cm, vận động nhẹ, giảm cân, cân bằng, 4 bữa",
+  "targets": {
+   "energy_kcal": 1358.6,
+   "protein_g": 88.0,
+   "fat_g": 37.7,
+   "carb_g": 166.7
+  },
+  "totals": {
+   "energy_kcal": 1365.0,
+   "protein_g": 88.0,
+   "fat_g": 37.7,
+   "carb_g": 168.4
+  },
+  "meals": [
+   {
+    "meal": "Bữa sáng",
+    "target": 340,
+    "items": [
+     {
+      "name": "Bánh cuốn nóng nhân thịt",
+      "kcal": 380,
+      "grams": "Bột gạo tẻ 70 g, Thịt lợn nạc vai 30 g, Hành khô 10 g, Dầu đậu tương 3 g, Nước mắm cá 10 g, Đường kính 5 g"
+     }
+    ]
+   },
+   {
+    "meal": "Bữa trưa",
+    "target": 476,
+    "items": [
+     {
+      "name": "Bún tươi",
+      "kcal": 116,
+      "grams": "Bún tươi 100 g"
+     },
+     {
+      "name": "Thịt xiên nướng",
+      "kcal": 164,
+      "grams": "Thịt lợn nửa nạc nửa mỡ 60 g, Hành khô 2 g, Nước mắm cá 3 g"
+     },
+     {
+      "name": "Tôm hấp",
+      "kcal": 82,
+      "grams": "Tôm biển 100 g"
+     },
+     {
+      "name": "Bắp cải luộc",
+      "kcal": 54,
+      "grams": "Cải bắp trắng 150 g"
+     },
+     {
+      "name": "Canh cà chua trứng",
+      "kcal": 60,
+      "grams": "Cà chua 80 g, Trứng gà 30 g, Nước mắm cá 3 g"
+     }
+    ]
+   },
+   {
+    "meal": "Bữa tối",
+    "target": 408,
+    "items": [
+     {
+      "name": "Bún tươi",
+      "kcal": 116,
+      "grams": "Bún tươi 100 g"
+     },
+     {
+      "name": "Tôm rang",
+      "kcal": 100,
+      "grams": "Tôm đồng 80 g, Dầu đậu tương 3 g, Nước mắm cá 3 g"
+     },
+     {
+      "name": "Trứng hấp",
+      "kcal": 66,
+      "grams": "Trứng gà 50 g"
+     },
+     {
+      "name": "Cải xanh luộc",
+      "kcal": 69,
+      "grams": "Cải xanh 300 g"
+     },
+     {
+      "name": "Canh bí đao nấu tôm",
+      "kcal": 35,
+      "grams": "Bí đao 100 g, Tôm đồng 20 g, Nước mắm cá 3 g"
+     }
+    ]
+   },
+   {
+    "meal": "Bữa phụ",
+    "target": 136,
+    "items": [
+     {
+      "name": "Caramen",
+      "kcal": 124,
+      "grams": "Trứng gà 30 g, Sữa bò tươi 30 g, Sữa đặc có đường 9 g, Đường kính 8 g"
+     }
+    ]
+   }
+  ]
+ }
+}

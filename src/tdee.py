@@ -77,12 +77,19 @@ class EnergyPlan:
     meals: dict = field(default_factory=dict)   # bữa -> kcal
 
 
+def cap_carb(fat_g, carb_g, cap):
+    """Chặn tinh bột ở mức trần, phần calo dư chuyển sang béo."""
+    extra = max(carb_g - cap, 0)
+    return fat_g + extra * KCAL_PER_G["carb"] / KCAL_PER_G["fat"], carb_g - extra
+
+
 def bmr_mifflin(sex, age, weight_kg, height_cm):
     base = 10 * weight_kg + 6.25 * height_cm - 5 * age
     return base + 5 if sex == "nam" else base - 161
 
 
-def plan_energy(p: Profile) -> EnergyPlan:
+def plan_energy(p: Profile, diet=None) -> EnergyPlan:
+    """diet: cấu hình đang thử, chưa lưu (trang quản trị); None: chế độ ăn của hồ sơ."""
     p.validate()
     bmr = bmr_mifflin(p.sex, p.age, p.weight_kg, p.height_cm)
     tdee = bmr * ACTIVITY_FACTORS[p.activity]
@@ -91,7 +98,7 @@ def plan_energy(p: Profile) -> EnergyPlan:
     floor_applied = target < MIN_CALORIES[p.sex]
     target = max(target, MIN_CALORIES[p.sex])
 
-    diet = DIETS[p.diet]
+    diet = diet or DIETS[p.diet]
     protein_g = PROTEIN_PER_KG[p.goal] * p.weight_kg
     if diet.carb_share is not None:  # ít tinh bột, keto: cố định tinh bột, béo là phần còn lại
         carb_g = target * diet.carb_share / KCAL_PER_G["carb"]
@@ -107,6 +114,8 @@ def plan_energy(p: Profile) -> EnergyPlan:
         if carb_kcal < 0:
             raise ValueError("đạm và béo vượt tổng calo mục tiêu")
         carb_g = carb_kcal / KCAL_PER_G["carb"]
+        if diet.carb_cap_g is not None:
+            fat_g, carb_g = cap_carb(fat_g, carb_g, diet.carb_cap_g)
 
     meals = {m: target * share for m, share in MEAL_SPLITS[p.meals].items()}
     return EnergyPlan(bmr, tdee, target, protein_g, fat_g, carb_g, floor_applied, meals)
