@@ -14,6 +14,8 @@ models/
 data/*.db
 .claude/
 
-# báo cáo LaTeX và video demo nộp riêng, không đưa lên git
+# báo cáo và video demo nộp riêng, không đưa lên git
+tai-lieu/Bao-cao-cuoi-ky.docx
+tai-lieu/Bao-cao-cuoi-ky.pdf
 tai-lieu/bao-cao-latex/
 tai-lieu/video-demo.mp4
