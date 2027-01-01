@@ -25,6 +25,7 @@ def _validate_record(record: Any, name: str, *, allow_duplicate_entities: bool) 
     spans: list[tuple[int, int, str]] = []
     seen: set[tuple[int, int, str]] = set()
     previous_start = -1
+    previous_end = -1
     for entity in entities:
         if not isinstance(entity, dict) or set(entity) != {"start", "end", "label", "text"}:
             raise ValueError(f"{name} entity must contain exactly start, end, label, text")
@@ -40,9 +41,12 @@ def _validate_record(record: Any, name: str, *, allow_duplicate_entities: bool) 
             raise ValueError("gold entities must not contain duplicates")
         if not allow_duplicate_entities and start < previous_start:
             raise ValueError("gold entities must be sorted")
+        if not allow_duplicate_entities and start < previous_end:
+            raise ValueError("gold entities must not overlap")
         seen.add(key)
         spans.append(key)
         previous_start = start
+        previous_end = end
     return text, spans
 
 
@@ -77,6 +81,8 @@ def score_entities(gold_records: list[dict], predicted_records: list[dict]) -> d
     for sentence_index, (gold_record, predicted_record) in enumerate(zip(gold_records, predicted_records)):
         gold_text, gold_spans = _validate_record(gold_record, "gold", allow_duplicate_entities=False)
         predicted_text, predicted_spans = _validate_record(predicted_record, "predicted", allow_duplicate_entities=True)
+        if gold_text != predicted_text:
+            raise ValueError(f"gold and predicted text differ at sentence index {sentence_index}")
         for start, end, label in gold_spans:
             gold[(sentence_index, gold_text, start, end, label)] += 1
         for start, end, label in predicted_spans:

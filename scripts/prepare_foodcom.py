@@ -1,7 +1,7 @@
 """Tiền xử lý Food.com Recipes and Interactions (Majumder và cộng sự, EMNLP 2019) cho mô-đun M2.
 
 Đầu vào : data/foodcom/raw/RAW_interactions.csv, RAW_recipes.csv
-          (giải nén từ archive.zip tải ở trang Kaggle shuyangli94/food-com-recipes-and-user-interactions)
+          (chỉ dùng dữ liệu do chủ dự án cung cấp sau khi xác minh quyền sử dụng; script không tải dữ liệu)
 Đầu ra  : data/foodcom/processed/
             train.csv, val.csv, test.csv   (user, recipe, date) - phản hồi ẩn, chia leave-one-out theo thời gian
             recipes.csv                    đặc trưng món cho nhánh content-based

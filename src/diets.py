@@ -6,29 +6,46 @@ công thức có mã nguyên liệu đều tự xác định được chế đ�
 from dataclasses import dataclass, field
 
 # ---- phân nhóm nguyên liệu ----
-RED_MEAT = ("bò", "lợn", "trâu", "dê", "cừu", "ngựa")
+RED_MEAT = ("bò", "bê", "lợn", "trâu", "dê", "cừu", "ngựa")
+
+# Dish-label lookup data is intentionally omitted from this source-only bundle.
+VDD_EXPLICIT_GROUPS = {}
 
 
 def food_groups(name, category):
     """Trả về tập nhóm của một nguyên liệu (tên tiếng Việt, nhóm Viện Dinh dưỡng)."""
     n = name.lower()
     g = set()
+    g.update(VDD_EXPLICIT_GROUPS.get(name, ()))
+    # Only infer animal groups from names when VDD uses a broad prepared-food category.
+    if category in ("Thức ăn truyền thống", "Đồ hộp"):
+        import re
+        if not n.startswith("trứng ") and re.search(r"\b(thịt|lợn|heo|bò|trâu|dê|cừu|ngựa|gà|vịt|chim|chả|giò|xúc xích|lạp xưởng)\b", n):
+            g.add("thit")
+            if any(k in n for k in RED_MEAT):
+                g.add("thit_do")
+        if re.search(r"\b(cá|tôm|cua|ghẹ|mực|ốc|nghêu|sò|hến|hàu)\b", n) or "mắm" in n:
+            g.add("thuy_san")
+        if re.search(r"\btrứng\b", n):
+            g.add("trung")
+        if "bánh nướng nhân thập cẩm" in n:
+            g.add("thit")
     if category == "Thịt và sản phẩm chế biến":
         g.add("thit")
         if any(k in n for k in RED_MEAT):
             g.add("thit_do")
     if category == "Thủy sản và sản phẩm chế biến" or "mắm" in n:
         g.add("thuy_san")
-    if category == "Trứng và sản phẩm chế biến" or n.startswith("trứng"):
+    if category == "Trứng và sản phẩm chế biến" or n.startswith("trứng "):
         g.add("trung")
     if category == "Sữa và sản phẩm chế biến":
         g.add("sua")
     if category == "Dầu, mỡ, bơ":
         if "mỡ" in n:
             g.add("mo_dong_vat")
-        if n.startswith("bơ"):
+        if n.startswith("bơ") and n != "bơ thực vật":
             g.add("sua")
-    if category == "Ngũ cốc và sản phẩm chế biến" or "cơm" in n:
+    if category == "Ngũ cốc và sản phẩm chế biến":
         g.add("ngu_coc")
     if category == "Khoai củ và sản phẩm chế biến":
         g.add("khoai_cu")
@@ -85,6 +102,15 @@ def dish_groups(lines, ingredients):
         ing = ingredients[code]
         g |= food_groups(ing["name"], ing["category"])
     return g
+
+
+def ingredient_group_metadata_complete(name, category):
+    """Require substantive groups, except exact common plant ingredients with clear evidence."""
+    explicit_plant_ingredients = {"rau muống", "cà chua", "muối", "dầu thực vật", "đường kính"}
+    if name.strip().casefold() in explicit_plant_ingredients:
+        return True
+    groups = food_groups(name, category)
+    return bool(groups - {"che_bien_san", "do_ngot"})
 
 
 def compatible(groups, diet_key):

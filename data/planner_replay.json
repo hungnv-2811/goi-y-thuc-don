@@ -1,0 +1,15 @@
+﻿{
+  "synthetic": true,
+  "source": "fixture tổng hợp tự soạn trong gói; không phải planner output thật",
+  "profile": "synthetic_balance_demo",
+  "status": "synthetic_demo",
+  "energy": 1800,
+  "dishes": [
+    {"id":"F001","name":"Cá mô phỏng","meal":"trua","ingredients":{"synthetic_fish":100},"estimated":true},
+    {"id":"F002","name":"Rau mô phỏng A","meal":"toi","ingredients":{"synthetic_vegetable":120,"synthetic_peanut":5},"estimated":true},
+    {"id":"F006","name":"Đậu phụ mô phỏng","meal":"sang","ingredients":{"synthetic_tofu":80},"estimated":true},
+    {"id":"F007","name":"Sốt bơ mô phỏng","meal":"toi","ingredients":{"synthetic_butter":10},"estimated":true},
+    {"id":"F008","name":"Quả bơ mô phỏng","meal":"phu","ingredients":{"synthetic_avocado":30},"estimated":true},
+    {"id":"F009","name":"Bánh mỳ mô phỏng","meal":"sang","ingredients":{"synthetic_wheat":60},"estimated":true}
+  ]
+}
