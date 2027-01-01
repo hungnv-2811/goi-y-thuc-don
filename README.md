@@ -3,11 +3,20 @@
 Đồ án môn Học máy nâng cao – Khoa Công nghệ Thông tin, Trường Đại học Xây dựng Hà Nội.
 Giảng viên hướng dẫn: Nguyễn Đình Quý. Thời gian: 02/11 – 06/12/2026 (5 tuần).
 
+| Thành viên | MSSV |
+|---|---|
+| Nguyễn Việt Hùng | (bổ sung) |
+| Hoàng Thị Hoạt | (bổ sung) |
+| Đào Ngọc Long | (bổ sung) |
+| Trịnh Tuấn Anh | (bổ sung) |
+
+## Giới thiệu
+
 Người dùng nói nhu cầu ăn uống bằng tiếng Việt; hệ thống tính nhu cầu năng lượng theo 1 trong 10 chế độ ăn,
 đề xuất thực đơn món Việt theo ngày hoặc tuần (2–6 bữa) kèm gam từng nguyên liệu, ưu tiên thực phẩm có sẵn,
 lập danh sách đi chợ có giá trong ngân sách mỗi ngày, cho ghi nhật ký ("trưa ăn 1 bát phở") hoặc bấm "Đã ăn"
 để tính lại các bữa còn lại, và học sở thích khi người dùng giữ, đổi hay bỏ món. Có tài khoản, lịch sử ăn uống
-30 ngày và trang quản trị (nguyên liệu, món – công thức, chế độ ăn, kiểm tra dữ liệu, huấn luyện lại mô hình).
+30 ngày và trang quản trị (nguyên liệu, món – công thức, chế độ ăn, người dùng, kiểm tra dữ liệu).
 Học máy chọn món (M1, M2, M4), tối ưu hóa tính gam (M3).
 
 | Mô-đun | Tệp | Kỹ thuật |
@@ -17,6 +26,31 @@ Học máy chọn món (M1, M2, M4), tối ưu hóa tính gam (M3).
 | M3. Lập thực đơn | `src/planner.py` | MILP (HiGHS qua SciPy), có ngân sách, món giữ/bỏ, đồ sắp hết hạn; đối chứng GA, ngẫu nhiên + co giãn |
 | M4. Học từ phản hồi | `src/bandit.py` | LinUCB; đối chứng ngẫu nhiên, ε-greedy |
 | Ứng dụng | `src/service.py`, `src/store.py`, `src/admin.py`, `app/` | FastAPI + SQLite + giao diện HTML; tài khoản, lịch sử, quản trị |
+
+## Giao diện
+
+| Nói bằng một câu | Thực đơn trong ngày |
+|---|---|
+| ![Câu tiếng Việt được phân tích thành hồ sơ](docs/anh/phan-tich-cau.jpg) | ![Thực đơn một ngày](docs/anh/thuc-don-ngay.jpg) |
+
+| Hỏi đáp | Thực đơn tuần |
+|---|---|
+| ![Trả lời câu hỏi bằng số liệu thực đơn](docs/anh/hoi-dap.jpg) | ![Thực đơn bảy ngày](docs/anh/thuc-don-tuan.jpg) |
+
+| Đi chợ | Quản trị |
+|---|---|
+| ![Danh sách đi chợ](docs/anh/di-cho.jpg) | ![Sửa công thức món](docs/anh/quan-tri-cong-thuc.jpg) |
+
+## Kết quả chính
+
+| Mô-đun | Đánh giá trên | Kết quả | Đối chứng |
+|---|---|---|---|
+| M1 | 245 câu kiểm tra | CRF: F1 micro 0,885 | Luật 0,777; PhoBERT 0,871 |
+| M2 | Food.com, 16.043 người dùng | Hybrid: Recall@10 0,0252 | Phổ biến 0,0244 (chênh lệch nhỏ) |
+| M3 | 200 hồ sơ ngẫu nhiên | MILP: 90% thực đơn đạt mục tiêu dinh dưỡng | GA 56%; ngẫu nhiên 1% |
+| M4 | 500 người dùng mô phỏng | LinUCB: regret 15,1 sau 200 lượt | Ngẫu nhiên 69,7; ε-greedy 38,3 |
+
+Chưa khảo sát với người dùng thật. Chế độ keto chỉ đạt 25% vì danh mục món Việt ít chất béo.
 
 ## Cấu trúc
 
@@ -37,6 +71,8 @@ Học máy chọn món (M1, M2, M4), tối ưu hóa tính gam (M3).
 Cần Python 3.11.
 
 ```bash
+git clone https://github.com/hungnv-2811/goi-y-thuc-don.git
+cd goi-y-thuc-don
 python -m venv .venv
 .venv\Scripts\activate            # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt

@@ -13,3 +13,7 @@ data/foodcom/processed/
 models/
 data/*.db
 .claude/
+
+# báo cáo LaTeX và video demo nộp riêng, không đưa lên git
+tai-lieu/bao-cao-latex/
+tai-lieu/video-demo.mp4
